@@ -1,1158 +1,1427 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<items source="砌機組合零件（價錢參考香港終端產品目錄，2026-11-27）">
+<items source="砌機組合零件（價錢轉錄自 TerminalHK 砌機頁，2026-11-29）">
     <item>
-        <id>part-cpu-amd-ryzen-5-8600g</id>
-        <name>AMD Ryzen™ 5 8600G 5.0GHz L3 16MB 6 Core 12 Thread 65W AM5 Processors</name>
+        <id>part-cpu-amd-ryzen-3-3200g-3-6ghz-4-core-am4</id>
+        <name>AMD Ryzen 3 3200G 3.6GHz 4 Core AM4</name>
         <category>中央處理器</category>
-        <price>1149</price>
+        <price>429</price>
         <image>img/categories/cpu.jpg</image>
-        <image_alt>AMD Ryzen™ 5 8600G 5.0GHz L3 16MB 6 Core 12 Thread 65W AM5 Processors 產品圖</image_alt>
-        <summary>砌機組合零件：AMD Ryzen 5 8600G。</summary>
-        <description>AMD Ryzen™ 5 8600G 5.0GHz L3 16MB 6 Core 12 Thread 65W AM5 Processors，對應砌機組合中的「AMD Ryzen 5 8600G」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>AMD Ryzen 3 3200G 3.6GHz 4 Core AM4 產品圖</image_alt>
+        <summary>砌機組合零件：AMD Ryzen 3 3200G 3.6GHz 4 Core AM4。</summary>
+        <description>AMD Ryzen 3 3200G 3.6GHz 4 Core AM4，對應 build.php 砌機組合的「中央處理器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">中央處理器</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">AMD Ryzen 5 8600G</spec>
+            <spec name="廠商">AMD</spec>
+            <spec name="對應砌機組合零件">AMD Ryzen 3 3200G 3.6GHz 4 Core AM4</spec>
         </specs>
     </item>
     <item>
-        <id>part-cpu-amd-ryzen-5-7500f</id>
-        <name>AMD Ryzen™ 5 7500F 5GHz L3 32MB 6Cores 12Threads 65W AM5 Processor</name>
+        <id>part-cpu-amd-ryzen-5-5500-3-6ghz-6-core-am4</id>
+        <name>AMD Ryzen 5 5500 3.6GHz 6 Core AM4</name>
+        <category>中央處理器</category>
+        <price>699</price>
+        <image>img/categories/cpu.jpg</image>
+        <image_alt>AMD Ryzen 5 5500 3.6GHz 6 Core AM4 產品圖</image_alt>
+        <summary>砌機組合零件：AMD Ryzen 5 5500 3.6GHz 6 Core AM4。</summary>
+        <description>AMD Ryzen 5 5500 3.6GHz 6 Core AM4，對應 build.php 砌機組合的「中央處理器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">中央處理器</spec>
+            <spec name="廠商">AMD</spec>
+            <spec name="對應砌機組合零件">AMD Ryzen 5 5500 3.6GHz 6 Core AM4</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-cpu-amd-ryzen-5-5500x3d-4ghz-6-core-am4</id>
+        <name>AMD Ryzen 5 5500X3D 4GHz 6 Core AM4</name>
+        <category>中央處理器</category>
+        <price>1359</price>
+        <image>img/categories/cpu.jpg</image>
+        <image_alt>AMD Ryzen 5 5500X3D 4GHz 6 Core AM4 產品圖</image_alt>
+        <summary>砌機組合零件：AMD Ryzen 5 5500X3D 4GHz 6 Core AM4。</summary>
+        <description>AMD Ryzen 5 5500X3D 4GHz 6 Core AM4，對應 build.php 砌機組合的「中央處理器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">中央處理器</spec>
+            <spec name="廠商">AMD</spec>
+            <spec name="對應砌機組合零件">AMD Ryzen 5 5500X3D 4GHz 6 Core AM4</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-cpu-amd-ryzen-5-7500f-5ghz-6-core-am5</id>
+        <name>AMD Ryzen 5 7500F 5GHz 6 Core AM5</name>
         <category>中央處理器</category>
         <price>949</price>
         <image>img/categories/cpu.jpg</image>
-        <image_alt>AMD Ryzen™ 5 7500F 5GHz L3 32MB 6Cores 12Threads 65W AM5 Processor 產品圖</image_alt>
-        <summary>砌機組合零件：AMD Ryzen 5 7500F。</summary>
-        <description>AMD Ryzen™ 5 7500F 5GHz L3 32MB 6Cores 12Threads 65W AM5 Processor，對應砌機組合中的「AMD Ryzen 5 7500F」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>AMD Ryzen 5 7500F 5GHz 6 Core AM5 產品圖</image_alt>
+        <summary>砌機組合零件：AMD Ryzen 5 7500F 5GHz 6 Core AM5。</summary>
+        <description>AMD Ryzen 5 7500F 5GHz 6 Core AM5，對應 build.php 砌機組合的「中央處理器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">中央處理器</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">AMD Ryzen 5 7500F</spec>
+            <spec name="廠商">AMD</spec>
+            <spec name="對應砌機組合零件">AMD Ryzen 5 7500F 5GHz 6 Core AM5</spec>
         </specs>
     </item>
     <item>
-        <id>part-cpu-amd-ryzen-5-9600x</id>
-        <name>AMD Ryzen™ 5 9600X 5.4GHz L3 32MB 6 Core 12 Thread 65W AM5 Processors</name>
+        <id>part-cpu-amd-ryzen-5-8400f-4-7ghz-6-core-am5</id>
+        <name>AMD Ryzen 5 8400F 4.7GHz 6 Core AM5</name>
+        <category>中央處理器</category>
+        <price>769</price>
+        <image>img/categories/cpu.jpg</image>
+        <image_alt>AMD Ryzen 5 8400F 4.7GHz 6 Core AM5 產品圖</image_alt>
+        <summary>砌機組合零件：AMD Ryzen 5 8400F 4.7GHz 6 Core AM5。</summary>
+        <description>AMD Ryzen 5 8400F 4.7GHz 6 Core AM5，對應 build.php 砌機組合的「中央處理器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">中央處理器</spec>
+            <spec name="廠商">AMD</spec>
+            <spec name="對應砌機組合零件">AMD Ryzen 5 8400F 4.7GHz 6 Core AM5</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-cpu-amd-ryzen-5-9600x-5-4ghz-6-core-am5</id>
+        <name>AMD Ryzen 5 9600X 5.4GHz 6 Core AM5</name>
         <category>中央處理器</category>
         <price>1349</price>
         <image>img/categories/cpu.jpg</image>
-        <image_alt>AMD Ryzen™ 5 9600X 5.4GHz L3 32MB 6 Core 12 Thread 65W AM5 Processors 產品圖</image_alt>
-        <summary>砌機組合零件：AMD Ryzen 5 9600X。</summary>
-        <description>AMD Ryzen™ 5 9600X 5.4GHz L3 32MB 6 Core 12 Thread 65W AM5 Processors，對應砌機組合中的「AMD Ryzen 5 9600X」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>AMD Ryzen 5 9600X 5.4GHz 6 Core AM5 產品圖</image_alt>
+        <summary>砌機組合零件：AMD Ryzen 5 9600X 5.4GHz 6 Core AM5。</summary>
+        <description>AMD Ryzen 5 9600X 5.4GHz 6 Core AM5，對應 build.php 砌機組合的「中央處理器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">中央處理器</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">AMD Ryzen 5 9600X</spec>
+            <spec name="廠商">AMD</spec>
+            <spec name="對應砌機組合零件">AMD Ryzen 5 9600X 5.4GHz 6 Core AM5</spec>
         </specs>
     </item>
     <item>
-        <id>part-cpu-amd-ryzen-7-9700x</id>
-        <name>AMD Ryzen™ 7 9700X 5.5GHz L3 32MB 8 Core 16 Thread 65W AM5 Processors</name>
+        <id>part-cpu-amd-ryzen-7-9700x-5-5ghz-8-core-am5</id>
+        <name>AMD Ryzen 7 9700X 5.5GHz 8 Core AM5</name>
         <category>中央處理器</category>
         <price>1729</price>
         <image>img/categories/cpu.jpg</image>
-        <image_alt>AMD Ryzen™ 7 9700X 5.5GHz L3 32MB 8 Core 16 Thread 65W AM5 Processors 產品圖</image_alt>
-        <summary>砌機組合零件：AMD Ryzen 7 9700X。</summary>
-        <description>AMD Ryzen™ 7 9700X 5.5GHz L3 32MB 8 Core 16 Thread 65W AM5 Processors，對應砌機組合中的「AMD Ryzen 7 9700X」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>AMD Ryzen 7 9700X 5.5GHz 8 Core AM5 產品圖</image_alt>
+        <summary>砌機組合零件：AMD Ryzen 7 9700X 5.5GHz 8 Core AM5。</summary>
+        <description>AMD Ryzen 7 9700X 5.5GHz 8 Core AM5，對應 build.php 砌機組合的「中央處理器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">中央處理器</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">AMD Ryzen 7 9700X</spec>
+            <spec name="廠商">AMD</spec>
+            <spec name="對應砌機組合零件">AMD Ryzen 7 9700X 5.5GHz 8 Core AM5</spec>
         </specs>
     </item>
     <item>
         <id>part-cpu-amd-ryzen-7-9800x3d</id>
-        <name>AMD Ryzen™ 7 9800X3D Desktop Processor</name>
+        <name>AMD Ryzen 7 9800X3D</name>
         <category>中央處理器</category>
         <price>2899</price>
         <image>img/categories/cpu.jpg</image>
-        <image_alt>AMD Ryzen™ 7 9800X3D Desktop Processor 產品圖</image_alt>
+        <image_alt>AMD Ryzen 7 9800X3D 產品圖</image_alt>
         <summary>砌機組合零件：AMD Ryzen 7 9800X3D。</summary>
-        <description>AMD Ryzen™ 7 9800X3D Desktop Processor，對應砌機組合中的「AMD Ryzen 7 9800X3D」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <description>AMD Ryzen 7 9800X3D，對應 build.php 砌機組合的「中央處理器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">中央處理器</spec>
-            <spec name="廠商" />
+            <spec name="廠商">AMD</spec>
             <spec name="對應砌機組合零件">AMD Ryzen 7 9800X3D</spec>
         </specs>
     </item>
     <item>
-        <id>part-cpu-intel-core-ultra-9-285k</id>
-        <name>Intel® Core™ Ultra 9 Processor 285K 24Cores</name>
+        <id>part-cpu-amd-ryzen-9-9950x3d-dual-edition</id>
+        <name>AMD Ryzen 9 9950X3D Dual Edition</name>
         <category>中央處理器</category>
-        <price>3899</price>
+        <price>6399</price>
         <image>img/categories/cpu.jpg</image>
-        <image_alt>Intel® Core™ Ultra 9 Processor 285K 24Cores 產品圖</image_alt>
-        <summary>砌機組合零件：Intel Core Ultra 9 285K。</summary>
-        <description>Intel® Core™ Ultra 9 Processor 285K 24Cores，對應砌機組合中的「Intel Core Ultra 9 285K」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>AMD Ryzen 9 9950X3D Dual Edition 產品圖</image_alt>
+        <summary>砌機組合零件：AMD Ryzen 9 9950X3D Dual Edition。</summary>
+        <description>AMD Ryzen 9 9950X3D Dual Edition，對應 build.php 砌機組合的「中央處理器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">中央處理器</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">Intel Core Ultra 9 285K</spec>
+            <spec name="廠商">AMD</spec>
+            <spec name="對應砌機組合零件">AMD Ryzen 9 9950X3D Dual Edition</spec>
         </specs>
     </item>
     <item>
-        <id>part-cpu-intel-core-i5-14400</id>
-        <name>Intel® Core™ i5-14400 Processor 20MB Cache 6+4 Cores LGA1700</name>
+        <id>part-cpu-intel-core-i3-12100-4-3ghz-4-core-lga1700</id>
+        <name>Intel Core i3-12100 4.3GHz 4 Core LGA1700</name>
         <category>中央處理器</category>
-        <price>1249</price>
+        <price>1049</price>
         <image>img/categories/cpu.jpg</image>
-        <image_alt>Intel® Core™ i5-14400 Processor 20MB Cache 6+4 Cores LGA1700 產品圖</image_alt>
-        <summary>砌機組合零件：Intel Core i5-14400。</summary>
-        <description>Intel® Core™ i5-14400 Processor 20MB Cache 6+4 Cores LGA1700，對應砌機組合中的「Intel Core i5-14400」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Intel Core i3-12100 4.3GHz 4 Core LGA1700 產品圖</image_alt>
+        <summary>砌機組合零件：Intel Core i3-12100 4.3GHz 4 Core LGA1700。</summary>
+        <description>Intel Core i3-12100 4.3GHz 4 Core LGA1700，對應 build.php 砌機組合的「中央處理器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">中央處理器</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">Intel Core i5-14400</spec>
+            <spec name="廠商">Intel</spec>
+            <spec name="對應砌機組合零件">Intel Core i3-12100 4.3GHz 4 Core LGA1700</spec>
         </specs>
     </item>
     <item>
-        <id>part-cpu-intel-core-i5-14400f</id>
-        <name>Intel® Core™ i5-14400F Processor 20MB Cache 6+4 Cores LGA1700</name>
+        <id>part-cpu-intel-core-i5-14400f-6-4-cores-lga1700</id>
+        <name>Intel Core i5-14400F 6+4 Cores LGA1700</name>
         <category>中央處理器</category>
         <price>1099</price>
         <image>img/categories/cpu.jpg</image>
-        <image_alt>Intel® Core™ i5-14400F Processor 20MB Cache 6+4 Cores LGA1700 產品圖</image_alt>
-        <summary>砌機組合零件：Intel Core i5-14400F。</summary>
-        <description>Intel® Core™ i5-14400F Processor 20MB Cache 6+4 Cores LGA1700，對應砌機組合中的「Intel Core i5-14400F」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Intel Core i5-14400F 6+4 Cores LGA1700 產品圖</image_alt>
+        <summary>砌機組合零件：Intel Core i5-14400F 6+4 Cores LGA1700。</summary>
+        <description>Intel Core i5-14400F 6+4 Cores LGA1700，對應 build.php 砌機組合的「中央處理器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">中央處理器</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">Intel Core i5-14400F</spec>
+            <spec name="廠商">Intel</spec>
+            <spec name="對應砌機組合零件">Intel Core i5-14400F 6+4 Cores LGA1700</spec>
         </specs>
     </item>
     <item>
-        <id>part-cpu-intel-core-i5-14600kf</id>
-        <name>Intel® Core™ i5-14600KF 3.5GHz 14 Cores 20 Threads 20M</name>
+        <id>part-cpu-intel-core-ultra-5-225f-10-cores</id>
+        <name>Intel Core Ultra 5 225F 10 Cores</name>
         <category>中央處理器</category>
-        <price>1749</price>
+        <price>1049</price>
         <image>img/categories/cpu.jpg</image>
-        <image_alt>Intel® Core™ i5-14600KF 3.5GHz 14 Cores 20 Threads 20M 產品圖</image_alt>
-        <summary>砌機組合零件：Intel Core i5-14600KF。</summary>
-        <description>Intel® Core™ i5-14600KF 3.5GHz 14 Cores 20 Threads 20M，對應砌機組合中的「Intel Core i5-14600KF」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Intel Core Ultra 5 225F 10 Cores 產品圖</image_alt>
+        <summary>砌機組合零件：Intel Core Ultra 5 225F 10 Cores。</summary>
+        <description>Intel Core Ultra 5 225F 10 Cores，對應 build.php 砌機組合的「中央處理器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">中央處理器</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">Intel Core i5-14600KF</spec>
+            <spec name="廠商">Intel</spec>
+            <spec name="對應砌機組合零件">Intel Core Ultra 5 225F 10 Cores</spec>
         </specs>
     </item>
     <item>
-        <id>part-cpu-intel-core-i7-14700k</id>
-        <name>Intel® Core™ i7-14700K 3.4GHz 20 Cores 28 Threads 28M</name>
+        <id>part-cpu-intel-core-ultra-5-245kf-14-cores</id>
+        <name>Intel Core Ultra 5 245KF 14 Cores</name>
         <category>中央處理器</category>
-        <price>2699</price>
+        <price>1399</price>
         <image>img/categories/cpu.jpg</image>
-        <image_alt>Intel® Core™ i7-14700K 3.4GHz 20 Cores 28 Threads 28M 產品圖</image_alt>
-        <summary>砌機組合零件：Intel Core i7-14700K。</summary>
-        <description>Intel® Core™ i7-14700K 3.4GHz 20 Cores 28 Threads 28M，對應砌機組合中的「Intel Core i7-14700K」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Intel Core Ultra 5 245KF 14 Cores 產品圖</image_alt>
+        <summary>砌機組合零件：Intel Core Ultra 5 245KF 14 Cores。</summary>
+        <description>Intel Core Ultra 5 245KF 14 Cores，對應 build.php 砌機組合的「中央處理器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">中央處理器</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">Intel Core i7-14700K</spec>
+            <spec name="廠商">Intel</spec>
+            <spec name="對應砌機組合零件">Intel Core Ultra 5 245KF 14 Cores</spec>
         </specs>
     </item>
     <item>
-        <id>part-cpu-intel-core-i7-14700kf</id>
-        <name>Intel® Core™ i7-14700KF 3.4GHz 20 Cores 28 Threads 28M</name>
+        <id>part-cpu-intel-core-ultra-7-265k-20-cores</id>
+        <name>Intel Core Ultra 7 265K 20 Cores</name>
         <category>中央處理器</category>
-        <price>2499</price>
+        <price>2149</price>
         <image>img/categories/cpu.jpg</image>
-        <image_alt>Intel® Core™ i7-14700KF 3.4GHz 20 Cores 28 Threads 28M 產品圖</image_alt>
-        <summary>砌機組合零件：Intel Core i7-14700KF。</summary>
-        <description>Intel® Core™ i7-14700KF 3.4GHz 20 Cores 28 Threads 28M，對應砌機組合中的「Intel Core i7-14700KF」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Intel Core Ultra 7 265K 20 Cores 產品圖</image_alt>
+        <summary>砌機組合零件：Intel Core Ultra 7 265K 20 Cores。</summary>
+        <description>Intel Core Ultra 7 265K 20 Cores，對應 build.php 砌機組合的「中央處理器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">中央處理器</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">Intel Core i7-14700KF</spec>
+            <spec name="廠商">Intel</spec>
+            <spec name="對應砌機組合零件">Intel Core Ultra 7 265K 20 Cores</spec>
         </specs>
     </item>
     <item>
-        <id>part-cpu-intel-core-i9-14900k</id>
-        <name>Intel® Core™ i9-14900KF 24 Cores 32 Threads 32M</name>
-        <category>中央處理器</category>
+        <id>part-mb-asus-b650m-ayw-wifi-matx</id>
+        <name>ASUS B650M-AYW WIFI MATX</name>
+        <category>主機板</category>
+        <price>999</price>
+        <image>img/categories/mb.jpg</image>
+        <image_alt>ASUS B650M-AYW WIFI MATX 產品圖</image_alt>
+        <summary>砌機組合零件：ASUS B650M-AYW WIFI MATX。</summary>
+        <description>ASUS B650M-AYW WIFI MATX，對應 build.php 砌機組合的「主機板」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">主機板</spec>
+            <spec name="廠商">ASUS</spec>
+            <spec name="對應砌機組合零件">ASUS B650M-AYW WIFI MATX</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-mb-asus-prime-a520m-k-m-atx</id>
+        <name>Asus Prime A520M-K M.ATX</name>
+        <category>主機板</category>
+        <price>639</price>
+        <image>img/categories/mb.jpg</image>
+        <image_alt>Asus Prime A520M-K M.ATX 產品圖</image_alt>
+        <summary>砌機組合零件：Asus Prime A520M-K M.ATX。</summary>
+        <description>Asus Prime A520M-K M.ATX，對應 build.php 砌機組合的「主機板」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">主機板</spec>
+            <spec name="廠商">ASUS</spec>
+            <spec name="對應砌機組合零件">Asus Prime A520M-K M.ATX</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-mb-asus-prime-b860-plus-wifi-csm-atx</id>
+        <name>Asus PRIME B860-PLUS WIFI-CSM ATX</name>
+        <category>主機板</category>
+        <price>1620</price>
+        <image>img/categories/mb.jpg</image>
+        <image_alt>Asus PRIME B860-PLUS WIFI-CSM ATX 產品圖</image_alt>
+        <summary>砌機組合零件：Asus PRIME B860-PLUS WIFI-CSM ATX。</summary>
+        <description>Asus PRIME B860-PLUS WIFI-CSM ATX，對應 build.php 砌機組合的「主機板」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">主機板</spec>
+            <spec name="廠商">ASUS</spec>
+            <spec name="對應砌機組合零件">Asus PRIME B860-PLUS WIFI-CSM ATX</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-mb-asus-prime-h610m-e-d4-csm-m-atx</id>
+        <name>Asus PRIME H610M-E D4-CSM M.ATX</name>
+        <category>主機板</category>
+        <price>499</price>
+        <image>img/categories/mb.jpg</image>
+        <image_alt>Asus PRIME H610M-E D4-CSM M.ATX 產品圖</image_alt>
+        <summary>砌機組合零件：Asus PRIME H610M-E D4-CSM M.ATX。</summary>
+        <description>Asus PRIME H610M-E D4-CSM M.ATX，對應 build.php 砌機組合的「主機板」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">主機板</spec>
+            <spec name="廠商">ASUS</spec>
+            <spec name="對應砌機組合零件">Asus PRIME H610M-E D4-CSM M.ATX</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-mb-asus-prime-h810m-a-csm-matx</id>
+        <name>ASUS PRIME H810M-A-CSM MATX</name>
+        <category>主機板</category>
+        <price>1040</price>
+        <image>img/categories/mb.jpg</image>
+        <image_alt>ASUS PRIME H810M-A-CSM MATX 產品圖</image_alt>
+        <summary>砌機組合零件：ASUS PRIME H810M-A-CSM MATX。</summary>
+        <description>ASUS PRIME H810M-A-CSM MATX，對應 build.php 砌機組合的「主機板」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">主機板</spec>
+            <spec name="廠商">ASUS</spec>
+            <spec name="對應砌機組合零件">ASUS PRIME H810M-A-CSM MATX</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-mb-asus-rog-crosshair-x870e-dark-hero-atx</id>
+        <name>ASUS ROG CROSSHAIR X870E DARK HERO ATX</name>
+        <category>主機板</category>
+        <price>6780</price>
+        <image>img/categories/mb.jpg</image>
+        <image_alt>ASUS ROG CROSSHAIR X870E DARK HERO ATX 產品圖</image_alt>
+        <summary>砌機組合零件：ASUS ROG CROSSHAIR X870E DARK HERO ATX。</summary>
+        <description>ASUS ROG CROSSHAIR X870E DARK HERO ATX，對應 build.php 砌機組合的「主機板」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">主機板</spec>
+            <spec name="廠商">ASUS</spec>
+            <spec name="對應砌機組合零件">ASUS ROG CROSSHAIR X870E DARK HERO ATX</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-mb-asus-tuf-gaming-b650em-e-wifi-matx</id>
+        <name>ASUS TUF GAMING B650EM-E WIFI MATX</name>
+        <category>主機板</category>
+        <price>1099</price>
+        <image>img/categories/mb.jpg</image>
+        <image_alt>ASUS TUF GAMING B650EM-E WIFI MATX 產品圖</image_alt>
+        <summary>砌機組合零件：ASUS TUF GAMING B650EM-E WIFI MATX。</summary>
+        <description>ASUS TUF GAMING B650EM-E WIFI MATX，對應 build.php 砌機組合的「主機板」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">主機板</spec>
+            <spec name="廠商">ASUS</spec>
+            <spec name="對應砌機組合零件">ASUS TUF GAMING B650EM-E WIFI MATX</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-mb-msi-b650m-bomber-wifi-matx</id>
+        <name>MSI B650M BOMBER WIFI MATX</name>
+        <category>主機板</category>
+        <price>849</price>
+        <image>img/categories/mb.jpg</image>
+        <image_alt>MSI B650M BOMBER WIFI MATX 產品圖</image_alt>
+        <summary>砌機組合零件：MSI B650M BOMBER WIFI MATX。</summary>
+        <description>MSI B650M BOMBER WIFI MATX，對應 build.php 砌機組合的「主機板」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">主機板</spec>
+            <spec name="廠商">MSI</spec>
+            <spec name="對應砌機組合零件">MSI B650M BOMBER WIFI MATX</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-gpu-asus-proart-rtx-5070-ti-oc-16gb-gddr7</id>
+        <name>ASUS ProArt RTX 5070 Ti OC 16GB GDDR7</name>
+        <category>顯示卡</category>
+        <price>13699</price>
+        <image>img/categories/gpu.jpg</image>
+        <image_alt>ASUS ProArt RTX 5070 Ti OC 16GB GDDR7 產品圖</image_alt>
+        <summary>砌機組合零件：ASUS ProArt RTX 5070 Ti OC 16GB GDDR7。</summary>
+        <description>ASUS ProArt RTX 5070 Ti OC 16GB GDDR7，對應 build.php 砌機組合的「顯示卡」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">顯示卡</spec>
+            <spec name="廠商">ASUS</spec>
+            <spec name="對應砌機組合零件">ASUS ProArt RTX 5070 Ti OC 16GB GDDR7</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-gpu-asus-rog-astral-rtx-5080-16gb-gddr7-oc</id>
+        <name>ASUS ROG Astral RTX 5080 16GB GDDR7 OC</name>
+        <category>顯示卡</category>
+        <price>18999</price>
+        <image>img/categories/gpu.jpg</image>
+        <image_alt>ASUS ROG Astral RTX 5080 16GB GDDR7 OC 產品圖</image_alt>
+        <summary>砌機組合零件：ASUS ROG Astral RTX 5080 16GB GDDR7 OC。</summary>
+        <description>ASUS ROG Astral RTX 5080 16GB GDDR7 OC，對應 build.php 砌機組合的「顯示卡」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">顯示卡</spec>
+            <spec name="廠商">ASUS</spec>
+            <spec name="對應砌機組合零件">ASUS ROG Astral RTX 5080 16GB GDDR7 OC</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-gpu-asus-tuf-rtx-5070-12gb-gddr7-oc</id>
+        <name>ASUS TUF RTX 5070 12GB GDDR7 OC</name>
+        <category>顯示卡</category>
+        <price>8699</price>
+        <image>img/categories/gpu.jpg</image>
+        <image_alt>ASUS TUF RTX 5070 12GB GDDR7 OC 產品圖</image_alt>
+        <summary>砌機組合零件：ASUS TUF RTX 5070 12GB GDDR7 OC。</summary>
+        <description>ASUS TUF RTX 5070 12GB GDDR7 OC，對應 build.php 砌機組合的「顯示卡」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">顯示卡</spec>
+            <spec name="廠商">ASUS</spec>
+            <spec name="對應砌機組合零件">ASUS TUF RTX 5070 12GB GDDR7 OC</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-gpu-galax-rtx-5070-ti-ex-gamer-1-click-oc</id>
+        <name>GALAX RTX 5070 Ti EX Gamer 1-Click OC</name>
+        <category>顯示卡</category>
+        <price>12599</price>
+        <image>img/categories/gpu.jpg</image>
+        <image_alt>GALAX RTX 5070 Ti EX Gamer 1-Click OC 產品圖</image_alt>
+        <summary>砌機組合零件：GALAX RTX 5070 Ti EX Gamer 1-Click OC。</summary>
+        <description>GALAX RTX 5070 Ti EX Gamer 1-Click OC，對應 build.php 砌機組合的「顯示卡」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">顯示卡</spec>
+            <spec name="廠商">Galax</spec>
+            <spec name="對應砌機組合零件">GALAX RTX 5070 Ti EX Gamer 1-Click OC</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-gpu-galax-rtx-5080-1-click-oc-16gb-gddr7</id>
+        <name>GALAX RTX 5080 1-Click OC 16GB GDDR7</name>
+        <category>顯示卡</category>
+        <price>15999</price>
+        <image>img/categories/gpu.jpg</image>
+        <image_alt>GALAX RTX 5080 1-Click OC 16GB GDDR7 產品圖</image_alt>
+        <summary>砌機組合零件：GALAX RTX 5080 1-Click OC 16GB GDDR7。</summary>
+        <description>GALAX RTX 5080 1-Click OC 16GB GDDR7，對應 build.php 砌機組合的「顯示卡」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">顯示卡</spec>
+            <spec name="廠商">Galax</spec>
+            <spec name="對應砌機組合零件">GALAX RTX 5080 1-Click OC 16GB GDDR7</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-gpu-inno3d-rtx-5060-ti-16gb-twin-x2</id>
+        <name>INNO3D RTX 5060 Ti 16GB TWIN X2</name>
+        <category>顯示卡</category>
+        <price>7299</price>
+        <image>img/categories/gpu.jpg</image>
+        <image_alt>INNO3D RTX 5060 Ti 16GB TWIN X2 產品圖</image_alt>
+        <summary>砌機組合零件：INNO3D RTX 5060 Ti 16GB TWIN X2。</summary>
+        <description>INNO3D RTX 5060 Ti 16GB TWIN X2，對應 build.php 砌機組合的「顯示卡」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">顯示卡</spec>
+            <spec name="廠商">INNO3D</spec>
+            <spec name="對應砌機組合零件">INNO3D RTX 5060 Ti 16GB TWIN X2</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-gpu-inno3d-rtx-5060-ti-8gb-twin-x2</id>
+        <name>INNO3D RTX 5060 Ti 8GB TWIN X2</name>
+        <category>顯示卡</category>
+        <price>4699</price>
+        <image>img/categories/gpu.jpg</image>
+        <image_alt>INNO3D RTX 5060 Ti 8GB TWIN X2 產品圖</image_alt>
+        <summary>砌機組合零件：INNO3D RTX 5060 Ti 8GB TWIN X2。</summary>
+        <description>INNO3D RTX 5060 Ti 8GB TWIN X2，對應 build.php 砌機組合的「顯示卡」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">顯示卡</spec>
+            <spec name="廠商">INNO3D</spec>
+            <spec name="對應砌機組合零件">INNO3D RTX 5060 Ti 8GB TWIN X2</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-gpu-inno3d-rtx-5070-twin-x2-12gb-gddr7</id>
+        <name>INNO3D RTX 5070 TWIN X2 12GB GDDR7</name>
+        <category>顯示卡</category>
+        <price>7699</price>
+        <image>img/categories/gpu.jpg</image>
+        <image_alt>INNO3D RTX 5070 TWIN X2 12GB GDDR7 產品圖</image_alt>
+        <summary>砌機組合零件：INNO3D RTX 5070 TWIN X2 12GB GDDR7。</summary>
+        <description>INNO3D RTX 5070 TWIN X2 12GB GDDR7，對應 build.php 砌機組合的「顯示卡」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">顯示卡</spec>
+            <spec name="廠商">INNO3D</spec>
+            <spec name="對應砌機組合零件">INNO3D RTX 5070 TWIN X2 12GB GDDR7</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-gpu-manli-nebula-rtx-5050-8gb-gddr6</id>
+        <name>Manli Nebula RTX 5050 8GB GDDR6</name>
+        <category>顯示卡</category>
         <price>3199</price>
-        <image>img/categories/cpu.jpg</image>
-        <image_alt>Intel® Core™ i9-14900KF 24 Cores 32 Threads 32M 產品圖</image_alt>
-        <summary>砌機組合零件：Intel Core i9-14900K。</summary>
-        <description>Intel® Core™ i9-14900KF 24 Cores 32 Threads 32M，對應砌機組合中的「Intel Core i9-14900K」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">中央處理器</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">Intel Core i9-14900K</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-mb-a620m</id>
-        <name>ASUS PRIME A620M-K MATX</name>
-        <category>主機板</category>
-        <price>599</price>
-        <image>img/categories/mb.jpg</image>
-        <image_alt>ASUS PRIME A620M-K MATX 產品圖</image_alt>
-        <summary>砌機組合零件：A620M 主板。</summary>
-        <description>ASUS PRIME A620M-K MATX，對應砌機組合中的「A620M 主板」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">主機板</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">A620M 主板</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-mb-b650</id>
-        <name>MSI B650 GAMING PLUS WIFI ATX</name>
-        <category>主機板</category>
-        <price>1349</price>
-        <image>img/categories/mb.jpg</image>
-        <image_alt>MSI B650 GAMING PLUS WIFI ATX 產品圖</image_alt>
-        <summary>砌機組合零件：B650 主板。</summary>
-        <description>MSI B650 GAMING PLUS WIFI ATX，對應砌機組合中的「B650 主板」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">主機板</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">B650 主板</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-mb-b650m</id>
-        <name>MSI PRO B650M-B MATX</name>
-        <category>主機板</category>
-        <price>699</price>
-        <image>img/categories/mb.jpg</image>
-        <image_alt>MSI PRO B650M-B MATX 產品圖</image_alt>
-        <summary>砌機組合零件：B650M 主板。</summary>
-        <description>MSI PRO B650M-B MATX，對應砌機組合中的「B650M 主板」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">主機板</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">B650M 主板</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-mb-b760m</id>
-        <name>ASRock B760M-HDV/M.2 MATX (DDR5)</name>
-        <category>主機板</category>
-        <price>690</price>
-        <image>img/categories/mb.jpg</image>
-        <image_alt>ASRock B760M-HDV/M.2 MATX (DDR5) 產品圖</image_alt>
-        <summary>砌機組合零件：B760M 主板。</summary>
-        <description>ASRock B760M-HDV/M.2 MATX (DDR5)，對應砌機組合中的「B760M 主板」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">主機板</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">B760M 主板</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-mb-x670</id>
-        <name>MSI MPG X670E CARBON WIFI ATX</name>
-        <category>主機板</category>
-        <price>2699</price>
-        <image>img/categories/mb.jpg</image>
-        <image_alt>MSI MPG X670E CARBON WIFI ATX 產品圖</image_alt>
-        <summary>砌機組合零件：X670 主板。</summary>
-        <description>MSI MPG X670E CARBON WIFI ATX，對應砌機組合中的「X670 主板」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">主機板</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">X670 主板</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-mb-z790</id>
-        <name>Gigabyte Z790 D ATX (DDR5)</name>
-        <category>主機板</category>
-        <price>1199</price>
-        <image>img/categories/mb.jpg</image>
-        <image_alt>Gigabyte Z790 D ATX (DDR5) 產品圖</image_alt>
-        <summary>砌機組合零件：Z790 主板。</summary>
-        <description>Gigabyte Z790 D ATX (DDR5)，對應砌機組合中的「Z790 主板」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">主機板</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">Z790 主板</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-mb-z790m</id>
-        <name>MSI Z790 GAMING PLUS WIFI ATX (DDR5)</name>
-        <category>主機板</category>
-        <price>1599</price>
-        <image>img/categories/mb.jpg</image>
-        <image_alt>MSI Z790 GAMING PLUS WIFI ATX (DDR5) 產品圖</image_alt>
-        <summary>砌機組合零件：Z790M 主板。</summary>
-        <description>MSI Z790 GAMING PLUS WIFI ATX (DDR5)，對應砌機組合中的「Z790M 主板」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">主機板</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">Z790M 主板</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-mb-z890</id>
-        <name>ASRock Z890 Pro-A WiFi ATX</name>
-        <category>主機板</category>
-        <price>1799</price>
-        <image>img/categories/mb.jpg</image>
-        <image_alt>ASRock Z890 Pro-A WiFi ATX 產品圖</image_alt>
-        <summary>砌機組合零件：Z890 主板。</summary>
-        <description>ASRock Z890 Pro-A WiFi ATX，對應砌機組合中的「Z890 主板」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">主機板</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">Z890 主板</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-gpu-rtx-5050-8gb</id>
-        <name>Manli Nebula GeForce RTX 5050 8GB GDDR6</name>
-        <category>顯示卡</category>
-        <price>3199</price>
         <image>img/categories/gpu.jpg</image>
-        <image_alt>Manli Nebula GeForce RTX 5050 8GB GDDR6 產品圖</image_alt>
-        <summary>砌機組合零件：RTX 5050 8GB。</summary>
-        <description>Manli Nebula GeForce RTX 5050 8GB GDDR6，對應砌機組合中的「RTX 5050 8GB」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Manli Nebula RTX 5050 8GB GDDR6 產品圖</image_alt>
+        <summary>砌機組合零件：Manli Nebula RTX 5050 8GB GDDR6。</summary>
+        <description>Manli Nebula RTX 5050 8GB GDDR6，對應 build.php 砌機組合的「顯示卡」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">顯示卡</spec>
-            <spec name="廠商">Manli</spec>
-            <spec name="對應砌機組合零件">RTX 5050 8GB</spec>
-            <spec name="產品編號">RTX5050-8GB-GDDR6-NEBULAX2</spec>
+            <spec name="廠商"></spec>
+            <spec name="對應砌機組合零件">Manli Nebula RTX 5050 8GB GDDR6</spec>
         </specs>
     </item>
     <item>
-        <id>part-gpu-rtx-5060-8gb</id>
-        <name>Manli Nebula GeForce RTX 5060 8GB GDDR7</name>
+        <id>part-gpu-msi-rtx-5060-8g-ventus-2x-oc-gddr7</id>
+        <name>MSI RTX 5060 8G VENTUS 2X OC GDDR7</name>
         <category>顯示卡</category>
-        <price>4199</price>
+        <price>4499</price>
         <image>img/categories/gpu.jpg</image>
-        <image_alt>Manli Nebula GeForce RTX 5060 8GB GDDR7 產品圖</image_alt>
-        <summary>砌機組合零件：RTX 5060 8GB。</summary>
-        <description>Manli Nebula GeForce RTX 5060 8GB GDDR7，對應砌機組合中的「RTX 5060 8GB」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>MSI RTX 5060 8G VENTUS 2X OC GDDR7 產品圖</image_alt>
+        <summary>砌機組合零件：MSI RTX 5060 8G VENTUS 2X OC GDDR7。</summary>
+        <description>MSI RTX 5060 8G VENTUS 2X OC GDDR7，對應 build.php 砌機組合的「顯示卡」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">顯示卡</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">RTX 5060 8GB</spec>
+            <spec name="廠商">MSI</spec>
+            <spec name="對應砌機組合零件">MSI RTX 5060 8G VENTUS 2X OC GDDR7</spec>
         </specs>
     </item>
     <item>
-        <id>part-gpu-rtx-5060-ti-8gb</id>
-        <name>Manli Nebula GeForce RTX 5060 Ti 8GB GDDR7</name>
+        <id>part-gpu-palt-rtx-5060-white-oc-8gb-gddr7</id>
+        <name>Palt RTX 5060 White OC 8GB GDDR7</name>
         <category>顯示卡</category>
-        <price>4799</price>
+        <price>4399</price>
         <image>img/categories/gpu.jpg</image>
-        <image_alt>Manli Nebula GeForce RTX 5060 Ti 8GB GDDR7 產品圖</image_alt>
-        <summary>砌機組合零件：RTX 5060 Ti 8GB。</summary>
-        <description>Manli Nebula GeForce RTX 5060 Ti 8GB GDDR7，對應砌機組合中的「RTX 5060 Ti 8GB」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Palt RTX 5060 White OC 8GB GDDR7 產品圖</image_alt>
+        <summary>砌機組合零件：Palt RTX 5060 White OC 8GB GDDR7。</summary>
+        <description>Palt RTX 5060 White OC 8GB GDDR7，對應 build.php 砌機組合的「顯示卡」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">顯示卡</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">RTX 5060 Ti 8GB</spec>
+            <spec name="廠商"></spec>
+            <spec name="對應砌機組合零件">Palt RTX 5060 White OC 8GB GDDR7</spec>
         </specs>
     </item>
     <item>
-        <id>part-gpu-rtx-5060-ti-16gb</id>
-        <name>Manli Nebula GeForce RTX 5060 Ti 16GB GDDR7</name>
-        <category>顯示卡</category>
-        <price>6899</price>
-        <image>img/categories/gpu.jpg</image>
-        <image_alt>Manli Nebula GeForce RTX 5060 Ti 16GB GDDR7 產品圖</image_alt>
-        <summary>砌機組合零件：RTX 5060 Ti 16GB。</summary>
-        <description>Manli Nebula GeForce RTX 5060 Ti 16GB GDDR7，對應砌機組合中的「RTX 5060 Ti 16GB」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">顯示卡</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">RTX 5060 Ti 16GB</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-gpu-rtx-5070-12gb</id>
-        <name>Manli Polar Fox GeForce RTX 5070 OC 12GB GDDR7</name>
-        <category>顯示卡</category>
-        <price>7999</price>
-        <image>img/categories/gpu.jpg</image>
-        <image_alt>Manli Polar Fox GeForce RTX 5070 OC 12GB GDDR7 產品圖</image_alt>
-        <summary>砌機組合零件：RTX 5070 12GB。</summary>
-        <description>Manli Polar Fox GeForce RTX 5070 OC 12GB GDDR7，對應砌機組合中的「RTX 5070 12GB」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">顯示卡</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">RTX 5070 12GB</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-gpu-rtx-5070-ti-16gb</id>
-        <name>Manli Polar Fox GeForce RTX 5070 Ti OC 16GB GDDR7</name>
-        <category>顯示卡</category>
-        <price>11199</price>
-        <image>img/categories/gpu.jpg</image>
-        <image_alt>Manli Polar Fox GeForce RTX 5070 Ti OC 16GB GDDR7 產品圖</image_alt>
-        <summary>砌機組合零件：RTX 5070 Ti 16GB。</summary>
-        <description>Manli Polar Fox GeForce RTX 5070 Ti OC 16GB GDDR7，對應砌機組合中的「RTX 5070 Ti 16GB」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">顯示卡</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">RTX 5070 Ti 16GB</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-gpu-rtx-5080-16gb</id>
-        <name>Manli Stellar GeForce RTX 5080 OC 16GB GDDR7</name>
-        <category>顯示卡</category>
-        <price>14499</price>
-        <image>img/categories/gpu.jpg</image>
-        <image_alt>Manli Stellar GeForce RTX 5080 OC 16GB GDDR7 產品圖</image_alt>
-        <summary>砌機組合零件：RTX 5080 16GB。</summary>
-        <description>Manli Stellar GeForce RTX 5080 OC 16GB GDDR7，對應砌機組合中的「RTX 5080 16GB」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">顯示卡</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">RTX 5080 16GB</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-gpu-rx-9060-xt-8gb</id>
-        <name>POWERCOLOR Reaper AMD Radeon™ RX 9060 XT 8GB GDDR6</name>
-        <category>顯示卡</category>
-        <price>3899</price>
-        <image>img/categories/gpu.jpg</image>
-        <image_alt>POWERCOLOR Reaper AMD Radeon™ RX 9060 XT 8GB GDDR6 產品圖</image_alt>
-        <summary>砌機組合零件：RX 9060 XT 8GB。</summary>
-        <description>POWERCOLOR Reaper AMD Radeon™ RX 9060 XT 8GB GDDR6，對應砌機組合中的「RX 9060 XT 8GB」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">顯示卡</spec>
-            <spec name="廠商">POWERCOLOR</spec>
-            <spec name="對應砌機組合零件">RX 9060 XT 8GB</spec>
-            <spec name="產品編號">RX9060XT-REAPER-8GB-GDDR6</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-gpu-rx-9060-xt-16gb</id>
-        <name>POWERCOLOR Reaper AMD Radeon™ RX 9060 XT 16GB GDDR6</name>
+        <id>part-gpu-powercolor-reaper-rx-9060-xt-16gb</id>
+        <name>PowerColor Reaper RX 9060 XT 16GB</name>
         <category>顯示卡</category>
         <price>5199</price>
         <image>img/categories/gpu.jpg</image>
-        <image_alt>POWERCOLOR Reaper AMD Radeon™ RX 9060 XT 16GB GDDR6 產品圖</image_alt>
-        <summary>砌機組合零件：RX 9060 XT 16GB。</summary>
-        <description>POWERCOLOR Reaper AMD Radeon™ RX 9060 XT 16GB GDDR6，對應砌機組合中的「RX 9060 XT 16GB」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>PowerColor Reaper RX 9060 XT 16GB 產品圖</image_alt>
+        <summary>砌機組合零件：PowerColor Reaper RX 9060 XT 16GB。</summary>
+        <description>PowerColor Reaper RX 9060 XT 16GB，對應 build.php 砌機組合的「顯示卡」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">顯示卡</spec>
-            <spec name="廠商">POWERCOLOR</spec>
-            <spec name="對應砌機組合零件">RX 9060 XT 16GB</spec>
-            <spec name="產品編號">RX9060XT-REAPER-16GB-GDDR6</spec>
+            <spec name="廠商">PowerColor</spec>
+            <spec name="對應砌機組合零件">PowerColor Reaper RX 9060 XT 16GB</spec>
         </specs>
     </item>
     <item>
-        <id>part-gpu-rx-9070-16gb</id>
-        <name>POWERCOLOR Reaper AMD Radeon™ RX 9070 16GB GDDR6</name>
+        <id>part-gpu-powercolor-reaper-rx-9060-xt-8gb</id>
+        <name>PowerColor Reaper RX 9060 XT 8GB</name>
         <category>顯示卡</category>
-        <price>5999</price>
+        <price>3899</price>
         <image>img/categories/gpu.jpg</image>
-        <image_alt>POWERCOLOR Reaper AMD Radeon™ RX 9070 16GB GDDR6 產品圖</image_alt>
-        <summary>砌機組合零件：RX 9070 16GB。</summary>
-        <description>POWERCOLOR Reaper AMD Radeon™ RX 9070 16GB GDDR6，對應砌機組合中的「RX 9070 16GB」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>PowerColor Reaper RX 9060 XT 8GB 產品圖</image_alt>
+        <summary>砌機組合零件：PowerColor Reaper RX 9060 XT 8GB。</summary>
+        <description>PowerColor Reaper RX 9060 XT 8GB，對應 build.php 砌機組合的「顯示卡」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">顯示卡</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">RX 9070 16GB</spec>
+            <spec name="廠商">PowerColor</spec>
+            <spec name="對應砌機組合零件">PowerColor Reaper RX 9060 XT 8GB</spec>
         </specs>
     </item>
     <item>
-        <id>part-gpu-rx-9070-xt-16gb</id>
-        <name>POWERCOLOR Reaper AMD Radeon™ RX 9070 XT 16GB GDDR6</name>
+        <id>part-gpu-powercolor-reaper-rx-9070-xt-16gb</id>
+        <name>PowerColor Reaper RX 9070 XT 16GB</name>
         <category>顯示卡</category>
         <price>7899</price>
         <image>img/categories/gpu.jpg</image>
-        <image_alt>POWERCOLOR Reaper AMD Radeon™ RX 9070 XT 16GB GDDR6 產品圖</image_alt>
-        <summary>砌機組合零件：RX 9070 XT 16GB。</summary>
-        <description>POWERCOLOR Reaper AMD Radeon™ RX 9070 XT 16GB GDDR6，對應砌機組合中的「RX 9070 XT 16GB」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>PowerColor Reaper RX 9070 XT 16GB 產品圖</image_alt>
+        <summary>砌機組合零件：PowerColor Reaper RX 9070 XT 16GB。</summary>
+        <description>PowerColor Reaper RX 9070 XT 16GB，對應 build.php 砌機組合的「顯示卡」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">顯示卡</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">RX 9070 XT 16GB</spec>
+            <spec name="廠商">PowerColor</spec>
+            <spec name="對應砌機組合零件">PowerColor Reaper RX 9070 XT 16GB</spec>
         </specs>
     </item>
     <item>
-        <id>part-ram-16gb-ddr5</id>
-        <name>OCPC VOLARE 1x16GB 5600MHz CL46 DDR5 - Black</name>
+        <id>part-gpu-sapphire-pure-rx-9070-16gb-oc</id>
+        <name>Sapphire PURE RX 9070 16GB OC</name>
+        <category>顯示卡</category>
+        <price>7099</price>
+        <image>img/categories/gpu.jpg</image>
+        <image_alt>Sapphire PURE RX 9070 16GB OC 產品圖</image_alt>
+        <summary>砌機組合零件：Sapphire PURE RX 9070 16GB OC。</summary>
+        <description>Sapphire PURE RX 9070 16GB OC，對應 build.php 砌機組合的「顯示卡」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">顯示卡</spec>
+            <spec name="廠商">Sapphire</spec>
+            <spec name="對應砌機組合零件">Sapphire PURE RX 9070 16GB OC</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-ram-adata-ddr5-16gb-5600mhz-cl46</id>
+        <name>ADATA DDR5 16GB 5600MHz CL46</name>
         <category>記憶體</category>
-        <price>1520</price>
+        <price>1799</price>
         <image>img/categories/ram.jpg</image>
-        <image_alt>OCPC VOLARE 1x16GB 5600MHz CL46 DDR5 - Black 產品圖</image_alt>
-        <summary>砌機組合零件：16GB DDR5。</summary>
-        <description>OCPC VOLARE 1x16GB 5600MHz CL46 DDR5 - Black，對應砌機組合中的「16GB DDR5」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>ADATA DDR5 16GB 5600MHz CL46 產品圖</image_alt>
+        <summary>砌機組合零件：ADATA DDR5 16GB 5600MHz CL46。</summary>
+        <description>ADATA DDR5 16GB 5600MHz CL46，對應 build.php 砌機組合的「記憶體」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">記憶體</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">16GB DDR5</spec>
+            <spec name="廠商">ADATA</spec>
+            <spec name="對應砌機組合零件">ADATA DDR5 16GB 5600MHz CL46</spec>
         </specs>
     </item>
     <item>
-        <id>part-ram-32gb-ddr5</id>
-        <name>ACER UD200 32GB (1 x 32GB) DDR5 5600MHz CL46</name>
+        <id>part-ram-adata-lancer-blade-ddr5-32gb-5600mhz</id>
+        <name>ADATA Lancer Blade DDR5 32GB 5600MHz</name>
         <category>記憶體</category>
-        <price>2999</price>
+        <price>3899</price>
         <image>img/categories/ram.jpg</image>
-        <image_alt>ACER UD200 32GB (1 x 32GB) DDR5 5600MHz CL46 產品圖</image_alt>
-        <summary>砌機組合零件：32GB DDR5。</summary>
-        <description>ACER UD200 32GB (1 x 32GB) DDR5 5600MHz CL46，對應砌機組合中的「32GB DDR5」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>ADATA Lancer Blade DDR5 32GB 5600MHz 產品圖</image_alt>
+        <summary>砌機組合零件：ADATA Lancer Blade DDR5 32GB 5600MHz。</summary>
+        <description>ADATA Lancer Blade DDR5 32GB 5600MHz，對應 build.php 砌機組合的「記憶體」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">記憶體</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">32GB DDR5</spec>
+            <spec name="廠商">ADATA</spec>
+            <spec name="對應砌機組合零件">ADATA Lancer Blade DDR5 32GB 5600MHz</spec>
         </specs>
     </item>
     <item>
-        <id>part-ram-64gb-ddr5</id>
-        <name>Klevv BOLT V DDR5 6000MHz 64GB (32GB x2) CL30 - Black</name>
+        <id>part-ram-g-skill-trident-z5-rgb-ddr5-64gb-6000mhz</id>
+        <name>G.SKILL Trident Z5 RGB DDR5 64GB 6000MHz</name>
         <category>記憶體</category>
-        <price>8299</price>
+        <price>9999</price>
         <image>img/categories/ram.jpg</image>
-        <image_alt>Klevv BOLT V DDR5 6000MHz 64GB (32GB x2) CL30 - Black 產品圖</image_alt>
-        <summary>砌機組合零件：64GB DDR5。</summary>
-        <description>Klevv BOLT V DDR5 6000MHz 64GB (32GB x2) CL30 - Black，對應砌機組合中的「64GB DDR5」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>G.SKILL Trident Z5 RGB DDR5 64GB 6000MHz 產品圖</image_alt>
+        <summary>砌機組合零件：G.SKILL Trident Z5 RGB DDR5 64GB 6000MHz。</summary>
+        <description>G.SKILL Trident Z5 RGB DDR5 64GB 6000MHz，對應 build.php 砌機組合的「記憶體」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">記憶體</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">64GB DDR5</spec>
+            <spec name="廠商"></spec>
+            <spec name="對應砌機組合零件">G.SKILL Trident Z5 RGB DDR5 64GB 6000MHz</spec>
         </specs>
     </item>
     <item>
-        <id>part-psu-450w</id>
-        <name>FSP SFX PRO 450W 80Plus Bronze PSU</name>
-        <category>火牛</category>
-        <price>490</price>
-        <image>img/categories/psu.jpg</image>
-        <image_alt>FSP SFX PRO 450W 80Plus Bronze PSU 產品圖</image_alt>
-        <summary>砌機組合零件：450W 電源。</summary>
-        <description>FSP SFX PRO 450W 80Plus Bronze PSU，對應砌機組合中的「450W 電源」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <id>part-ram-klevv-cras-v-rgb-ddr5-32gb-6000mhz-cl28</id>
+        <name>KLEVV CRAS V RGB DDR5 32GB 6000MHz CL28</name>
+        <category>記憶體</category>
+        <price>4499</price>
+        <image>img/categories/ram.jpg</image>
+        <image_alt>KLEVV CRAS V RGB DDR5 32GB 6000MHz CL28 產品圖</image_alt>
+        <summary>砌機組合零件：KLEVV CRAS V RGB DDR5 32GB 6000MHz CL28。</summary>
+        <description>KLEVV CRAS V RGB DDR5 32GB 6000MHz CL28，對應 build.php 砌機組合的「記憶體」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">火牛</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">450W 電源</spec>
+            <spec name="類別">記憶體</spec>
+            <spec name="廠商">KLEVV</spec>
+            <spec name="對應砌機組合零件">KLEVV CRAS V RGB DDR5 32GB 6000MHz CL28</spec>
         </specs>
     </item>
     <item>
-        <id>part-psu-500w</id>
-        <name>SilverStone Extreme 500 Bronze 80 PLUS 500W SFX PSU</name>
-        <category>火牛</category>
-        <price>499</price>
-        <image>img/categories/psu.jpg</image>
-        <image_alt>SilverStone Extreme 500 Bronze 80 PLUS 500W SFX PSU 產品圖</image_alt>
-        <summary>砌機組合零件：500W 電源。</summary>
-        <description>SilverStone Extreme 500 Bronze 80 PLUS 500W SFX PSU，對應砌機組合中的「500W 電源」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <id>part-ram-klevv-cras-v-rgb-ddr5-64gb-6000mhz-cl30</id>
+        <name>KLEVV CRAS V RGB DDR5 64GB 6000MHz CL30</name>
+        <category>記憶體</category>
+        <price>8599</price>
+        <image>img/categories/ram.jpg</image>
+        <image_alt>KLEVV CRAS V RGB DDR5 64GB 6000MHz CL30 產品圖</image_alt>
+        <summary>砌機組合零件：KLEVV CRAS V RGB DDR5 64GB 6000MHz CL30。</summary>
+        <description>KLEVV CRAS V RGB DDR5 64GB 6000MHz CL30，對應 build.php 砌機組合的「記憶體」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">火牛</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">500W 電源</spec>
+            <spec name="類別">記憶體</spec>
+            <spec name="廠商">KLEVV</spec>
+            <spec name="對應砌機組合零件">KLEVV CRAS V RGB DDR5 64GB 6000MHz CL30</spec>
         </specs>
     </item>
     <item>
-        <id>part-psu-550w</id>
-        <name>MSI MAG A550BN 80Plus Bronze 550W PSU</name>
-        <category>火牛</category>
+        <id>part-ram-klevv-ddr4-16gb-3200mhz-cl22</id>
+        <name>KLEVV DDR4 16GB 3200MHz CL22</name>
+        <category>記憶體</category>
+        <price>1099</price>
+        <image>img/categories/ram.jpg</image>
+        <image_alt>KLEVV DDR4 16GB 3200MHz CL22 產品圖</image_alt>
+        <summary>砌機組合零件：KLEVV DDR4 16GB 3200MHz CL22。</summary>
+        <description>KLEVV DDR4 16GB 3200MHz CL22，對應 build.php 砌機組合的「記憶體」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">記憶體</spec>
+            <spec name="廠商">KLEVV</spec>
+            <spec name="對應砌機組合零件">KLEVV DDR4 16GB 3200MHz CL22</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-ram-ocpc-volare-ddr5-16gb-6000mhz</id>
+        <name>OCPC VOLARE DDR5 16GB 6000MHz</name>
+        <category>記憶體</category>
+        <price>1699</price>
+        <image>img/categories/ram.jpg</image>
+        <image_alt>OCPC VOLARE DDR5 16GB 6000MHz 產品圖</image_alt>
+        <summary>砌機組合零件：OCPC VOLARE DDR5 16GB 6000MHz。</summary>
+        <description>OCPC VOLARE DDR5 16GB 6000MHz，對應 build.php 砌機組合的「記憶體」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">記憶體</spec>
+            <spec name="廠商"></spec>
+            <spec name="對應砌機組合零件">OCPC VOLARE DDR5 16GB 6000MHz</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-ram-ocpc-xt-ii-ddr4-16gb-3200mhz</id>
+        <name>OCPC XT II DDR4 16GB 3200MHz</name>
+        <category>記憶體</category>
+        <price>1099</price>
+        <image>img/categories/ram.jpg</image>
+        <image_alt>OCPC XT II DDR4 16GB 3200MHz 產品圖</image_alt>
+        <summary>砌機組合零件：OCPC XT II DDR4 16GB 3200MHz。</summary>
+        <description>OCPC XT II DDR4 16GB 3200MHz，對應 build.php 砌機組合的「記憶體」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">記憶體</spec>
+            <spec name="廠商"></spec>
+            <spec name="對應砌機組合零件">OCPC XT II DDR4 16GB 3200MHz</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-psu-antec-csk550-550w-80plus-bronze</id>
+        <name>Antec CSK550 550W 80Plus Bronze</name>
+        <category>電源供應器</category>
         <price>349</price>
         <image>img/categories/psu.jpg</image>
-        <image_alt>MSI MAG A550BN 80Plus Bronze 550W PSU 產品圖</image_alt>
-        <summary>砌機組合零件：550W 電源。</summary>
-        <description>MSI MAG A550BN 80Plus Bronze 550W PSU，對應砌機組合中的「550W 電源」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Antec CSK550 550W 80Plus Bronze 產品圖</image_alt>
+        <summary>砌機組合零件：Antec CSK550 550W 80Plus Bronze。</summary>
+        <description>Antec CSK550 550W 80Plus Bronze，對應 build.php 砌機組合的「電源供應器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">火牛</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">550W 電源</spec>
+            <spec name="類別">電源供應器</spec>
+            <spec name="廠商">Antec</spec>
+            <spec name="對應砌機組合零件">Antec CSK550 550W 80Plus Bronze</spec>
         </specs>
     </item>
     <item>
-        <id>part-psu-650w</id>
-        <name>Antec Cuprum Strike CSK650 DC 650W 80Plus Bronze PSU</name>
-        <category>火牛</category>
+        <id>part-psu-antec-csk650-650w-80plus-bronze</id>
+        <name>Antec CSK650 650W 80Plus Bronze</name>
+        <category>電源供應器</category>
         <price>399</price>
         <image>img/categories/psu.jpg</image>
-        <image_alt>Antec Cuprum Strike CSK650 DC 650W 80Plus Bronze PSU 產品圖</image_alt>
-        <summary>砌機組合零件：650W 電源。</summary>
-        <description>Antec Cuprum Strike CSK650 DC 650W 80Plus Bronze PSU，對應砌機組合中的「650W 電源」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Antec CSK650 650W 80Plus Bronze 產品圖</image_alt>
+        <summary>砌機組合零件：Antec CSK650 650W 80Plus Bronze。</summary>
+        <description>Antec CSK650 650W 80Plus Bronze，對應 build.php 砌機組合的「電源供應器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">火牛</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">650W 電源</spec>
+            <spec name="類別">電源供應器</spec>
+            <spec name="廠商">Antec</spec>
+            <spec name="對應砌機組合零件">Antec CSK650 650W 80Plus Bronze</spec>
         </specs>
     </item>
     <item>
-        <id>part-psu-750w</id>
-        <name>Thermaltake Smart BX3 Pro SE 750W ATX3.1 PCIe Gen 5.1 Bronze PSU</name>
-        <category>火牛</category>
-        <price>399</price>
+        <id>part-psu-asus-prime-750w-80plus-bronze</id>
+        <name>ASUS Prime 750W 80Plus Bronze</name>
+        <category>電源供應器</category>
+        <price>609</price>
         <image>img/categories/psu.jpg</image>
-        <image_alt>Thermaltake Smart BX3 Pro SE 750W ATX3.1 PCIe Gen 5.1 Bronze PSU 產品圖</image_alt>
-        <summary>砌機組合零件：750W 電源。</summary>
-        <description>Thermaltake Smart BX3 Pro SE 750W ATX3.1 PCIe Gen 5.1 Bronze PSU，對應砌機組合中的「750W 電源」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>ASUS Prime 750W 80Plus Bronze 產品圖</image_alt>
+        <summary>砌機組合零件：ASUS Prime 750W 80Plus Bronze。</summary>
+        <description>ASUS Prime 750W 80Plus Bronze，對應 build.php 砌機組合的「電源供應器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">火牛</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">750W 電源</spec>
+            <spec name="類別">電源供應器</spec>
+            <spec name="廠商">ASUS</spec>
+            <spec name="對應砌機組合零件">ASUS Prime 750W 80Plus Bronze</spec>
         </specs>
     </item>
     <item>
-        <id>part-psu-850w</id>
-        <name>Cooler Master MWE Gold 850 V3 ATX 3.1 850W 80PLUS Gold PSU - Black</name>
-        <category>火牛</category>
-        <price>549</price>
+        <id>part-psu-asus-rog-thor-1000w-platinum-iii</id>
+        <name>ASUS ROG Thor 1000W Platinum III</name>
+        <category>電源供應器</category>
+        <price>3049</price>
         <image>img/categories/psu.jpg</image>
-        <image_alt>Cooler Master MWE Gold 850 V3 ATX 3.1 850W 80PLUS Gold PSU - Black 產品圖</image_alt>
-        <summary>砌機組合零件：850W 電源。</summary>
-        <description>Cooler Master MWE Gold 850 V3 ATX 3.1 850W 80PLUS Gold PSU - Black，對應砌機組合中的「850W 電源」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>ASUS ROG Thor 1000W Platinum III 產品圖</image_alt>
+        <summary>砌機組合零件：ASUS ROG Thor 1000W Platinum III。</summary>
+        <description>ASUS ROG Thor 1000W Platinum III，對應 build.php 砌機組合的「電源供應器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">火牛</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">850W 電源</spec>
+            <spec name="類別">電源供應器</spec>
+            <spec name="廠商">ASUS</spec>
+            <spec name="對應砌機組合零件">ASUS ROG Thor 1000W Platinum III</spec>
         </specs>
     </item>
     <item>
-        <id>part-psu-1000w</id>
-        <name>Antec Cuprum Strike CSK1000 PRO ATX3.1 1000W 80Plus Bronze SEMI-MODULAR PSU</name>
-        <category>火牛</category>
-        <price>799</price>
+        <id>part-psu-cooler-master-elite-gold-1000-1000w-atx3-1</id>
+        <name>Cooler Master ELITE GOLD 1000 1000W ATX3.1</name>
+        <category>電源供應器</category>
+        <price>849</price>
         <image>img/categories/psu.jpg</image>
-        <image_alt>Antec Cuprum Strike CSK1000 PRO ATX3.1 1000W 80Plus Bronze SEMI-MODULAR PSU 產品圖</image_alt>
-        <summary>砌機組合零件：1000W 電源。</summary>
-        <description>Antec Cuprum Strike CSK1000 PRO ATX3.1 1000W 80Plus Bronze SEMI-MODULAR PSU，對應砌機組合中的「1000W 電源」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Cooler Master ELITE GOLD 1000 1000W ATX3.1 產品圖</image_alt>
+        <summary>砌機組合零件：Cooler Master ELITE GOLD 1000 1000W ATX3.1。</summary>
+        <description>Cooler Master ELITE GOLD 1000 1000W ATX3.1，對應 build.php 砌機組合的「電源供應器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">火牛</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">1000W 電源</spec>
+            <spec name="類別">電源供應器</spec>
+            <spec name="廠商">Cooler Master</spec>
+            <spec name="對應砌機組合零件">Cooler Master ELITE GOLD 1000 1000W ATX3.1</spec>
         </specs>
     </item>
     <item>
-        <id>part-psu-1200w</id>
-        <name>Cooler Master ELITE GOLD 1200 1200w ATX3.1 80PLUS Gold PSU</name>
-        <category>火牛</category>
-        <price>1199</price>
+        <id>part-psu-cooler-master-mwe-gold-750-v3-750w</id>
+        <name>Cooler Master MWE Gold 750 V3 750W</name>
+        <category>電源供應器</category>
+        <price>499</price>
         <image>img/categories/psu.jpg</image>
-        <image_alt>Cooler Master ELITE GOLD 1200 1200w ATX3.1 80PLUS Gold PSU 產品圖</image_alt>
-        <summary>砌機組合零件：1200W 電源。</summary>
-        <description>Cooler Master ELITE GOLD 1200 1200w ATX3.1 80PLUS Gold PSU，對應砌機組合中的「1200W 電源」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Cooler Master MWE Gold 750 V3 750W 產品圖</image_alt>
+        <summary>砌機組合零件：Cooler Master MWE Gold 750 V3 750W。</summary>
+        <description>Cooler Master MWE Gold 750 V3 750W，對應 build.php 砌機組合的「電源供應器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">火牛</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">1200W 電源</spec>
+            <spec name="類別">電源供應器</spec>
+            <spec name="廠商">Cooler Master</spec>
+            <spec name="對應砌機組合零件">Cooler Master MWE Gold 750 V3 750W</spec>
         </specs>
     </item>
     <item>
-        <id>part-hdd-4tb-hdd</id>
-        <name>Toshiba DT02ABA400 4TB 5400rpm 128MB 3.5 Inch HDD</name>
-        <category>內置硬碟機</category>
-        <price>1399</price>
-        <image>img/categories/hdd.jpg</image>
-        <image_alt>Toshiba DT02ABA400 4TB 5400rpm 128MB 3.5 Inch HDD 產品圖</image_alt>
-        <summary>砌機組合零件：4TB HDD。</summary>
-        <description>Toshiba DT02ABA400 4TB 5400rpm 128MB 3.5 Inch HDD，對應砌機組合中的「4TB HDD」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <id>part-psu-cooler-master-v550-gold-v2-white</id>
+        <name>Cooler Master V550 GOLD-V2 White</name>
+        <category>電源供應器</category>
+        <price>299</price>
+        <image>img/categories/psu.jpg</image>
+        <image_alt>Cooler Master V550 GOLD-V2 White 產品圖</image_alt>
+        <summary>砌機組合零件：Cooler Master V550 GOLD-V2 White。</summary>
+        <description>Cooler Master V550 GOLD-V2 White，對應 build.php 砌機組合的「電源供應器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">內置硬碟機</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">4TB HDD</spec>
+            <spec name="類別">電源供應器</spec>
+            <spec name="廠商">Cooler Master</spec>
+            <spec name="對應砌機組合零件">Cooler Master V550 GOLD-V2 White</spec>
         </specs>
     </item>
     <item>
-        <id>part-ssd-1tb-ssd</id>
-        <name>OCPC XTL-200 512GB 2.5" SATA III SSD - Black</name>
+        <id>part-psu-fsp-vita-gm-1000w-80-plus-gold</id>
+        <name>FSP VITA GM 1000W 80 PLUS Gold</name>
+        <category>電源供應器</category>
+        <price>1200</price>
+        <image>img/categories/psu.jpg</image>
+        <image_alt>FSP VITA GM 1000W 80 PLUS Gold 產品圖</image_alt>
+        <summary>砌機組合零件：FSP VITA GM 1000W 80 PLUS Gold。</summary>
+        <description>FSP VITA GM 1000W 80 PLUS Gold，對應 build.php 砌機組合的「電源供應器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">電源供應器</spec>
+            <spec name="廠商">FSP</spec>
+            <spec name="對應砌機組合零件">FSP VITA GM 1000W 80 PLUS Gold</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-psu-thermaltake-toughpower-x3-se-750w-gold</id>
+        <name>Thermaltake TOUGHPOWER X3 SE 750W Gold</name>
+        <category>電源供應器</category>
+        <price>599</price>
+        <image>img/categories/psu.jpg</image>
+        <image_alt>Thermaltake TOUGHPOWER X3 SE 750W Gold 產品圖</image_alt>
+        <summary>砌機組合零件：Thermaltake TOUGHPOWER X3 SE 750W Gold。</summary>
+        <description>Thermaltake TOUGHPOWER X3 SE 750W Gold，對應 build.php 砌機組合的「電源供應器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">電源供應器</spec>
+            <spec name="廠商">Thermaltake</spec>
+            <spec name="對應砌機組合零件">Thermaltake TOUGHPOWER X3 SE 750W Gold</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-ssd-adata-legend-860-1tb-pcie-gen4-nvme</id>
+        <name>ADATA LEGEND 860 1TB PCIe Gen4 NVMe</name>
         <category>SSD固態硬碟</category>
-        <price>640</price>
+        <price>1229</price>
         <image>img/categories/ssd.jpg</image>
-        <image_alt>OCPC XTL-200 512GB 2.5" SATA III SSD - Black 產品圖</image_alt>
-        <summary>砌機組合零件：1TB SSD。</summary>
-        <description>OCPC XTL-200 512GB 2.5" SATA III SSD - Black，對應砌機組合中的「1TB SSD」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>ADATA LEGEND 860 1TB PCIe Gen4 NVMe 產品圖</image_alt>
+        <summary>砌機組合零件：ADATA LEGEND 860 1TB PCIe Gen4 NVMe。</summary>
+        <description>ADATA LEGEND 860 1TB PCIe Gen4 NVMe，對應 build.php 砌機組合的「SSD固態硬碟」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">SSD固態硬碟</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">1TB SSD</spec>
+            <spec name="廠商">ADATA</spec>
+            <spec name="對應砌機組合零件">ADATA LEGEND 860 1TB PCIe Gen4 NVMe</spec>
         </specs>
     </item>
     <item>
-        <id>part-ssd-1tb-nvme-ssd</id>
-        <name>Biwin Black Opal NV3500 512GB 3D TLC NVMe M.2 2280 PCIe 3.0 x 4 SSD</name>
+        <id>part-ssd-biwin-nv3500-512gb-nvme-m-2</id>
+        <name>Biwin NV3500 512GB NVMe M.2</name>
         <category>SSD固態硬碟</category>
         <price>699</price>
         <image>img/categories/ssd.jpg</image>
-        <image_alt>Biwin Black Opal NV3500 512GB 3D TLC NVMe M.2 2280 PCIe 3.0 x 4 SSD 產品圖</image_alt>
-        <summary>砌機組合零件：1TB NVMe SSD。</summary>
-        <description>Biwin Black Opal NV3500 512GB 3D TLC NVMe M.2 2280 PCIe 3.0 x 4 SSD，對應砌機組合中的「1TB NVMe SSD」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Biwin NV3500 512GB NVMe M.2 產品圖</image_alt>
+        <summary>砌機組合零件：Biwin NV3500 512GB NVMe M.2。</summary>
+        <description>Biwin NV3500 512GB NVMe M.2，對應 build.php 砌機組合的「SSD固態硬碟」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">SSD固態硬碟</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">1TB NVMe SSD</spec>
+            <spec name="廠商"></spec>
+            <spec name="對應砌機組合零件">Biwin NV3500 512GB NVMe M.2</spec>
         </specs>
     </item>
     <item>
-        <id>part-ssd-2tb-nvme-ssd</id>
-        <name>OCPC MBL-401 2TB GEN4x4 NVMe PCIe M.2 SSD - Black</name>
+        <id>part-ssd-crucial-e100-1tb-pcie-gen4-nvme</id>
+        <name>Crucial E100 1TB PCIe Gen4 NVMe</name>
         <category>SSD固態硬碟</category>
-        <price>1980</price>
+        <price>1199</price>
         <image>img/categories/ssd.jpg</image>
-        <image_alt>OCPC MBL-401 2TB GEN4x4 NVMe PCIe M.2 SSD - Black 產品圖</image_alt>
-        <summary>砌機組合零件：2TB NVMe SSD。</summary>
-        <description>OCPC MBL-401 2TB GEN4x4 NVMe PCIe M.2 SSD - Black，對應砌機組合中的「2TB NVMe SSD」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Crucial E100 1TB PCIe Gen4 NVMe 產品圖</image_alt>
+        <summary>砌機組合零件：Crucial E100 1TB PCIe Gen4 NVMe。</summary>
+        <description>Crucial E100 1TB PCIe Gen4 NVMe，對應 build.php 砌機組合的「SSD固態硬碟」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">SSD固態硬碟</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">2TB NVMe SSD</spec>
+            <spec name="廠商">Crucial</spec>
+            <spec name="對應砌機組合零件">Crucial E100 1TB PCIe Gen4 NVMe</spec>
         </specs>
     </item>
     <item>
-        <id>part-ssd-4tb-nvme-ssd</id>
-        <name>Corsair MP600 CORE XT 4TB PCIe 4.0 (Gen4) x4 NVMe M.2 SSD</name>
+        <id>part-ssd-crucial-p510-1tb-pcie-gen5-nvme</id>
+        <name>Crucial P510 1TB PCIe Gen5 NVMe</name>
         <category>SSD固態硬碟</category>
-        <price>4199</price>
+        <price>1449</price>
         <image>img/categories/ssd.jpg</image>
-        <image_alt>Corsair MP600 CORE XT 4TB PCIe 4.0 (Gen4) x4 NVMe M.2 SSD 產品圖</image_alt>
-        <summary>砌機組合零件：4TB NVMe SSD。</summary>
-        <description>Corsair MP600 CORE XT 4TB PCIe 4.0 (Gen4) x4 NVMe M.2 SSD，對應砌機組合中的「4TB NVMe SSD」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Crucial P510 1TB PCIe Gen5 NVMe 產品圖</image_alt>
+        <summary>砌機組合零件：Crucial P510 1TB PCIe Gen5 NVMe。</summary>
+        <description>Crucial P510 1TB PCIe Gen5 NVMe，對應 build.php 砌機組合的「SSD固態硬碟」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">SSD固態硬碟</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">4TB NVMe SSD</spec>
+            <spec name="廠商">Crucial</spec>
+            <spec name="對應砌機組合零件">Crucial P510 1TB PCIe Gen5 NVMe</spec>
         </specs>
     </item>
     <item>
-        <id>part-case-itx</id>
-        <name>SilverStone SG13B ITX Case</name>
+        <id>part-ssd-crucial-p510-2tb-pcie-gen5-nvme</id>
+        <name>Crucial P510 2TB PCIe Gen5 NVMe</name>
+        <category>SSD固態硬碟</category>
+        <price>2499</price>
+        <image>img/categories/ssd.jpg</image>
+        <image_alt>Crucial P510 2TB PCIe Gen5 NVMe 產品圖</image_alt>
+        <summary>砌機組合零件：Crucial P510 2TB PCIe Gen5 NVMe。</summary>
+        <description>Crucial P510 2TB PCIe Gen5 NVMe，對應 build.php 砌機組合的「SSD固態硬碟」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">SSD固態硬碟</spec>
+            <spec name="廠商">Crucial</spec>
+            <spec name="對應砌機組合零件">Crucial P510 2TB PCIe Gen5 NVMe</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-ssd-msi-spatium-m450-1tb-pcie-4-0-nvme</id>
+        <name>MSI SPATIUM M450 1TB PCIe 4.0 NVMe</name>
+        <category>SSD固態硬碟</category>
+        <price>1299</price>
+        <image>img/categories/ssd.jpg</image>
+        <image_alt>MSI SPATIUM M450 1TB PCIe 4.0 NVMe 產品圖</image_alt>
+        <summary>砌機組合零件：MSI SPATIUM M450 1TB PCIe 4.0 NVMe。</summary>
+        <description>MSI SPATIUM M450 1TB PCIe 4.0 NVMe，對應 build.php 砌機組合的「SSD固態硬碟」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">SSD固態硬碟</spec>
+            <spec name="廠商">MSI</spec>
+            <spec name="對應砌機組合零件">MSI SPATIUM M450 1TB PCIe 4.0 NVMe</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-case-antec-constellation-c2m-argb-black</id>
+        <name>Antec CONSTELLATION C2M ARGB - Black</name>
         <category>機箱</category>
-        <price>395</price>
+        <price>449</price>
         <image>img/categories/case.jpg</image>
-        <image_alt>SilverStone SG13B ITX Case 產品圖</image_alt>
-        <summary>砌機組合零件：細機箱。</summary>
-        <description>SilverStone SG13B ITX Case，對應砌機組合中的「細機箱」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Antec CONSTELLATION C2M ARGB - Black 產品圖</image_alt>
+        <summary>砌機組合零件：Antec CONSTELLATION C2M ARGB - Black。</summary>
+        <description>Antec CONSTELLATION C2M ARGB - Black，對應 build.php 砌機組合的「機箱」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">機箱</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">細機箱</spec>
+            <spec name="廠商">Antec</spec>
+            <spec name="對應砌機組合零件">Antec CONSTELLATION C2M ARGB - Black</spec>
         </specs>
     </item>
     <item>
-        <id>part-case-office</id>
-        <name>darkFlash DK353 MINI MATX Case - Black (無風扇)</name>
+        <id>part-case-antec-constellation-c2m-argb-white</id>
+        <name>Antec CONSTELLATION C2M ARGB - White</name>
         <category>機箱</category>
-        <price>299</price>
+        <price>449</price>
         <image>img/categories/case.jpg</image>
-        <image_alt>darkFlash DK353 MINI MATX Case - Black (無風扇) 產品圖</image_alt>
-        <summary>砌機組合零件：文書機箱。</summary>
-        <description>darkFlash DK353 MINI MATX Case - Black (無風扇)，對應砌機組合中的「文書機箱」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Antec CONSTELLATION C2M ARGB - White 產品圖</image_alt>
+        <summary>砌機組合零件：Antec CONSTELLATION C2M ARGB - White。</summary>
+        <description>Antec CONSTELLATION C2M ARGB - White，對應 build.php 砌機組合的「機箱」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">機箱</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">文書機箱</spec>
+            <spec name="廠商">Antec</spec>
+            <spec name="對應砌機組合零件">Antec CONSTELLATION C2M ARGB - White</spec>
         </specs>
     </item>
     <item>
-        <id>part-case-entry-atx</id>
-        <name>ANTEC VSK4000B-U3 ATX case</name>
+        <id>part-case-antec-st20m-mid-tower-case</id>
+        <name>Antec ST20M Mid Tower Case</name>
         <category>機箱</category>
-        <price>260</price>
+        <price>199</price>
         <image>img/categories/case.jpg</image>
-        <image_alt>ANTEC VSK4000B-U3 ATX case 產品圖</image_alt>
-        <summary>砌機組合零件：入門電競機箱。</summary>
-        <description>ANTEC VSK4000B-U3 ATX case，對應砌機組合中的「入門電競機箱」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Antec ST20M Mid Tower Case 產品圖</image_alt>
+        <summary>砌機組合零件：Antec ST20M Mid Tower Case。</summary>
+        <description>Antec ST20M Mid Tower Case，對應 build.php 砌機組合的「機箱」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">機箱</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">入門電競機箱</spec>
+            <spec name="廠商">Antec</spec>
+            <spec name="對應砌機組合零件">Antec ST20M Mid Tower Case</spec>
         </specs>
     </item>
     <item>
-        <id>part-case-gaming-atx</id>
-        <name>Cooler Master MASTERBOX 500 Tempered Glass ATX</name>
+        <id>part-case-asus-tuf-gaming-gt301-argb-atx-case</id>
+        <name>ASUS TUF Gaming GT301 ARGB ATX Case</name>
         <category>機箱</category>
-        <price>499</price>
+        <price>799</price>
         <image>img/categories/case.jpg</image>
-        <image_alt>Cooler Master MASTERBOX 500 Tempered Glass ATX 產品圖</image_alt>
-        <summary>砌機組合零件：電競機箱。</summary>
-        <description>Cooler Master MASTERBOX 500 Tempered Glass ATX，對應砌機組合中的「電競機箱」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>ASUS TUF Gaming GT301 ARGB ATX Case 產品圖</image_alt>
+        <summary>砌機組合零件：ASUS TUF Gaming GT301 ARGB ATX Case。</summary>
+        <description>ASUS TUF Gaming GT301 ARGB ATX Case，對應 build.php 砌機組合的「機箱」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">機箱</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">電競機箱</spec>
+            <spec name="廠商">ASUS</spec>
+            <spec name="對應砌機組合零件">ASUS TUF Gaming GT301 ARGB ATX Case</spec>
         </specs>
     </item>
     <item>
-        <id>part-case-r6-atx</id>
-        <name>Cooler Master MasterBox 600 ARGB ATX - Black</name>
+        <id>part-case-asus-tuf-gaming-gt502-horizon-white-atx</id>
+        <name>ASUS TUF Gaming GT502 Horizon White ATX</name>
         <category>機箱</category>
-        <price>649</price>
+        <price>1299</price>
         <image>img/categories/case.jpg</image>
-        <image_alt>Cooler Master MasterBox 600 ARGB ATX - Black 產品圖</image_alt>
-        <summary>砌機組合零件：R6 電競機箱。</summary>
-        <description>Cooler Master MasterBox 600 ARGB ATX - Black，對應砌機組合中的「R6 電競機箱」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>ASUS TUF Gaming GT502 Horizon White ATX 產品圖</image_alt>
+        <summary>砌機組合零件：ASUS TUF Gaming GT502 Horizon White ATX。</summary>
+        <description>ASUS TUF Gaming GT502 Horizon White ATX，對應 build.php 砌機組合的「機箱」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">機箱</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">R6 電競機箱</spec>
+            <spec name="廠商">ASUS</spec>
+            <spec name="對應砌機組合零件">ASUS TUF Gaming GT502 Horizon White ATX</spec>
         </specs>
     </item>
     <item>
-        <id>part-case-mesh</id>
-        <name>Fractal Design Meshify C Mini Dark Tempered Glass MATX case</name>
+        <id>part-case-cooler-master-elite-490-matx-case</id>
+        <name>Cooler Master ELITE 490 MATX Case</name>
         <category>機箱</category>
-        <price>770</price>
+        <price>399</price>
         <image>img/categories/case.jpg</image>
-        <image_alt>Fractal Design Meshify C Mini Dark Tempered Glass MATX case 產品圖</image_alt>
-        <summary>砌機組合零件：通風網孔機箱。</summary>
-        <description>Fractal Design Meshify C Mini Dark Tempered Glass MATX case，對應砌機組合中的「通風網孔機箱」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Cooler Master ELITE 490 MATX Case 產品圖</image_alt>
+        <summary>砌機組合零件：Cooler Master ELITE 490 MATX Case。</summary>
+        <description>Cooler Master ELITE 490 MATX Case，對應 build.php 砌機組合的「機箱」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">機箱</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">通風網孔機箱</spec>
+            <spec name="廠商">Cooler Master</spec>
+            <spec name="對應砌機組合零件">Cooler Master ELITE 490 MATX Case</spec>
         </specs>
     </item>
     <item>
-        <id>part-case-aquarium-black</id>
-        <name>GIGABYTE C301 GLASS V2 Tempered Glass ATX Case - Black</name>
+        <id>part-case-cooler-master-elite-502-atx-black</id>
+        <name>Cooler Master ELITE 502 ATX - Black</name>
         <category>機箱</category>
-        <price>559</price>
+        <price>449</price>
         <image>img/categories/case.jpg</image>
-        <image_alt>GIGABYTE C301 GLASS V2 Tempered Glass ATX Case - Black 產品圖</image_alt>
-        <summary>砌機組合零件：海景房機箱。</summary>
-        <description>GIGABYTE C301 GLASS V2 Tempered Glass ATX Case - Black，對應砌機組合中的「海景房機箱」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Cooler Master ELITE 502 ATX - Black 產品圖</image_alt>
+        <summary>砌機組合零件：Cooler Master ELITE 502 ATX - Black。</summary>
+        <description>Cooler Master ELITE 502 ATX - Black，對應 build.php 砌機組合的「機箱」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">機箱</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">海景房機箱</spec>
+            <spec name="廠商">Cooler Master</spec>
+            <spec name="對應砌機組合零件">Cooler Master ELITE 502 ATX - Black</spec>
         </specs>
     </item>
     <item>
-        <id>part-case-aquarium-white</id>
-        <name>GIGABYTE C301 GLASS V2 Tempered Glass ATX Case - White</name>
+        <id>part-case-okinos-aqua-uno-argb-matx-black</id>
+        <name>Okinos AQUA UNO ARGB MATX - Black</name>
         <category>機箱</category>
-        <price>559</price>
+        <price>269</price>
         <image>img/categories/case.jpg</image>
-        <image_alt>GIGABYTE C301 GLASS V2 Tempered Glass ATX Case - White 產品圖</image_alt>
-        <summary>砌機組合零件：海景黑白機箱。</summary>
-        <description>GIGABYTE C301 GLASS V2 Tempered Glass ATX Case - White，對應砌機組合中的「海景黑白機箱」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Okinos AQUA UNO ARGB MATX - Black 產品圖</image_alt>
+        <summary>砌機組合零件：Okinos AQUA UNO ARGB MATX - Black。</summary>
+        <description>Okinos AQUA UNO ARGB MATX - Black，對應 build.php 砌機組合的「機箱」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">機箱</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">海景黑白機箱</spec>
+            <spec name="廠商"></spec>
+            <spec name="對應砌機組合零件">Okinos AQUA UNO ARGB MATX - Black</spec>
         </specs>
     </item>
     <item>
-        <id>part-case-black-white</id>
-        <name>darkFlash DK353 MINI MATX Case - White (無風扇)</name>
+        <id>part-case-okinos-aqua-uno-argb-matx-canary</id>
+        <name>Okinos AQUA UNO ARGB MATX - Canary</name>
         <category>機箱</category>
-        <price>299</price>
+        <price>269</price>
         <image>img/categories/case.jpg</image>
-        <image_alt>darkFlash DK353 MINI MATX Case - White (無風扇) 產品圖</image_alt>
-        <summary>砌機組合零件：黑白配機箱。</summary>
-        <description>darkFlash DK353 MINI MATX Case - White (無風扇)，對應砌機組合中的「黑白配機箱」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Okinos AQUA UNO ARGB MATX - Canary 產品圖</image_alt>
+        <summary>砌機組合零件：Okinos AQUA UNO ARGB MATX - Canary。</summary>
+        <description>Okinos AQUA UNO ARGB MATX - Canary，對應 build.php 砌機組合的「機箱」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">機箱</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">黑白配機箱</spec>
+            <spec name="廠商"></spec>
+            <spec name="對應砌機組合零件">Okinos AQUA UNO ARGB MATX - Canary</spec>
         </specs>
     </item>
     <item>
-        <id>part-case-media</id>
-        <name>ANTEC VSK3000B-U3</name>
+        <id>part-case-okinos-aqua-uno-argb-matx-polar</id>
+        <name>Okinos AQUA UNO ARGB MATX - Polar</name>
         <category>機箱</category>
-        <price>255</price>
+        <price>269</price>
         <image>img/categories/case.jpg</image>
-        <image_alt>ANTEC VSK3000B-U3 產品圖</image_alt>
-        <summary>砌機組合零件：多媒體機箱。</summary>
-        <description>ANTEC VSK3000B-U3，對應砌機組合中的「多媒體機箱」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Okinos AQUA UNO ARGB MATX - Polar 產品圖</image_alt>
+        <summary>砌機組合零件：Okinos AQUA UNO ARGB MATX - Polar。</summary>
+        <description>Okinos AQUA UNO ARGB MATX - Polar，對應 build.php 砌機組合的「機箱」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">機箱</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">多媒體機箱</spec>
+            <spec name="廠商"></spec>
+            <spec name="對應砌機組合零件">Okinos AQUA UNO ARGB MATX - Polar</spec>
         </specs>
     </item>
     <item>
-        <id>part-case-aquarium-4k</id>
-        <name>Cooler Master MasterBox 600 ARGB ATX - White</name>
+        <id>part-case-okinos-aqua-uno-argb-matx-scarlet</id>
+        <name>Okinos AQUA UNO ARGB MATX - Scarlet</name>
         <category>機箱</category>
-        <price>649</price>
+        <price>269</price>
         <image>img/categories/case.jpg</image>
-        <image_alt>Cooler Master MasterBox 600 ARGB ATX - White 產品圖</image_alt>
-        <summary>砌機組合零件：4K 海景電競機箱。</summary>
-        <description>Cooler Master MasterBox 600 ARGB ATX - White，對應砌機組合中的「4K 海景電競機箱」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Okinos AQUA UNO ARGB MATX - Scarlet 產品圖</image_alt>
+        <summary>砌機組合零件：Okinos AQUA UNO ARGB MATX - Scarlet。</summary>
+        <description>Okinos AQUA UNO ARGB MATX - Scarlet，對應 build.php 砌機組合的「機箱」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">機箱</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">4K 海景電競機箱</spec>
+            <spec name="廠商"></spec>
+            <spec name="對應砌機組合零件">Okinos AQUA UNO ARGB MATX - Scarlet</spec>
         </specs>
     </item>
     <item>
-        <id>part-case-asus-pba</id>
-        <name>ASUS A21 MATX CASE - White</name>
+        <id>part-case-okinos-aqua-uno-argb-matx-zebra</id>
+        <name>Okinos AQUA UNO ARGB MATX - Zebra</name>
         <category>機箱</category>
-        <price>599</price>
+        <price>269</price>
         <image>img/categories/case.jpg</image>
-        <image_alt>ASUS A21 MATX CASE - White 產品圖</image_alt>
-        <summary>砌機組合零件：ASUS PBA 黑白機箱。</summary>
-        <description>ASUS A21 MATX CASE - White，對應砌機組合中的「ASUS PBA 黑白機箱」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Okinos AQUA UNO ARGB MATX - Zebra 產品圖</image_alt>
+        <summary>砌機組合零件：Okinos AQUA UNO ARGB MATX - Zebra。</summary>
+        <description>Okinos AQUA UNO ARGB MATX - Zebra，對應 build.php 砌機組合的「機箱」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
             <spec name="類別">機箱</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">ASUS PBA 黑白機箱</spec>
+            <spec name="廠商"></spec>
+            <spec name="對應砌機組合零件">Okinos AQUA UNO ARGB MATX - Zebra</spec>
         </specs>
     </item>
     <item>
-        <id>part-cooler-stock</id>
+        <id>part-case-okinos-cypress-3-wood-matx</id>
+        <name>Okinos Cypress 3 Wood MATX</name>
+        <category>機箱</category>
+        <price>349</price>
+        <image>img/categories/case.jpg</image>
+        <image_alt>Okinos Cypress 3 Wood MATX 產品圖</image_alt>
+        <summary>砌機組合零件：Okinos Cypress 3 Wood MATX。</summary>
+        <description>Okinos Cypress 3 Wood MATX，對應 build.php 砌機組合的「機箱」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">機箱</spec>
+            <spec name="廠商"></spec>
+            <spec name="對應砌機組合零件">Okinos Cypress 3 Wood MATX</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-case-okinos-minimal-art-4-matx-black</id>
+        <name>Okinos Minimal Art 4 MATX - Black</name>
+        <category>機箱</category>
+        <price>329</price>
+        <image>img/categories/case.jpg</image>
+        <image_alt>Okinos Minimal Art 4 MATX - Black 產品圖</image_alt>
+        <summary>砌機組合零件：Okinos Minimal Art 4 MATX - Black。</summary>
+        <description>Okinos Minimal Art 4 MATX - Black，對應 build.php 砌機組合的「機箱」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">機箱</spec>
+            <spec name="廠商"></spec>
+            <spec name="對應砌機組合零件">Okinos Minimal Art 4 MATX - Black</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-case-okinos-mirage-4-argb-matx-black</id>
+        <name>Okinos Mirage 4 ARGB MATX - Black</name>
+        <category>機箱</category>
+        <price>399</price>
+        <image>img/categories/case.jpg</image>
+        <image_alt>Okinos Mirage 4 ARGB MATX - Black 產品圖</image_alt>
+        <summary>砌機組合零件：Okinos Mirage 4 ARGB MATX - Black。</summary>
+        <description>Okinos Mirage 4 ARGB MATX - Black，對應 build.php 砌機組合的「機箱」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">機箱</spec>
+            <spec name="廠商"></spec>
+            <spec name="對應砌機組合零件">Okinos Mirage 4 ARGB MATX - Black</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-cooler-aoc-t20-cpu-cooler</id>
+        <name>AOC T20 CPU Cooler</name>
+        <category>散熱器</category>
+        <price>99</price>
+        <image>img/categories/cooler.jpg</image>
+        <image_alt>AOC T20 CPU Cooler 產品圖</image_alt>
+        <summary>砌機組合零件：AOC T20 CPU Cooler。</summary>
+        <description>AOC T20 CPU Cooler，對應 build.php 砌機組合的「散熱器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">散熱器</spec>
+            <spec name="廠商"></spec>
+            <spec name="對應砌機組合零件">AOC T20 CPU Cooler</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-cooler-asus-rog-ryuo-iv-slc-360-argb-white</id>
+        <name>ASUS ROG Ryuo IV SLC 360 ARGB - White</name>
+        <category>散熱器</category>
+        <price>2550</price>
+        <image>img/categories/cooler.jpg</image>
+        <image_alt>ASUS ROG Ryuo IV SLC 360 ARGB - White 產品圖</image_alt>
+        <summary>砌機組合零件：ASUS ROG Ryuo IV SLC 360 ARGB - White。</summary>
+        <description>ASUS ROG Ryuo IV SLC 360 ARGB - White，對應 build.php 砌機組合的「散熱器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">散熱器</spec>
+            <spec name="廠商">ASUS</spec>
+            <spec name="對應砌機組合零件">ASUS ROG Ryuo IV SLC 360 ARGB - White</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-cooler-cooler-master-hyper-212-3dhp-argb</id>
+        <name>Cooler Master Hyper 212 3DHP ARGB</name>
+        <category>散熱器</category>
+        <price>149</price>
+        <image>img/categories/cooler.jpg</image>
+        <image_alt>Cooler Master Hyper 212 3DHP ARGB 產品圖</image_alt>
+        <summary>砌機組合零件：Cooler Master Hyper 212 3DHP ARGB。</summary>
+        <description>Cooler Master Hyper 212 3DHP ARGB，對應 build.php 砌機組合的「散熱器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">散熱器</spec>
+            <spec name="廠商">Cooler Master</spec>
+            <spec name="對應砌機組合零件">Cooler Master Hyper 212 3DHP ARGB</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-cooler-cooler-master-hyper-212-spectrum-v3</id>
         <name>Cooler Master Hyper 212 Spectrum V3</name>
-        <category>散熱配件</category>
+        <category>散熱器</category>
         <price>139</price>
         <image>img/categories/cooler.jpg</image>
         <image_alt>Cooler Master Hyper 212 Spectrum V3 產品圖</image_alt>
-        <summary>砌機組合零件：原廠散熱。</summary>
-        <description>Cooler Master Hyper 212 Spectrum V3，對應砌機組合中的「原廠散熱」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <summary>砌機組合零件：Cooler Master Hyper 212 Spectrum V3。</summary>
+        <description>Cooler Master Hyper 212 Spectrum V3，對應 build.php 砌機組合的「散熱器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">散熱配件</spec>
+            <spec name="類別">散熱器</spec>
             <spec name="廠商">Cooler Master</spec>
-            <spec name="對應砌機組合零件">原廠散熱</spec>
+            <spec name="對應砌機組合零件">Cooler Master Hyper 212 Spectrum V3</spec>
         </specs>
     </item>
     <item>
-        <id>part-cooler-tower</id>
-        <name>Noctua NH-D9L Low-profile Tower CPU Cooler</name>
-        <category>散熱配件</category>
-        <price>420</price>
+        <id>part-cooler-cooler-master-masterliquid-ml360-core-nex</id>
+        <name>Cooler Master MasterLiquid ML360 Core Nex</name>
+        <category>散熱器</category>
+        <price>649</price>
         <image>img/categories/cooler.jpg</image>
-        <image_alt>Noctua NH-D9L Low-profile Tower CPU Cooler 產品圖</image_alt>
-        <summary>砌機組合零件：塔式風冷。</summary>
-        <description>Noctua NH-D9L Low-profile Tower CPU Cooler，對應砌機組合中的「塔式風冷」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>Cooler Master MasterLiquid ML360 Core Nex 產品圖</image_alt>
+        <summary>砌機組合零件：Cooler Master MasterLiquid ML360 Core Nex。</summary>
+        <description>Cooler Master MasterLiquid ML360 Core Nex，對應 build.php 砌機組合的「散熱器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">散熱配件</spec>
+            <spec name="類別">散熱器</spec>
+            <spec name="廠商">Cooler Master</spec>
+            <spec name="對應砌機組合零件">Cooler Master MasterLiquid ML360 Core Nex</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-cooler-deepcool-ls520-se-240mm-liquid-white</id>
+        <name>DeepCool LS520 SE 240mm Liquid - White</name>
+        <category>散熱器</category>
+        <price>369</price>
+        <image>img/categories/cooler.jpg</image>
+        <image_alt>DeepCool LS520 SE 240mm Liquid - White 產品圖</image_alt>
+        <summary>砌機組合零件：DeepCool LS520 SE 240mm Liquid - White。</summary>
+        <description>DeepCool LS520 SE 240mm Liquid - White，對應 build.php 砌機組合的「散熱器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">散熱器</spec>
+            <spec name="廠商">DeepCool</spec>
+            <spec name="對應砌機組合零件">DeepCool LS520 SE 240mm Liquid - White</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-cooler-intel-laminar-rm1-lga1700</id>
+        <name>Intel Laminar RM1 LGA1700</name>
+        <category>散熱器</category>
+        <price>85</price>
+        <image>img/categories/cooler.jpg</image>
+        <image_alt>Intel Laminar RM1 LGA1700 產品圖</image_alt>
+        <summary>砌機組合零件：Intel Laminar RM1 LGA1700。</summary>
+        <description>Intel Laminar RM1 LGA1700，對應 build.php 砌機組合的「散熱器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">散熱器</spec>
+            <spec name="廠商">Intel</spec>
+            <spec name="對應砌機組合零件">Intel Laminar RM1 LGA1700</spec>
+        </specs>
+    </item>
+    <item>
+        <id>part-cooler-noctua-nh-d15s-chromax-black</id>
+        <name>Noctua NH-D15S chromax.black</name>
+        <category>散熱器</category>
+        <price>780</price>
+        <image>img/categories/cooler.jpg</image>
+        <image_alt>Noctua NH-D15S chromax.black 產品圖</image_alt>
+        <summary>砌機組合零件：Noctua NH-D15S chromax.black。</summary>
+        <description>Noctua NH-D15S chromax.black，對應 build.php 砌機組合的「散熱器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
+        <specs>
+            <spec name="類別">散熱器</spec>
             <spec name="廠商">Noctua</spec>
-            <spec name="對應砌機組合零件">塔式風冷</spec>
+            <spec name="對應砌機組合零件">Noctua NH-D15S chromax.black</spec>
         </specs>
     </item>
     <item>
-        <id>part-cooler-aio-240</id>
-        <name>ThermalRight AQUA ELITE 240 V3 ARGB CPU Liquid Cooler - White</name>
-        <category>散熱配件</category>
-        <price>449</price>
+        <id>part-cooler-pccooler-da240-240mm-liquid-cooler</id>
+        <name>PCCOOLER DA240 240mm Liquid Cooler</name>
+        <category>散熱器</category>
+        <price>399</price>
         <image>img/categories/cooler.jpg</image>
-        <image_alt>ThermalRight AQUA ELITE 240 V3 ARGB CPU Liquid Cooler - White 產品圖</image_alt>
-        <summary>砌機組合零件：240 水冷。</summary>
-        <description>ThermalRight AQUA ELITE 240 V3 ARGB CPU Liquid Cooler - White，對應砌機組合中的「240 水冷」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>PCCOOLER DA240 240mm Liquid Cooler 產品圖</image_alt>
+        <summary>砌機組合零件：PCCOOLER DA240 240mm Liquid Cooler。</summary>
+        <description>PCCOOLER DA240 240mm Liquid Cooler，對應 build.php 砌機組合的「散熱器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">散熱配件</spec>
-            <spec name="廠商">ThermalRight</spec>
-            <spec name="對應砌機組合零件">240 水冷</spec>
+            <spec name="類別">散熱器</spec>
+            <spec name="廠商">PCCOOLER</spec>
+            <spec name="對應砌機組合零件">PCCOOLER DA240 240mm Liquid Cooler</spec>
         </specs>
     </item>
     <item>
-        <id>part-cooler-aio-360</id>
-        <name>Cooler Master MasterLiquid ML360L Core ARGB CPU Liquid Cooler - White</name>
-        <category>散熱配件</category>
+        <id>part-cooler-pccooler-da360-360mm-liquid-cooler</id>
+        <name>PCCOOLER DA360 360mm Liquid Cooler</name>
+        <category>散熱器</category>
         <price>499</price>
         <image>img/categories/cooler.jpg</image>
-        <image_alt>Cooler Master MasterLiquid ML360L Core ARGB CPU Liquid Cooler - White 產品圖</image_alt>
-        <summary>砌機組合零件：360 水冷。</summary>
-        <description>Cooler Master MasterLiquid ML360L Core ARGB CPU Liquid Cooler - White，對應砌機組合中的「360 水冷」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <image_alt>PCCOOLER DA360 360mm Liquid Cooler 產品圖</image_alt>
+        <summary>砌機組合零件：PCCOOLER DA360 360mm Liquid Cooler。</summary>
+        <description>PCCOOLER DA360 360mm Liquid Cooler，對應 build.php 砌機組合的「散熱器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">散熱配件</spec>
-            <spec name="廠商">Cooler Master</spec>
-            <spec name="對應砌機組合零件">360 水冷</spec>
+            <spec name="類別">散熱器</spec>
+            <spec name="廠商">PCCOOLER</spec>
+            <spec name="對應砌機組合零件">PCCOOLER DA360 360mm Liquid Cooler</spec>
         </specs>
     </item>
     <item>
-        <id>part-net-wi-fi-6</id>
-        <name>UGreen AX1800 Dual-Band Wireless Adaptor (Wi-Fi 6)</name>
-        <category>網絡產品</category>
-        <price>198</price>
-        <image>img/categories/network.jpg</image>
-        <image_alt>UGreen AX1800 Dual-Band Wireless Adaptor (Wi-Fi 6) 產品圖</image_alt>
-        <summary>砌機組合零件：Wi-Fi 6。</summary>
-        <description>UGreen AX1800 Dual-Band Wireless Adaptor (Wi-Fi 6)，對應砌機組合中的「Wi-Fi 6」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <id>part-cooler-pccooler-rt400-black</id>
+        <name>PCCOOLER RT400 Black</name>
+        <category>散熱器</category>
+        <price>179</price>
+        <image>img/categories/cooler.jpg</image>
+        <image_alt>PCCOOLER RT400 Black 產品圖</image_alt>
+        <summary>砌機組合零件：PCCOOLER RT400 Black。</summary>
+        <description>PCCOOLER RT400 Black，對應 build.php 砌機組合的「散熱器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">網絡產品</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">Wi-Fi 6</spec>
+            <spec name="類別">散熱器</spec>
+            <spec name="廠商">PCCOOLER</spec>
+            <spec name="對應砌機組合零件">PCCOOLER RT400 Black</spec>
         </specs>
     </item>
     <item>
-        <id>part-net-wi-fi-6e</id>
-        <name>MSI AXE5400 WiFi USB Adapter</name>
-        <category>網絡產品</category>
-        <price>599</price>
-        <image>img/categories/network.jpg</image>
-        <image_alt>MSI AXE5400 WiFi USB Adapter 產品圖</image_alt>
-        <summary>砌機組合零件：Wi-Fi 6E。</summary>
-        <description>MSI AXE5400 WiFi USB Adapter，對應砌機組合中的「Wi-Fi 6E」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <id>part-cooler-pccooler-rt400-white</id>
+        <name>PCCOOLER RT400 White</name>
+        <category>散熱器</category>
+        <price>179</price>
+        <image>img/categories/cooler.jpg</image>
+        <image_alt>PCCOOLER RT400 White 產品圖</image_alt>
+        <summary>砌機組合零件：PCCOOLER RT400 White。</summary>
+        <description>PCCOOLER RT400 White，對應 build.php 砌機組合的「散熱器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">網絡產品</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">Wi-Fi 6E</spec>
+            <spec name="類別">散熱器</spec>
+            <spec name="廠商">PCCOOLER</spec>
+            <spec name="對應砌機組合零件">PCCOOLER RT400 White</spec>
         </specs>
     </item>
     <item>
-        <id>part-net-wi-fi-7</id>
-        <name>ASUS PCE-BE6500 Tri-Band Wi-Fi 7 PCI-E Adapter (BULK PACK)</name>
-        <category>網絡產品</category>
-        <price>299</price>
-        <image>img/categories/network.jpg</image>
-        <image_alt>ASUS PCE-BE6500 Tri-Band Wi-Fi 7 PCI-E Adapter (BULK PACK) 產品圖</image_alt>
-        <summary>砌機組合零件：Wi-Fi 7。</summary>
-        <description>ASUS PCE-BE6500 Tri-Band Wi-Fi 7 PCI-E Adapter (BULK PACK)，對應砌機組合中的「Wi-Fi 7」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <id>part-cooler-thermalright-assassin-x-120-refined-se-argb</id>
+        <name>ThermalRight Assassin X 120 Refined SE ARGB</name>
+        <category>散熱器</category>
+        <price>179</price>
+        <image>img/categories/cooler.jpg</image>
+        <image_alt>ThermalRight Assassin X 120 Refined SE ARGB 產品圖</image_alt>
+        <summary>砌機組合零件：ThermalRight Assassin X 120 Refined SE ARGB。</summary>
+        <description>ThermalRight Assassin X 120 Refined SE ARGB，對應 build.php 砌機組合的「散熱器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">網絡產品</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">Wi-Fi 7</spec>
+            <spec name="類別">散熱器</spec>
+            <spec name="廠商">Thermalright</spec>
+            <spec name="對應砌機組合零件">ThermalRight Assassin X 120 Refined SE ARGB</spec>
         </specs>
     </item>
     <item>
-        <id>part-mon-27-2k</id>
-        <name>MSI Pro MP273Q E14 27" WQHD 2560 x 1440 144Hz 1ms IPS Monitor with built-in speaker</name>
-        <category>顯示屏</category>
-        <price>1099</price>
-        <image>img/categories/monitor.jpg</image>
-        <image_alt>MSI Pro MP273Q E14 27" WQHD 2560 x 1440 144Hz 1ms IPS Monitor with built-in speaker 產品圖</image_alt>
-        <summary>砌機組合零件：27 吋 2K 顯示器。</summary>
-        <description>MSI Pro MP273Q E14 27" WQHD 2560 x 1440 144Hz 1ms IPS Monitor with built-in speaker，對應砌機組合中的「27 吋 2K 顯示器」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
+        <id>part-cooler-thermalright-peerless-assassin-120-se-argb</id>
+        <name>ThermalRight Peerless Assassin 120 SE ARGB</name>
+        <category>散熱器</category>
+        <price>289</price>
+        <image>img/categories/cooler.jpg</image>
+        <image_alt>ThermalRight Peerless Assassin 120 SE ARGB 產品圖</image_alt>
+        <summary>砌機組合零件：ThermalRight Peerless Assassin 120 SE ARGB。</summary>
+        <description>ThermalRight Peerless Assassin 120 SE ARGB，對應 build.php 砌機組合的「散熱器」一欄，可單獨購買或加入購物車。</description>
+        <created_at>2026-11-29</created_at>
         <specs>
-            <spec name="類別">顯示屏</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">27 吋 2K 顯示器</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-mon-27-2k-gaming</id>
-        <name>AIWA MZ2707-Y 27" 2K 2560 x 1440 QHD 240Hz IPS Gaming Monitor</name>
-        <category>顯示屏</category>
-        <price>1199</price>
-        <image>img/categories/monitor.jpg</image>
-        <image_alt>AIWA MZ2707-Y 27" 2K 2560 x 1440 QHD 240Hz IPS Gaming Monitor 產品圖</image_alt>
-        <summary>砌機組合零件：27 吋 2K 電競顯示器。</summary>
-        <description>AIWA MZ2707-Y 27" 2K 2560 x 1440 QHD 240Hz IPS Gaming Monitor，對應砌機組合中的「27 吋 2K 電競顯示器」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">顯示屏</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">27 吋 2K 電競顯示器</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-mon-27-4k</id>
-        <name>LG UltraFine U7 27U711B-B 27" 4K 3840 x 2160 UHD 60Hz IPS HDR10 Monitor</name>
-        <category>顯示屏</category>
-        <price>1449</price>
-        <image>img/categories/monitor.jpg</image>
-        <image_alt>LG UltraFine U7 27U711B-B 27" 4K 3840 x 2160 UHD 60Hz IPS HDR10 Monitor 產品圖</image_alt>
-        <summary>砌機組合零件：27 吋 4K 顯示器。</summary>
-        <description>LG UltraFine U7 27U711B-B 27" 4K 3840 x 2160 UHD 60Hz IPS HDR10 Monitor，對應砌機組合中的「27 吋 4K 顯示器」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">顯示屏</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">27 吋 4K 顯示器</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-mon-32-4k</id>
-        <name>BenQ MA320U 32" 4K 3840 x 2160 UHD IPS Monitor (for MacBook)</name>
-        <category>顯示屏</category>
-        <price>5199</price>
-        <image>img/categories/monitor.jpg</image>
-        <image_alt>BenQ MA320U 32" 4K 3840 x 2160 UHD IPS Monitor (for MacBook) 產品圖</image_alt>
-        <summary>砌機組合零件：32 吋 4K 顯示器。</summary>
-        <description>BenQ MA320U 32" 4K 3840 x 2160 UHD IPS Monitor (for MacBook)，對應砌機組合中的「32 吋 4K 顯示器」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">顯示屏</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">32 吋 4K 顯示器</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-per-kb-mouse</id>
-        <name>MSI VIGOR GK20 RGB Gaming Keyboard</name>
-        <category>外置設備</category>
-        <price>199</price>
-        <image>img/categories/peripheral.jpg</image>
-        <image_alt>MSI VIGOR GK20 RGB Gaming Keyboard 產品圖</image_alt>
-        <summary>砌機組合零件：電競滑鼠鍵盤。</summary>
-        <description>MSI VIGOR GK20 RGB Gaming Keyboard，對應砌機組合中的「電競滑鼠鍵盤」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">外置設備</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">電競滑鼠鍵盤</spec>
-        </specs>
-    </item>
-    <item>
-        <id>part-per-streaming</id>
-        <name>Logitech C505e HD BUSINESS WEBCAM</name>
-        <category>外置設備</category>
-        <price>399</price>
-        <image>img/categories/peripheral.jpg</image>
-        <image_alt>Logitech C505e HD BUSINESS WEBCAM 產品圖</image_alt>
-        <summary>砌機組合零件：直播套裝。</summary>
-        <description>Logitech C505e HD BUSINESS WEBCAM，對應砌機組合中的「直播套裝」選項，可單獨購買或加入購物車。</description>
-        <created_at>2026-11-27</created_at>
-        <specs>
-            <spec name="類別">外置設備</spec>
-            <spec name="廠商" />
-            <spec name="對應砌機組合零件">直播套裝</spec>
+            <spec name="類別">散熱器</spec>
+            <spec name="廠商">Thermalright</spec>
+            <spec name="對應砌機組合零件">ThermalRight Peerless Assassin 120 SE ARGB</spec>
         </specs>
     </item>
 </items>
