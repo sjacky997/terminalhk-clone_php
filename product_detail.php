@@ -14,6 +14,7 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/includes/helpers.php';
 require_once __DIR__ . '/includes/xml.php';
+require_once __DIR__ . '/includes/catalogue.php';
 
 $current_page = 'products.php';
 $page_title = '產品詳情 | 香港終端 TerminalHK';
@@ -26,7 +27,7 @@ if ($itemId === '' || !is_valid_item_id($itemId)) {
     http_response_code(404);
     $error = '產品編號不正確。';
 } else {
-    $items = load_xml(ITEMS_XML);
+    $items = catalogue();
     if ($items === null) {
         http_response_code(500);
         $error = '無法讀取產品資料，請確認 data/items.xml 存在。';
