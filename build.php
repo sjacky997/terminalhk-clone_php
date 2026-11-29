@@ -101,6 +101,7 @@ include 'includes/header.php';
                         <?php echo icon_svg('search', 'me-2'); ?>
 
                         <input type="text" class="form-control border-0 shadow-none p-0 bg-transparent" data-part="<?php echo $partIndex; ?>" placeholder="搜索/加入<?php echo $part; ?>">
+                        <span class="text-warning small ms-2 unpriced-flag d-none">未定價</span>
                         <a href="#" class="text-muted ms-2 remove-part d-none" data-index="<?php echo $partIndex; ?>" title="移除零件"><?php echo icon_svg('trash'); ?></a>
                     </div>
                 </div>
@@ -293,6 +294,20 @@ document.addEventListener('DOMContentLoaded', function() {
         return div.innerHTML;
     }
 
+    // Price cell for one simple-mode row: the unit price, "已包含" for a free part
+    // such as an integrated GPU, or "未定價" when the name is not in the catalogue.
+    // Input: index (number). Output: HTML-safe string.
+    function priceLabel(index) {
+        const prices = currentBuild.partPrices;
+        if (!prices || prices[index] === undefined) {
+            return '<span class="text-warning small me-3">未定價</span>';
+        }
+        if (prices[index] > 0) {
+            return '<span class="text-muted small me-3">' + money(prices[index]) + '</span>';
+        }
+        return '<span class="text-muted small me-3">已包含</span>';
+    }
+
     // Draw the simple-mode part list from currentBuild and its optional unit prices.
     // Input: none (reads currentBuild, selectedPrice). Output: none (updates the DOM).
     function renderSimpleMode() {
@@ -313,9 +328,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     + '<div class="text-dark small">' + escapeHtml(label) + '</div>'
                     + '<div class="text-primary small">' + escapeHtml(value) + '</div>'
                     + '</div>'
-                    + (currentBuild.partPrices && currentBuild.partPrices[index]
-                        ? '<span class="text-muted small me-3">' + money(currentBuild.partPrices[index]) + '</span>'
-                        : '')
+                    + priceLabel(index)
                     + '<a href="#" class="text-muted ms-3 remove-simple-part" data-index="' + index + '">'
                     + trashIcon + '</a></div>');
             } else if (index === 0) {
@@ -328,11 +341,19 @@ document.addEventListener('DOMContentLoaded', function() {
         if (simpleBuildPrice) simpleBuildPrice.textContent = money(selectedPrice);
     }
 
-    // Show the remove icon only on rows that hold a part.
+    // Show the remove icon only on rows that hold a part, and flag a part whose
+    // name is not in the catalogue, so a missing price is never silent.
+    // Input: none (reads the inputs and currentBuild). Output: none (toggles the icons).
     function syncPartIcons() {
         buildInputs.forEach(function (input) {
+            const index = Number(input.dataset.part);
             const icon = input.parentNode.querySelector('.remove-part');
-            if (icon) icon.classList.toggle('d-none', !input.value.trim());
+            const flag = input.parentNode.querySelector('.unpriced-flag');
+            const filled = input.value.trim().length > 0;
+            const priced = currentBuild && currentBuild.partPrices
+                && currentBuild.partPrices[index] !== undefined;
+            if (icon) icon.classList.toggle('d-none', !filled);
+            if (flag) flag.classList.toggle('d-none', !filled || Boolean(priced));
         });
     }
 
@@ -386,10 +407,12 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
-    // Look up the unit price of a part by field and name; 0 when it is not listed.
-    // Input: field (number), name (string). Output: price (number).
+    // Look up the unit price of a part by field and name; null when it is not listed.
+    // Input: field (number), name (string). Output: price (number) or null.
     function priceOfPart(field, name) {
-        return partPriceIndex[field + '|' + String(name).trim().toLowerCase()] || 0;
+        const key = field + '|' + String(name).trim().toLowerCase();
+        const found = partPriceIndex[key];
+        return found === undefined ? null : found;
     }
 
     // Format a number as a dollar amount, e.g. 3463 -> "$3,463".
@@ -417,7 +440,7 @@ document.addEventListener('DOMContentLoaded', function() {
         fields.forEach(function (field) {
             sum += Number(prices[field]) || 0;
         });
-        selectedPrice = fields.length ? sum : (Number(currentBuild.basePrice) || 0);
+        selectedPrice = sum;
         if (partsPrice) partsPrice.textContent = money(selectedPrice);
         if (simpleBuildPrice) simpleBuildPrice.textContent = money(selectedPrice);
         updateTotal();
@@ -440,8 +463,7 @@ document.addEventListener('DOMContentLoaded', function() {
             // Keep both modes in sync: remember the chosen build for the simple view.
             currentBuild = {
                 parts: Object.assign({}, build.parts),
-                partPrices: build.partPrices ? Object.assign({}, build.partPrices) : {},
-                basePrice: Number(build.price) || 0
+                partPrices: build.partPrices ? Object.assign({}, build.partPrices) : {}
             };
 
             buildInputs.forEach(function(input, index) {
@@ -476,10 +498,10 @@ document.addEventListener('DOMContentLoaded', function() {
             if (name) {
                 currentBuild.parts[index] = name;
                 const unit = priceOfPart(index, name);
-                if (unit) {
-                    currentBuild.partPrices[index] = unit;
-                } else {
+                if (unit === null) {
                     delete currentBuild.partPrices[index];
+                } else {
+                    currentBuild.partPrices[index] = unit;
                 }
             } else {
                 delete currentBuild.parts[index];

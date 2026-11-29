@@ -28,7 +28,7 @@
         <parts>
             <part field="1" price="429">AMD Ryzen 3 3200G 3.6GHz 4 Core AM4</part>
             <part field="2" price="639">Asus Prime A520M-K M.ATX</part>
-            <part field="3">內建 Radeon 顯示卡</part>
+            <part field="3" price="0">內建 Radeon 顯示卡</part>
             <part field="4" price="1099">KLEVV DDR4 16GB 3200MHz CL22</part>
             <part field="5" price="299">Cooler Master V550 GOLD-V2 White</part>
             <part field="7" price="699">Biwin NV3500 512GB NVMe M.2</part>
@@ -42,7 +42,7 @@
         <parts>
             <part field="1" price="1049">Intel Core i3-12100 4.3GHz 4 Core LGA1700</part>
             <part field="2" price="499">Asus PRIME H610M-E D4-CSM M.ATX</part>
-            <part field="3">內建 Intel UHD 顯示卡</part>
+            <part field="3" price="0">內建 Intel UHD 顯示卡</part>
             <part field="4" price="1099">OCPC XT II DDR4 16GB 3200MHz</part>
             <part field="5" price="299">Cooler Master V550 GOLD-V2 White</part>
             <part field="7" price="699">Biwin NV3500 512GB NVMe M.2</part>
@@ -192,7 +192,7 @@
     </build>
     <build id="12">
         <name>$17100 INTEL x ASUS PBA全餐組合 (RTX5070)</name>
-        <price>17714</price>
+        <price>18513</price>
         <parts>
             <part field="1" price="1399">Intel Core Ultra 5 245KF 14 Cores</part>
             <part field="2" price="1620">Asus PRIME B860-PLUS WIFI-CSM ATX</part>
@@ -200,6 +200,7 @@
             <part field="4" price="3899">ADATA Lancer Blade DDR5 32GB 5600MHz</part>
             <part field="5" price="609">ASUS Prime 750W 80Plus Bronze</part>
             <part field="7" price="1199">Crucial E100 1TB PCIe Gen4 NVMe</part>
+            <part field="8" price="799">ASUS TUF Gaming GT301 ARGB ATX Case</part>
             <part field="10" price="289">ThermalRight Peerless Assassin 120 SE ARGB</part>
         </parts>
     </build>
