@@ -13,6 +13,7 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/includes/helpers.php';
 require_once __DIR__ . '/includes/xml.php';
+require_once __DIR__ . '/includes/catalogue.php';
 
 $current_page = 'products.php';
 $page_title = '產品目錄 | 香港終端 TerminalHK';
@@ -20,7 +21,7 @@ $page_title = '產品目錄 | 香港終端 TerminalHK';
 $keyword = isset($_GET['q']) && is_string($_GET['q']) ? trim($_GET['q']) : '';
 $category = isset($_GET['category']) && is_string($_GET['category']) ? trim($_GET['category']) : '';
 
-$itemsXml = load_xml(ITEMS_XML);
+$itemsXml = catalogue();
 $items = $itemsXml instanceof SimpleXMLElement ? all_items($itemsXml) : [];
 
 $categories = [];
