@@ -13,8 +13,9 @@ declare(strict_types=1);
 
 require_once __DIR__ . '/../includes/helpers.php';
 require_once __DIR__ . '/../includes/xml.php';
+require_once __DIR__ . '/../includes/catalogue.php';
 
-$itemsXml = load_xml(ITEMS_XML);
+$itemsXml = catalogue();
 $items = $itemsXml instanceof SimpleXMLElement ? all_items($itemsXml) : [];
 
 /**
