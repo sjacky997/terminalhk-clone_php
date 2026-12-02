@@ -103,7 +103,6 @@ terminalhk-clone_php/
 │   ├── users.xml                # Registered users and reset state
 │   ├── faq.xml                  # FAQ questions, categories and answers
 │   ├── enquiries.xml            # Contact-form submissions
-│   ├── products.php             # Early mock data, retained for reference
 │   └── .htaccess                # Denies direct HTTP access to XML/log files
 │
 ├── css/styles.css               # Layout, palette tokens and responsive rules
