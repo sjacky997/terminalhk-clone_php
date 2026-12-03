@@ -15,9 +15,9 @@ A responsive clone of the TerminalHK storefront, built with procedural PHP, XML 
 
 | Member | Student ID | Role |
 |---|---|---|
-| Jacky | 23577648 | Team Leader · Project Management & Development |
-| James | 25530933 | Documentation |
-| Tsoi Kit | 25525116 | PowerPoint Production |
+| Jacky | 23577648 | Team Leader · Full-stack Development, Report & Slides |
+| James | 25530933 | Parts Catalogue |
+| Tsoi Kit | 25525116 | Build Configurator |
 
 All three members present the final demonstration. The signed contribution declaration is available in [`group_contribution_form.pdf`](group_contribution_form.pdf).
 
@@ -379,9 +379,9 @@ Three identities authored commits on `main`: `sjacky997@gmail.com` (Jacky, 31 co
 
 Git was used mainly as an integration record rather than as a daily log:
 
-- **Jacky** handled PHP/XML integration, responsive CSS, Git operations, the review of `builds.xml` and `parts.xml` against the live site and final testing.
-- **James** handled report writing, screenshots, test evidence, submission documents, `data/parts.xml` and the catalogue merge.
-- **Tsoi Kit** built the configurator feature (parts table, recommended builds, subtotal) and produced and formatted the shared PowerPoint deck used by all three presenters.
+- **Jacky** handled all page templates, the PHP/XML integration, the CSS layer, Git operations, the review of `builds.xml` and `parts.xml` against the live site, final testing, the written report and the presentation deck.
+- **James** built the parts catalogue: `data/parts.xml` (the 89 parts behind the build combos) and the `includes/catalogue.php` merge layer, and refactored the product pages onto it.
+- **Tsoi Kit** built the configurator feature (parts table, recommended builds, unit prices and subtotal).
 
 The signed contribution form records the group’s agreed individual scores and should be read together with this section.
 
