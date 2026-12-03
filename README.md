@@ -361,23 +361,24 @@ Source comments are written in English. User-facing copy, product names and inte
 
 ## Development Timeline and Attribution
 
-This repository contains **39 commits** between **27 October 2026** and **3 December 2026**. The commit record is summarised below exactly as it appears in Git, and the total includes the commit that adds this README:
+The commit history spans **27 October 2026 to 4 December 2026**. The table below lists the days on which work was committed, as recorded in Git. The per-day figures describe what was done; because follow-up commits keep being added to this repository, the table deliberately does not claim a fixed running total:
 
-| Date | Commits | Work represented |
-|---|---:|---|
-| 27 Oct 2026 | 2 | Initial repository setup and first scaffold |
-| 28 Oct 2026 | 2 | Early contact page and second scaffold commit |
-| 22 Nov 2026 | 22 | Feature integration, compliance fixes, responsive work, palette update, folder restructure and English comment pass |
-| 24 Nov 2026 | 1 | Build configurator: auto-fill of the parts table from the recommended builds |
-| 26 Nov 2026 | 1 | Build configurator: recommended builds moved from a PHP array to `data/builds.xml` |
-| 27 Nov 2026 | 1 | `builds.xml`: unit price for every part; subtotal computed from the unit prices |
-| 29 Nov 2026 | 8 | Parts catalogue (3 commits), catalogue merge, configurator review fix against the live customiser, and repository housekeeping (this README and `.mailmap`) |
-| 2 Dec 2026 | 1 | Removed the unused early mock from `data/` |
-| 3 Dec 2026 | 1 | Top-bar link colour fix so the register button keeps its white label |
+| Date | Work represented |
+|---|---|
+| 27 Oct 2026 | Initial repository setup and first scaffold |
+| 28 Oct 2026 | Early contact page and second scaffold commit |
+| 22 Nov 2026 | Feature integration, compliance fixes, responsive work, palette update, folder restructure and English comment pass |
+| 24 Nov 2026 | Build configurator: auto-fill of the parts table from the recommended builds |
+| 26 Nov 2026 | Build configurator: recommended builds moved from a PHP array to `data/builds.xml` |
+| 27 Nov 2026 | `builds.xml`: unit price for every part; subtotal computed from the unit prices |
+| 29 Nov 2026 | Parts catalogue (three commits), catalogue merge, configurator review fix against the live customiser, and repository housekeeping (this README and `.mailmap`) |
+| 2 Dec 2026 | Removed the unused early mock from `data/` |
+| 3 Dec 2026 | Top-bar link colour fix so the register button keeps its white label |
+| 4 Dec 2026 | README figures, contribution form and slides aligned with the final scores |
 
-**22 of 39 commits fall on 22 November**, the integration day when the Part I pages were converted to PHP and wired to the XML data layer; the remaining commits are spread across 27 October, 24–29 November and 3 December.
+**The integration day, 22 November, carries twenty-two of those commits**, when the Part I pages were converted to PHP and wired to the XML data layer; the remaining commits are spread across the other dates listed above.
 
-Three identities authored commits on `main`: `sjacky997@gmail.com` (Jacky, 33 commits), `s2552511@student.ctihe.edu.hk` (Tsoi Kit, 3 commits for the build configurator) and James's GitHub noreply address (3 commits for `data/parts.xml` and the catalogue merge). A committed `.mailmap` maps the members' display names so `git shortlog` and the GitHub commit list read `Jacky`, `Tsoi Kit` and `James` instead of the account handles; no commit in the history was rewritten.
+Three identities authored commits on `main`: `sjacky997@gmail.com` (Jacky), `s2552511@student.ctihe.edu.hk` (Tsoi Kit, three commits for the build configurator) and James's GitHub noreply address (three commits for `data/parts.xml` and the catalogue merge). A committed `.mailmap` maps the members' display names so `git shortlog` and the GitHub commit list read `Jacky`, `Tsoi Kit` and `James` instead of the account handles; no commit in the history was rewritten.
 
 Git was used mainly as an integration record rather than as a daily log:
 
