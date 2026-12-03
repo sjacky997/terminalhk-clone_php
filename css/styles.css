@@ -49,11 +49,15 @@ body {
     border-bottom: 1px solid var(--color-border);
     padding: 8px 0;
 }
-.top-bar a {
+/* Buttons inside the top bar keep their own colours: an <a class="btn"> is
+   still a button, and white text is what .btn-login asks for. Without the
+   :not(.btn) guard this rule wins on specificity (0,1,1 against 0,1,0) and
+   paints the register link grey on teal. */
+.top-bar a:not(.btn) {
     color: var(--color-text-muted);
     text-decoration: none;
 }
-.top-bar a:hover {
+.top-bar a:not(.btn):hover {
     color: var(--color-primary-strong);
 }
 .top-bar .icon-green {
