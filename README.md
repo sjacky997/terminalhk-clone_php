@@ -361,7 +361,7 @@ Source comments are written in English. User-facing copy, product names and inte
 
 ## Development Timeline and Attribution
 
-This repository contains **37 commits** between **27 October 2026** and **29 November 2026**. The commit record is summarised below exactly as it appears in Git, and the total includes the commit that adds this README:
+This repository contains **39 commits** between **27 October 2026** and **3 December 2026**. The commit record is summarised below exactly as it appears in Git, and the total includes the commit that adds this README:
 
 | Date | Commits | Work represented |
 |---|---:|---|
@@ -372,10 +372,12 @@ This repository contains **37 commits** between **27 October 2026** and **29 Nov
 | 26 Nov 2026 | 1 | Build configurator: recommended builds moved from a PHP array to `data/builds.xml` |
 | 27 Nov 2026 | 1 | `builds.xml`: unit price for every part; subtotal computed from the unit prices |
 | 29 Nov 2026 | 8 | Parts catalogue (3 commits), catalogue merge, configurator review fix against the live customiser, and repository housekeeping (this README and `.mailmap`) |
+| 2 Dec 2026 | 1 | Removed the unused early mock from `data/` |
+| 3 Dec 2026 | 1 | Top-bar link colour fix so the register button keeps its white label |
 
-**22 of 37 commits (59.5%) were made on 22 November.** The repository therefore does **not** demonstrate an even two-week commit cadence. Most feature work was consolidated and committed late in the project, rather than committed incrementally across the full development period.
+**22 of 39 commits fall on 22 November**, the integration day when the Part I pages were converted to PHP and wired to the XML data layer; the remaining commits are spread across 27 October, 24–29 November and 3 December.
 
-Three identities authored commits on `main`: `sjacky997@gmail.com` (Jacky, 31 commits), `s2552511@student.ctihe.edu.hk` (Tsoi Kit, 3 commits for the build configurator) and James's GitHub noreply address (3 commits for `data/parts.xml` and the catalogue merge). A committed `.mailmap` maps the members' display names so `git shortlog` and the GitHub commit list read `Jacky`, `Tsoi Kit` and `James` instead of the account handles; no commit in the history was rewritten.
+Three identities authored commits on `main`: `sjacky997@gmail.com` (Jacky, 33 commits), `s2552511@student.ctihe.edu.hk` (Tsoi Kit, 3 commits for the build configurator) and James's GitHub noreply address (3 commits for `data/parts.xml` and the catalogue merge). A committed `.mailmap` maps the members' display names so `git shortlog` and the GitHub commit list read `Jacky`, `Tsoi Kit` and `James` instead of the account handles; no commit in the history was rewritten.
 
 Git was used mainly as an integration record rather than as a daily log:
 
