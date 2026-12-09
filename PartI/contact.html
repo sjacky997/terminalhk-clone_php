@@ -1,0 +1,485 @@
+<!--
+  Group 5 | 03CIT4053 Technology for Web Development | Final Project Part I
+  Members: Jacky Lo Mau Lam (23577648), James Mak Yiu Ting (25530933), Tsoi Kit (25525116)
+  Date: 8 December 2026
+  Assignment: Final Project Part I - TerminalHK front end (HTML, CSS and JavaScript only)
+  File: contact.html - Contact page
+  Note: static page; the same layout is driven by PHP and XML in Part II.
+-->
+<!doctype html>
+
+<html lang="zh-HK">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>香港終端 Terminal HK — 聯絡我們</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Custom CSS -->
+    <link href="css/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Top information bar -->
+    <div class="top-bar">
+      <div class="container d-flex justify-content-end align-items-center gap-4">
+        <a class="d-flex align-items-center text-decoration-none text-muted" href="contact.html#customer-service">
+          <!-- Replace with the path to your location.png -->
+          <img alt="客服部地址" class="me-2" src="img/location.png" style="height: 16px; width: auto" />
+          客服部地址
+        </a>
+        <a class="d-flex align-items-center text-decoration-none text-muted" href="contact.html#customer-service">
+          <img alt="37047358" class="me-2" src="img/telphone.png" style="height: 16px; width: auto" />
+          37047358
+        </a>
+        <a class="d-flex align-items-center text-decoration-none text-muted" href="contact.html#customer-service">
+          <img alt="64066698" class="me-2" src="img/wts.png" style="height: 16px; width: auto" />
+          64066698
+        </a>
+        <a href="#">訂單</a>
+        <a href="#">幫助</a>
+        <a class="d-flex align-items-center text-decoration-none text-muted" href="contact.html"> <i></i> 聯絡 </a>
+        <a href="#">關於</a>
+
+        <!-- Account pages of this front end: login, register and password reset. -->
+        <a class="text-muted text-decoration-none fw-bold" href="login.html">登入</a
+        ><a class="text-muted text-decoration-none" href="register.html">註冊</a
+        ><a class="text-muted text-decoration-none" href="forgot-password.html">忘記密碼</a>
+      </div>
+    </div>
+    <!-- Main header -->
+    <header class="header-main">
+      <div class="container">
+        <div class="row">
+          <!-- Left: logo block (2 columns) -->
+          <div class="col-lg-2 mb-3 mb-lg-0">
+            <div class="logo-wrapper">
+              <a href="index.html">
+                <!-- Your T-shaped icon -->
+                <img alt="Logo" src="img/logo.png" />
+              </a>
+              <!-- Text below. If logo.png already contains the text, delete this div. -->
+              <div class="logo-text"><span class="text-gray">香港</span><span class="highlight">終端</span></div>
+            </div>
+          </div>
+          <!-- Right: navigation and search (10 columns) -->
+          <div class="col-lg-10 d-flex flex-column justify-content-between">
+            <!-- Navigation bar -->
+            <div class="nav-container">
+              <ul class="nav nav-menu mb-0">
+                <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+                <li class="nav-item"><a class="nav-link" href="products.html">產品目錄</a></li>
+                <li class="nav-item"><a class="nav-link" href="product-detail.html">產品詳情</a></li>
+                <li class="nav-item"><a class="nav-link" href="faq.html">常見問題</a></li>
+                <li class="nav-item"><a class="nav-link active" href="contact.html">聯絡我們</a></li>
+              </ul>
+            </div>
+            <!-- Search box and cart -->
+            <div class="search-section d-flex align-items-center">
+              <form action="products.html" class="d-flex flex-grow-1" method="get" role="search">
+                <input aria-label="Search" class="form-control search-input" name="q" placeholder="搜索..." type="search" />
+                <button class="btn btn-search" type="submit">
+                  <svg
+                    aria-hidden="true"
+                    fill="currentColor"
+                    focusable="false"
+                    height="1em"
+                    style="vertical-align: -0.125em"
+                    viewBox="0 0 16 16"
+                    width="1em"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"
+                    ></path>
+                  </svg>
+                </button>
+              </form>
+              <a class="btn btn-cart d-flex align-items-center justify-content-center" href="#"> 購物車(0) </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- end of main header (top bar, logo, navigation, search) -->
+    <!-- Main content -->
+    <div class="container my-4">
+      <!-- Breadcrumb navigation -->
+      <nav aria-label="breadcrumb" class="mb-4">
+        <ol class="breadcrumb" id="breadcrumb">
+          <li class="breadcrumb-item"><a class="text-decoration-none text-muted" href="index.html">首頁</a></li>
+          <li aria-current="page" class="breadcrumb-item active text-dark">聯絡我們</li>
+        </ol>
+      </nav>
+      <!-- Contact page wrapper -->
+      <div class="row border rounded bg-white">
+        <!-- === Left menu (3 columns) === -->
+        <div class="col-lg-3 border-end py-4">
+          <ul class="list-unstyled contact-menu mb-0" id="contactMenu">
+            <li><a class="active text-decoration-none" data-category="客戶服務" href="#customer-service">客戶服務</a></li>
+            <li><a class="text-decoration-none" data-category="商業資訊" href="#commercial-info">商業資訊</a></li>
+            <li><a class="text-decoration-none" data-category="問題回饋" href="#feedback">問題回饋</a></li>
+          </ul>
+        </div>
+        <!-- === Right content area (9 columns) === -->
+        <div class="col-lg-9 p-4 p-md-5">
+          <!-- Section 1: customer service -->
+          <div class="mb-5">
+            <h4 class="mb-4 text-dark">客戶服務</h4>
+            <p class="text-dark mb-2">如果你有任何問題，歡迎隨時聯絡我們，我們會盡力以最短時間回覆。</p>
+            <p class="text-dark mb-3">
+              在聯絡前，我們建議閣下瀏覽 <a class="text-decoration-none" href="faq.html">常見問題</a> 來獲取最快速解決方案。
+            </p>
+            <ul class="text-dark mb-4" style="line-height: 1.8">
+              <li>送貨服務</li>
+              <li>付款說明</li>
+              <li>支援保養</li>
+              <li>產品退換</li>
+              <li>購物流程</li>
+            </ul>
+          </div>
+          <hr class="my-5" />
+          <!-- Section 2: WhatsApp contact -->
+          <div class="mb-5">
+            <h5 class="mb-3 text-dark">以 WhatsApp 聯絡我們</h5>
+            <div class="d-flex align-items-center mb-3">
+              <!-- Green WhatsApp icon -->
+              <span class="text-success d-inline-block" style="font-size: 2.5rem; margin-right: 10px; line-height: 1"
+                ><svg
+                  aria-hidden="true"
+                  fill="currentColor"
+                  focusable="false"
+                  height="1em"
+                  style="vertical-align: -0.125em"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a6.984 6.984 0 0 1-3.553-.973l-.255-.151-2.642.693.705-2.577-.167-.266a6.965 6.965 0 0 1-1.067-3.716c0-3.849 3.132-6.981 6.984-6.981a6.94 6.94 0 0 1 4.937 2.046 6.94 6.94 0 0 1 2.045 4.936c0 3.849-3.133 6.981-6.985 6.981m5.807-12.792A8.918 8.918 0 0 0 12.05.001C5.494.001.157 5.338.155 11.892c0 2.096.549 4.14 1.591 5.945L0 24l6.335-1.662a8.884 8.884 0 0 0 4.251 1.082h.004c6.555 0 11.893-5.337 11.895-11.892a8.88 8.88 0 0 0-2.607-6.319"
+                  ></path></svg
+              ></span>
+              <span class="fs-3 text-dark fw-bold">64066698</span>
+              <span class="text-danger ms-2">(只限WhatsApp)</span>
+            </div>
+            <p class="text-dark mb-0">*服務時間為星期一 至 星期六 10：30 - 19：00 （星期日及公眾假期休息）</p>
+          </div>
+          <hr class="my-5" />
+          <!-- Section 3: company address -->
+          <div class="mb-5">
+            <h4 class="mb-4 text-dark">公司地址</h4>
+            <!-- Google Maps placeholder (replace with your own map screenshot) -->
+            <div class="mb-4 text-center">
+              <img
+                alt="Google Maps"
+                class="img-fluid border rounded"
+                src="img/map.png"
+                style="width: 100%; max-height: 400px; object-fit: cover"
+              />
+              <!-- To use a real Google Map, replace the block above with this iframe:
+                    <iframe src="https://www.google.com/maps/embed?pb=..." width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    -->
+            </div>
+            <div class="row text-dark">
+              <div class="col-md-6 mb-3">
+                <h6 class="fw-bold mb-3">客戶服務及維修部</h6>
+                <p class="mb-1">九龍長沙灣道742-748號 鴻昌工廠大廈 3/F A室</p>
+                <p class="mb-1">(荔枝角地鐵站B出口)</p>
+                <p class="mb-3">九龍, 香港</p>
+                <p>聯絡電話: 37047358 / 37047359</p>
+              </div>
+              <div class="col-md-6 mb-3">
+                <h6 class="fw-bold mb-3">辦公時間:</h6>
+                <p class="mb-1">星期一 ~ 星期六 (公眾假期休息)</p>
+                <p>10:30 ~ 19:00</p>
+              </div>
+            </div>
+          </div>
+          <hr class="my-5" />
+          <!-- Section 4: email support -->
+          <div class="mb-5">
+            <h4 class="mb-4 text-dark">郵件客服</h4>
+            <p class="text-dark mb-3">郵件客服可在第一時間通過郵件解答閣下問題。</p>
+            <p class="text-dark">
+              請將問題發送郵件到
+              <a class="text-decoration-none" href="mailto:contact@terminalhk.com">contact@terminalhk.com</a>，工作人員會很快與您取得聯絡
+            </p>
+          </div>
+          <hr class="my-5" />
+          <!-- Section 5: online chat (Facebook) -->
+          <div class="mb-5">
+            <h4 class="mb-4 text-dark">在線客服</h4>
+            <p class="text-dark mb-4">我們在社交網絡設有在線客服，可為閣下以最直接方式解答問題。請訪問我們的社交網站發送信息</p>
+            <!-- Facebook button (replace with your own image) -->
+            <a href="https://www.facebook.com/" target="_blank">
+              <img alt="Find us on Facebook" src="img/find_us_facebook.png" style="height: 60px; object-fit: contain" />
+            </a>
+          </div>
+          <hr class="my-5" />
+          <!-- Section 6: online enquiry form -->
+          <div class="mb-4" id="online-form">
+            <h4 class="mb-4 text-dark">線上提問</h4>
+            <p class="text-dark mb-4">您可通過下面表格直接提交問題。(請在提交問題前確認所輸入郵箱地址正確，以免造成不必要延誤)</p>
+            <form action="#" method="get" novalidate="">
+              <!-- Static demo: this form does not send anything; the working handler runs on PHP in Part II. -->
+
+              <div class="row mb-3 align-items-start">
+                <label class="col-sm-2 col-form-label fw-bold text-dark text-end" for="contactName">聯絡人</label>
+                <div class="col-sm-10">
+                  <input
+                    class="form-control rounded-0"
+                    id="contactName"
+                    maxlength="60"
+                    name="name"
+                    placeholder="聯絡人"
+                    required=""
+                    type="text"
+                    value=""
+                  />
+                </div>
+              </div>
+              <div class="row mb-3 align-items-start">
+                <label class="col-sm-2 col-form-label fw-bold text-dark text-end" for="contactEmail">郵箱</label>
+                <div class="col-sm-10">
+                  <input
+                    class="form-control rounded-0"
+                    id="contactEmail"
+                    maxlength="120"
+                    name="email"
+                    placeholder="郵箱"
+                    required=""
+                    type="email"
+                    value=""
+                  />
+                </div>
+              </div>
+              <div class="row mb-3 align-items-center">
+                <label class="col-sm-2 col-form-label fw-bold text-dark text-end" for="contactCategory">查詢類型</label>
+                <div class="col-sm-10">
+                  <select class="form-select rounded-0" id="contactCategory" name="category">
+                    <option selected="" value="客戶服務">客戶服務</option>
+                    <option value="商業資訊">商業資訊</option>
+                    <option value="問題回饋">問題回饋</option>
+                  </select>
+                </div>
+              </div>
+              <div class="row mb-3 align-items-start">
+                <label class="col-sm-2 col-form-label fw-bold text-dark text-end" for="contactSubject">主題</label>
+                <div class="col-sm-10">
+                  <input
+                    class="form-control rounded-0"
+                    id="contactSubject"
+                    maxlength="100"
+                    name="subject"
+                    placeholder="主題"
+                    required=""
+                    type="text"
+                    value=""
+                  />
+                </div>
+              </div>
+              <div class="row mb-3 align-items-start">
+                <label class="col-sm-2 col-form-label fw-bold text-dark text-end" for="contactMessage">內容</label>
+                <div class="col-sm-10">
+                  <textarea
+                    class="form-control rounded-0"
+                    id="contactMessage"
+                    maxlength="2000"
+                    name="message"
+                    placeholder="內容"
+                    required=""
+                    rows="6"
+                  ></textarea>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-sm-2"></div>
+                <div class="col-sm-10">
+                  <button class="btn btn-primary rounded-1 px-4" type="submit">提交</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const menuItems = document.querySelectorAll("#contactMenu a");
+        const breadcrumb = document.getElementById("breadcrumb");
+
+        // Handle clicks on the left menu
+        menuItems.forEach((item) => {
+          item.addEventListener("click", function (e) {
+            e.preventDefault(); // Prevent the default page navigation
+
+            // 1. Remove the active class from every menu item
+            menuItems.forEach((el) => el.classList.remove("active"));
+            // 2. Add the active class to the clicked item (turns the label blue)
+            this.classList.add("active");
+
+            // 3. Read the selected category name
+            const category = this.getAttribute("data-category");
+
+            // 4. Update the breadcrumb dynamically
+            breadcrumb.innerHTML = `
+                <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none text-muted">首頁</a></li>
+                <li class="breadcrumb-item text-muted">聯絡我們</li>
+                <li class="breadcrumb-item active text-dark" aria-current="page">${category}</li>
+            `;
+
+            // 5. (Optional) Update the URL hash so a refresh keeps the selected category
+            window.history.pushState(null, null, "#" + this.getAttribute("href").split("#")[1]);
+          });
+        });
+
+        // Keep the selected category when the page is refreshed
+        if (window.location.hash) {
+          const hash = window.location.hash;
+          const targetItem = document.querySelector(`#contactMenu a[href="${hash}"]`);
+          if (targetItem) {
+            targetItem.click();
+          }
+        }
+      });
+    </script>
+    <!-- === Service features === -->
+    <div class="bg-white border-top border-bottom py-4 mt-5">
+      <div class="container">
+        <div class="row text-center service-features">
+          <!-- Item 1: free delivery -->
+          <div class="col d-flex flex-column align-items-center">
+            <img alt="免費送貨" class="mb-2" src="img/help_delivery.png" style="height: 40px; object-fit: contain" />
+            <span class="text-dark fw-bold">免費送貨</span>
+          </div>
+          <!-- Item 2: five-year online support -->
+          <div class="col d-flex flex-column align-items-center">
+            <img alt="5年線上支援" class="mb-2" src="img/help_process.png" style="height: 40px; object-fit: contain" />
+            <span class="text-dark fw-bold">5年線上支援</span>
+          </div>
+          <!-- Item 3: seven-day no-reason return -->
+          <div class="col d-flex flex-column align-items-center">
+            <img alt="7日無理由退貨" class="mb-2" src="img/help_payment.png" style="height: 40px; object-fit: contain" />
+            <span class="text-dark fw-bold">7日無理由退貨</span>
+          </div>
+          <!-- Item 4: 14-day free exchange -->
+          <div class="col d-flex flex-column align-items-center">
+            <img alt="14日免費換貨" class="mb-2" src="img/package.png" style="height: 40px; object-fit: contain" />
+            <span class="text-dark fw-bold">14日免費換貨</span>
+          </div>
+          <!-- Item 5: 100% genuine stock -->
+          <div class="col d-flex flex-column align-items-center">
+            <img alt="100%正品行貨" class="mb-2" src="img/search.png" style="height: 40px; object-fit: contain" />
+            <span class="text-dark fw-bold">100%正品行貨</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end of the service strip (delivery, payment, support) -->
+    <!-- === Footer link columns === -->
+    <!-- === Footer link columns === -->
+    <footer class="bg-white pt-5 pb-5 site-footer">
+      <div class="container">
+        <div class="row text-center footer-links mb-4">
+          <!-- Column 1 -->
+          <!-- d-flex flex-column align-items-center centres the whole block -->
+          <div class="col d-flex flex-column align-items-center">
+            <!-- Remove d-inline-block and keep text-start so the list aligns left -->
+            <ul class="list-unstyled text-muted small text-start d-flex flex-column gap-2">
+              <li><a class="text-muted text-decoration-none" href="#">常見問題</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">購物流程</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">行貨保證</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">砌機服務</a></li>
+            </ul>
+          </div>
+          <!-- Column 2 -->
+          <div class="col d-flex flex-column align-items-center">
+            <ul class="list-unstyled text-muted small text-start d-flex flex-column gap-2">
+              <li><a class="text-muted text-decoration-none" href="#">送貨方式</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">5日內免費送貨</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">3日內一般送貨</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">1日內特快運送</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">送貨時間</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">送貨範圍</a></li>
+            </ul>
+          </div>
+          <!-- Column 3 -->
+          <div class="col d-flex flex-column align-items-center">
+            <ul class="list-unstyled text-muted small text-start d-flex flex-column gap-2">
+              <li><a class="text-muted text-decoration-none" href="#">付款方式</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">銀行過數/入數</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">貨到付款</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">信用卡/Paypal付款</a></li>
+            </ul>
+          </div>
+          <!-- Column 4 -->
+          <div class="col d-flex flex-column align-items-center">
+            <ul class="list-unstyled text-muted small text-start d-flex flex-column gap-2">
+              <li><a class="text-muted text-decoration-none" href="#">支援保養</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">收機保養</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">線上客服</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">自攜保養</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">代理保養</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">產品退換</a></li>
+            </ul>
+          </div>
+          <!-- Column 5 -->
+          <div class="col d-flex flex-column align-items-center">
+            <ul class="list-unstyled text-muted small text-start d-flex flex-column gap-2">
+              <li><a class="text-muted text-decoration-none" href="#">關於我們</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">聯絡方式</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">客戶服務</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">商業資訊</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">問題回饋</a></li>
+            </ul>
+          </div>
+        </div>
+        <!-- === Bottom copyright and security badges === -->
+        <div class="border-top pt-3 mt-4 d-flex flex-column flex-md-row justify-content-between align-items-center text-muted small">
+          <!-- Left: copyright text -->
+          <div class="mb-2 mb-md-0">Copyright © 2015 | 香港終端 TerminalHK | 保留所有版權</div>
+          <!-- Right: links and GoDaddy verification badge -->
+          <div class="d-flex align-items-center gap-3 flex-wrap">
+            <a class="text-muted text-decoration-none" href="#">關於</a>
+            <a class="text-muted text-decoration-none" href="#">聯絡</a>
+            <a class="text-muted text-decoration-none" href="#">支援</a>
+            <a class="text-muted text-decoration-none" href="#">送貨</a>
+            <a class="text-muted text-decoration-none" href="#">付款</a>
+            <a class="text-muted text-decoration-none" href="#">退換</a>
+            <a class="text-muted text-decoration-none" href="#">條款</a>
+            <!-- Facebook share button -->
+            <a
+              class="text-decoration-none d-flex align-items-center rounded-2 px-3"
+              href="https://www.facebook.com"
+              style="background-color: #4267b2; height: 38px; gap: 8px"
+              target="_blank"
+              title="分享到 Facebook"
+            >
+              <!-- White circular background with a blue f icon -->
+              <div class="bg-white rounded-circle d-flex justify-content-center align-items-center" style="width: 22px; height: 22px">
+                <svg fill="#4267B2" height="14" viewBox="0 0 16 16" width="14" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"
+                  ></path>
+                </svg>
+              </div>
+              <span class="text-white fw-bold" style="font-size: 14px; font-family: Arial, sans-serif">Share 3.5K</span>
+            </a>
+            <!-- GoDaddy security badge -->
+            <a class="ms-2" href="https://www.google.com/" target="_blank" title="GoDaddy 安全認證">
+              <img alt="GoDaddy Secure Seal" src="img/siteseal_gd_3_h_l_m.gif" style="height: 38px; width: auto" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- end of site footer (link columns, copyright, social and security badges) -->
+    <!-- === Floating customer-service button (bottom right) === -->
+    <a class="floating-chat" href="#">
+      <img alt="Messenger" class="chat-icon" src="img/facebook-messenger-icon.png" />
+      <span class="chat-text">線上客服</span> </a
+    ><!-- end of the floating customer-service button -->
+    <!-- Load Bootstrap 5 JS Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

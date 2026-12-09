@@ -1,0 +1,303 @@
+<!--
+  Group 5 | 03CIT4053 Technology for Web Development | Final Project Part I
+  Members: Jacky Lo Mau Lam (23577648), James Mak Yiu Ting (25530933), Tsoi Kit (25525116)
+  Date: 8 December 2026
+  Assignment: Final Project Part I - TerminalHK front end (HTML, CSS and JavaScript only)
+  File: login.html - Login page
+  Note: static page; the same layout is driven by PHP and XML in Part II.
+-->
+<!doctype html>
+
+<html lang="zh-HK">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>香港終端 Terminal HK — 登入</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Custom CSS -->
+    <link href="css/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Top information bar -->
+    <div class="top-bar">
+      <div class="container d-flex justify-content-end align-items-center gap-4">
+        <a class="d-flex align-items-center text-decoration-none text-muted" href="contact.html#customer-service">
+          <!-- Replace with the path to your location.png -->
+          <img alt="客服部地址" class="me-2" src="img/location.png" style="height: 16px; width: auto" />
+          客服部地址
+        </a>
+        <a class="d-flex align-items-center text-decoration-none text-muted" href="contact.html#customer-service">
+          <img alt="37047358" class="me-2" src="img/telphone.png" style="height: 16px; width: auto" />
+          37047358
+        </a>
+        <a class="d-flex align-items-center text-decoration-none text-muted" href="contact.html#customer-service">
+          <img alt="64066698" class="me-2" src="img/wts.png" style="height: 16px; width: auto" />
+          64066698
+        </a>
+        <a href="#">訂單</a>
+        <a href="#">幫助</a>
+        <a class="d-flex align-items-center text-decoration-none text-muted" href="contact.html"> <i></i> 聯絡 </a>
+        <a href="#">關於</a>
+
+        <!-- Account pages of this front end: login, register and password reset. -->
+        <a class="text-muted text-decoration-none fw-bold" href="login.html">登入</a
+        ><a class="text-muted text-decoration-none" href="register.html">註冊</a
+        ><a class="text-muted text-decoration-none" href="forgot-password.html">忘記密碼</a>
+      </div>
+    </div>
+    <!-- Main header -->
+    <header class="header-main">
+      <div class="container">
+        <div class="row">
+          <!-- Left: logo block (2 columns) -->
+          <div class="col-lg-2 mb-3 mb-lg-0">
+            <div class="logo-wrapper">
+              <a href="index.html">
+                <!-- Your T-shaped icon -->
+                <img alt="Logo" src="img/logo.png" />
+              </a>
+              <!-- Text below. If logo.png already contains the text, delete this div. -->
+              <div class="logo-text"><span class="text-gray">香港</span><span class="highlight">終端</span></div>
+            </div>
+          </div>
+          <!-- Right: navigation and search (10 columns) -->
+          <div class="col-lg-10 d-flex flex-column justify-content-between">
+            <!-- Navigation bar -->
+            <div class="nav-container">
+              <ul class="nav nav-menu mb-0">
+                <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+                <li class="nav-item"><a class="nav-link" href="products.html">產品目錄</a></li>
+                <li class="nav-item"><a class="nav-link" href="product-detail.html">產品詳情</a></li>
+                <li class="nav-item"><a class="nav-link" href="faq.html">常見問題</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">聯絡我們</a></li>
+              </ul>
+            </div>
+            <!-- Search box and cart -->
+            <div class="search-section d-flex align-items-center">
+              <form action="products.html" class="d-flex flex-grow-1" method="get" role="search">
+                <input aria-label="Search" class="form-control search-input" name="q" placeholder="搜索..." type="search" />
+                <button class="btn btn-search" type="submit">
+                  <svg
+                    aria-hidden="true"
+                    fill="currentColor"
+                    focusable="false"
+                    height="1em"
+                    style="vertical-align: -0.125em"
+                    viewBox="0 0 16 16"
+                    width="1em"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"
+                    ></path>
+                  </svg>
+                </button>
+              </form>
+              <a class="btn btn-cart d-flex align-items-center justify-content-center" href="#"> 購物車(0) </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- end of main header (top bar, logo, navigation, search) -->
+    <!-- Login section: email and password form -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-10 col-lg-6">
+            <div class="text-center mb-4">
+              <h1 class="h3 mb-2">會員登入</h1>
+              <p class="text-muted mb-0">使用註冊時填寫的 Gmail 地址登入。</p>
+            </div>
+            <div class="card shadow-sm">
+              <div class="card-body p-4 p-md-5">
+                <form action="#" class="needs-validation" method="get" novalidate="">
+                  <!-- Static demo: this form does not send anything; the working handler runs on PHP in Part II. -->
+
+                  <!-- Email field -->
+                  <div class="mb-3">
+                    <label class="form-label" for="email">Gmail 地址</label>
+                    <input
+                      autocomplete="email"
+                      class="form-control"
+                      data-gmail-only="true"
+                      id="email"
+                      name="email"
+                      placeholder="name@gmail.com"
+                      required=""
+                      type="email"
+                      value=""
+                    />
+                    <div class="invalid-feedback">請輸入有效的 Gmail 地址。</div>
+                  </div>
+                  <!-- Password field -->
+                  <div class="mb-4">
+                    <label class="form-label" for="password">密碼</label>
+                    <input
+                      autocomplete="current-password"
+                      class="form-control"
+                      id="password"
+                      minlength="1"
+                      name="password"
+                      required=""
+                      type="password"
+                    />
+                    <div class="invalid-feedback">請輸入密碼。</div>
+                  </div>
+                  <div class="d-grid gap-2">
+                    <button class="btn btn-primary btn-lg" type="submit">登入</button>
+                    <a class="btn btn-outline-secondary" href="register.html">建立新帳戶</a>
+                    <a class="btn btn-link" href="forgot-password.html">忘記密碼？</a>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end of section: member login form -->
+    <!-- Shared client-side validation for account forms -->
+    <script src="js/account.js"></script>
+    <!-- === Service features === -->
+    <div class="bg-white border-top border-bottom py-4 mt-5">
+      <div class="container">
+        <div class="row text-center service-features">
+          <!-- Item 1: free delivery -->
+          <div class="col d-flex flex-column align-items-center">
+            <img alt="免費送貨" class="mb-2" src="img/help_delivery.png" style="height: 40px; object-fit: contain" />
+            <span class="text-dark fw-bold">免費送貨</span>
+          </div>
+          <!-- Item 2: five-year online support -->
+          <div class="col d-flex flex-column align-items-center">
+            <img alt="5年線上支援" class="mb-2" src="img/help_process.png" style="height: 40px; object-fit: contain" />
+            <span class="text-dark fw-bold">5年線上支援</span>
+          </div>
+          <!-- Item 3: seven-day no-reason return -->
+          <div class="col d-flex flex-column align-items-center">
+            <img alt="7日無理由退貨" class="mb-2" src="img/help_payment.png" style="height: 40px; object-fit: contain" />
+            <span class="text-dark fw-bold">7日無理由退貨</span>
+          </div>
+          <!-- Item 4: 14-day free exchange -->
+          <div class="col d-flex flex-column align-items-center">
+            <img alt="14日免費換貨" class="mb-2" src="img/package.png" style="height: 40px; object-fit: contain" />
+            <span class="text-dark fw-bold">14日免費換貨</span>
+          </div>
+          <!-- Item 5: 100% genuine stock -->
+          <div class="col d-flex flex-column align-items-center">
+            <img alt="100%正品行貨" class="mb-2" src="img/search.png" style="height: 40px; object-fit: contain" />
+            <span class="text-dark fw-bold">100%正品行貨</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end of the service strip (delivery, payment, support) -->
+    <!-- === Footer link columns === -->
+    <!-- === Footer link columns === -->
+    <footer class="bg-white pt-5 pb-5 site-footer">
+      <div class="container">
+        <div class="row text-center footer-links mb-4">
+          <!-- Column 1 -->
+          <!-- d-flex flex-column align-items-center centres the whole block -->
+          <div class="col d-flex flex-column align-items-center">
+            <!-- Remove d-inline-block and keep text-start so the list aligns left -->
+            <ul class="list-unstyled text-muted small text-start d-flex flex-column gap-2">
+              <li><a class="text-muted text-decoration-none" href="#">常見問題</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">購物流程</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">行貨保證</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">砌機服務</a></li>
+            </ul>
+          </div>
+          <!-- Column 2 -->
+          <div class="col d-flex flex-column align-items-center">
+            <ul class="list-unstyled text-muted small text-start d-flex flex-column gap-2">
+              <li><a class="text-muted text-decoration-none" href="#">送貨方式</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">5日內免費送貨</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">3日內一般送貨</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">1日內特快運送</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">送貨時間</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">送貨範圍</a></li>
+            </ul>
+          </div>
+          <!-- Column 3 -->
+          <div class="col d-flex flex-column align-items-center">
+            <ul class="list-unstyled text-muted small text-start d-flex flex-column gap-2">
+              <li><a class="text-muted text-decoration-none" href="#">付款方式</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">銀行過數/入數</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">貨到付款</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">信用卡/Paypal付款</a></li>
+            </ul>
+          </div>
+          <!-- Column 4 -->
+          <div class="col d-flex flex-column align-items-center">
+            <ul class="list-unstyled text-muted small text-start d-flex flex-column gap-2">
+              <li><a class="text-muted text-decoration-none" href="#">支援保養</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">收機保養</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">線上客服</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">自攜保養</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">代理保養</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">產品退換</a></li>
+            </ul>
+          </div>
+          <!-- Column 5 -->
+          <div class="col d-flex flex-column align-items-center">
+            <ul class="list-unstyled text-muted small text-start d-flex flex-column gap-2">
+              <li><a class="text-muted text-decoration-none" href="#">關於我們</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">聯絡方式</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">客戶服務</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">商業資訊</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">問題回饋</a></li>
+            </ul>
+          </div>
+        </div>
+        <!-- === Bottom copyright and security badges === -->
+        <div class="border-top pt-3 mt-4 d-flex flex-column flex-md-row justify-content-between align-items-center text-muted small">
+          <!-- Left: copyright text -->
+          <div class="mb-2 mb-md-0">Copyright © 2015 | 香港終端 TerminalHK | 保留所有版權</div>
+          <!-- Right: links and GoDaddy verification badge -->
+          <div class="d-flex align-items-center gap-3 flex-wrap">
+            <a class="text-muted text-decoration-none" href="#">關於</a>
+            <a class="text-muted text-decoration-none" href="#">聯絡</a>
+            <a class="text-muted text-decoration-none" href="#">支援</a>
+            <a class="text-muted text-decoration-none" href="#">送貨</a>
+            <a class="text-muted text-decoration-none" href="#">付款</a>
+            <a class="text-muted text-decoration-none" href="#">退換</a>
+            <a class="text-muted text-decoration-none" href="#">條款</a>
+            <!-- Facebook share button -->
+            <a
+              class="text-decoration-none d-flex align-items-center rounded-2 px-3"
+              href="https://www.facebook.com"
+              style="background-color: #4267b2; height: 38px; gap: 8px"
+              target="_blank"
+              title="分享到 Facebook"
+            >
+              <!-- White circular background with a blue f icon -->
+              <div class="bg-white rounded-circle d-flex justify-content-center align-items-center" style="width: 22px; height: 22px">
+                <svg fill="#4267B2" height="14" viewBox="0 0 16 16" width="14" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"
+                  ></path>
+                </svg>
+              </div>
+              <span class="text-white fw-bold" style="font-size: 14px; font-family: Arial, sans-serif">Share 3.5K</span>
+            </a>
+            <!-- GoDaddy security badge -->
+            <a class="ms-2" href="https://www.google.com/" target="_blank" title="GoDaddy 安全認證">
+              <img alt="GoDaddy Secure Seal" src="img/siteseal_gd_3_h_l_m.gif" style="height: 38px; width: auto" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- end of site footer (link columns, copyright, social and security badges) -->
+    <!-- === Floating customer-service button (bottom right) === -->
+    <a class="floating-chat" href="#">
+      <img alt="Messenger" class="chat-icon" src="img/facebook-messenger-icon.png" />
+      <span class="chat-text">線上客服</span> </a
+    ><!-- end of the floating customer-service button -->
+    <!-- Load Bootstrap 5 JS Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

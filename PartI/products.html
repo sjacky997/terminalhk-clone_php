@@ -1,0 +1,2428 @@
+<!--
+  Group 5 | 03CIT4053 Technology for Web Development | Final Project Part I
+  Members: Jacky Lo Mau Lam (23577648), James Mak Yiu Ting (25530933), Tsoi Kit (25525116)
+  Date: 8 December 2026
+  Assignment: Final Project Part I - TerminalHK front end (HTML, CSS and JavaScript only)
+  File: products.html - Item page (full catalogue)
+  Note: static page; the same layout is driven by PHP and XML in Part II.
+-->
+<!doctype html>
+
+<html lang="zh-HK">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>香港終端 Terminal HK — 產品目錄</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Custom CSS -->
+    <link href="css/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Top information bar -->
+    <div class="top-bar">
+      <div class="container d-flex justify-content-end align-items-center gap-4">
+        <a class="d-flex align-items-center text-decoration-none text-muted" href="contact.html#customer-service">
+          <!-- Replace with the path to your location.png -->
+          <img alt="客服部地址" class="me-2" src="img/location.png" style="height: 16px; width: auto" />
+          客服部地址
+        </a>
+        <a class="d-flex align-items-center text-decoration-none text-muted" href="contact.html#customer-service">
+          <img alt="37047358" class="me-2" src="img/telphone.png" style="height: 16px; width: auto" />
+          37047358
+        </a>
+        <a class="d-flex align-items-center text-decoration-none text-muted" href="contact.html#customer-service">
+          <img alt="64066698" class="me-2" src="img/wts.png" style="height: 16px; width: auto" />
+          64066698
+        </a>
+        <a href="#">訂單</a>
+        <a href="#">幫助</a>
+        <a class="d-flex align-items-center text-decoration-none text-muted" href="contact.html"> <i></i> 聯絡 </a>
+        <a href="#">關於</a>
+
+        <!-- Account pages of this front end: login, register and password reset. -->
+        <a class="text-muted text-decoration-none fw-bold" href="login.html">登入</a
+        ><a class="text-muted text-decoration-none" href="register.html">註冊</a
+        ><a class="text-muted text-decoration-none" href="forgot-password.html">忘記密碼</a>
+      </div>
+    </div>
+    <!-- Main header -->
+    <header class="header-main">
+      <div class="container">
+        <div class="row">
+          <!-- Left: logo block (2 columns) -->
+          <div class="col-lg-2 mb-3 mb-lg-0">
+            <div class="logo-wrapper">
+              <a href="index.html">
+                <!-- Your T-shaped icon -->
+                <img alt="Logo" src="img/logo.png" />
+              </a>
+              <!-- Text below. If logo.png already contains the text, delete this div. -->
+              <div class="logo-text"><span class="text-gray">香港</span><span class="highlight">終端</span></div>
+            </div>
+          </div>
+          <!-- Right: navigation and search (10 columns) -->
+          <div class="col-lg-10 d-flex flex-column justify-content-between">
+            <!-- Navigation bar -->
+            <div class="nav-container">
+              <ul class="nav nav-menu mb-0">
+                <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+                <li class="nav-item"><a class="nav-link active" href="products.html">產品目錄</a></li>
+                <li class="nav-item"><a class="nav-link" href="product-detail.html">產品詳情</a></li>
+                <li class="nav-item"><a class="nav-link" href="faq.html">常見問題</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">聯絡我們</a></li>
+              </ul>
+            </div>
+            <!-- Search box and cart -->
+            <div class="search-section d-flex align-items-center">
+              <form action="products.html" class="d-flex flex-grow-1" method="get" role="search">
+                <input aria-label="Search" class="form-control search-input" name="q" placeholder="搜索..." type="search" />
+                <button class="btn btn-search" type="submit">
+                  <svg
+                    aria-hidden="true"
+                    fill="currentColor"
+                    focusable="false"
+                    height="1em"
+                    style="vertical-align: -0.125em"
+                    viewBox="0 0 16 16"
+                    width="1em"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"
+                    ></path>
+                  </svg>
+                </button>
+              </form>
+              <a class="btn btn-cart d-flex align-items-center justify-content-center" href="#"> 購物車(0) </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- end of main header (top bar, logo, navigation, search) -->
+    <!-- Product catalogue: filters, category navigation and dynamic item cards -->
+    <div class="container my-4">
+      <!-- Breadcrumb -->
+      <nav aria-label="breadcrumb" class="mb-4">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item">
+            <a class="text-decoration-none text-muted" href="index.html">首頁</a>
+          </li>
+          <li aria-current="page" class="breadcrumb-item active text-dark">產品目錄</li>
+        </ol>
+      </nav>
+      <div class="row border rounded bg-white">
+        <!-- Category sidebar: every category with its item count; a click filters the grid below -->
+        <aside class="col-lg-3 border-end py-3">
+          <h2 class="h6 text-uppercase text-muted px-3 mb-3">商品分類</h2>
+          <ul class="list-unstyled category-menu mb-0">
+            <li class="mb-2">
+              <a class="text-decoration-none fw-bold text-primary" data-category="" href="products.html">
+                全部商品
+                <span class="text-muted small">(97)</span>
+              </a>
+            </li>
+            <li class="mb-2">
+              <a class="text-decoration-none text-dark" data-category="Gaming PC" href="products.html?category=Gaming+PC">
+                Gaming PC <span class="text-muted small">(2)</span>
+              </a>
+            </li>
+            <li class="mb-2">
+              <a
+                class="text-decoration-none text-dark"
+                data-category="SSD固態硬碟"
+                href="products.html?category=SSD%E5%9B%BA%E6%85%8B%E7%A1%AC%E7%A2%9F"
+              >
+                SSD固態硬碟 <span class="text-muted small">(7)</span>
+              </a>
+            </li>
+            <li class="mb-2">
+              <a
+                class="text-decoration-none text-dark"
+                data-category="中央處理器"
+                href="products.html?category=%E4%B8%AD%E5%A4%AE%E8%99%95%E7%90%86%E5%99%A8"
+              >
+                中央處理器 <span class="text-muted small">(14)</span>
+              </a>
+            </li>
+            <li class="mb-2">
+              <a class="text-decoration-none text-dark" data-category="主機板" href="products.html?category=%E4%B8%BB%E6%A9%9F%E6%9D%BF">
+                主機板 <span class="text-muted small">(8)</span>
+              </a>
+            </li>
+            <li class="mb-2">
+              <a class="text-decoration-none text-dark" data-category="散熱器" href="products.html?category=%E6%95%A3%E7%86%B1%E5%99%A8">
+                散熱器 <span class="text-muted small">(14)</span>
+              </a>
+            </li>
+            <li class="mb-2">
+              <a class="text-decoration-none text-dark" data-category="機箱" href="products.html?category=%E6%A9%9F%E7%AE%B1">
+                機箱 <span class="text-muted small">(16)</span>
+              </a>
+            </li>
+            <li class="mb-2">
+              <a
+                class="text-decoration-none text-dark"
+                data-category="網絡產品"
+                href="products.html?category=%E7%B6%B2%E7%B5%A1%E7%94%A2%E5%93%81"
+              >
+                網絡產品 <span class="text-muted small">(1)</span>
+              </a>
+            </li>
+            <li class="mb-2">
+              <a class="text-decoration-none text-dark" data-category="記憶體" href="products.html?category=%E8%A8%98%E6%86%B6%E9%AB%94">
+                記憶體 <span class="text-muted small">(9)</span>
+              </a>
+            </li>
+            <li class="mb-2">
+              <a
+                class="text-decoration-none text-dark"
+                data-category="電源供應器"
+                href="products.html?category=%E9%9B%BB%E6%BA%90%E4%BE%9B%E6%87%89%E5%99%A8"
+              >
+                電源供應器 <span class="text-muted small">(9)</span>
+              </a>
+            </li>
+            <li class="mb-2">
+              <a class="text-decoration-none text-dark" data-category="顯示卡" href="products.html?category=%E9%A1%AF%E7%A4%BA%E5%8D%A1">
+                顯示卡 <span class="text-muted small">(16)</span>
+              </a>
+            </li>
+            <li class="mb-2">
+              <a class="text-decoration-none text-dark" data-category="顯示屏" href="products.html?category=%E9%A1%AF%E7%A4%BA%E5%B1%8F">
+                顯示屏 <span class="text-muted small">(1)</span>
+              </a>
+            </li>
+          </ul>
+        </aside>
+        <!-- Search results and product grid -->
+        <section class="col-lg-9 p-4">
+          <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
+            <div>
+              <h1 class="h4 mb-1">產品目錄</h1>
+              <p class="text-muted mb-0" data-result-count="">共 97 件商品</p>
+            </div>
+          </div>
+          <!-- Keyword search form; the selected category is kept as a hidden field -->
+          <form action="products.html" class="row g-2 mb-4 search-form" method="get">
+            <div class="col-12 col-md-8">
+              <label class="visually-hidden" for="productKeyword">搜尋商品</label>
+              <input class="form-control" id="productKeyword" name="q" placeholder="搜尋商品名稱、描述或分類..." type="search" value="" />
+            </div>
+            <div class="col-12 col-md-4 d-flex gap-2">
+              <button class="btn btn-primary flex-grow-1" type="submit">搜尋</button>
+              <a class="btn btn-outline-secondary" href="products.html">清除</a>
+            </div>
+          </form>
+          <!-- Product grid: 97 cards, eight store items and eighty-nine build parts -->
+          <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4 product-grid" id="productGrid">
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img alt="GameBox3 簡約版機箱" class="w-100 h-100 object-fit-contain p-3" loading="lazy" src="img/C450M.jpg" />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> Gaming PC </span>
+                  <h2 class="h6 card-title">GameBox3</h2>
+                  <p class="card-text text-muted small flex-grow-1">
+                    Intel Core i3 四核心處理器、GTX 1650 獨立顯示卡，適合入門遊戲與日常使用。
+                  </p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $3,799 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=gamebox3"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img alt="GameBox3+ RGB 四風扇版機箱" class="w-100 h-100 object-fit-contain p-3" loading="lazy" src="img/SF30.jpg" />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> Gaming PC </span>
+                  <h2 class="h6 card-title">GameBox3+</h2>
+                  <p class="card-text text-muted small flex-grow-1">
+                    Intel Core i5 六核心處理器、RTX 2060 6GB 獨立顯示卡，RGB 四風扇版本。
+                  </p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $6,699 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=gamebox3-plus"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ADATA DDR5 16GB 5600MHz CL46 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/ram.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 記憶體 </span>
+                  <h2 class="h6 card-title">ADATA DDR5 16GB 5600MHz CL46</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ADATA DDR5 16GB 5600MHz CL46。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,799 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-ram-adata-ddr5-16gb-5600mhz-cl46"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ADATA LEGEND 860 1TB PCIe Gen4 NVMe 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/ssd.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> SSD固態硬碟 </span>
+                  <h2 class="h6 card-title">ADATA LEGEND 860 1TB PCIe Gen4 NVMe</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ADATA LEGEND 860 1TB PCIe Gen4 NVMe。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,229 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-ssd-adata-legend-860-1tb-pcie-gen4-nvme">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ADATA Lancer Blade DDR5 32GB 5600MHz 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/ram.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 記憶體 </span>
+                  <h2 class="h6 card-title">ADATA Lancer Blade DDR5 32GB 5600MHz</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ADATA Lancer Blade DDR5 32GB 5600MHz。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $3,899 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-ram-adata-lancer-blade-ddr5-32gb-5600mhz">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="AMD Ryzen 3 3200G 3.6GHz 4 Core AM4 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 中央處理器 </span>
+                  <h2 class="h6 card-title">AMD Ryzen 3 3200G 3.6GHz 4 Core AM4</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：AMD Ryzen 3 3200G 3.6GHz 4 Core AM4。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $429 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cpu-amd-ryzen-3-3200g-3-6ghz-4-core-am4">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="AMD Ryzen 5 5500 3.6GHz 6 Core AM4 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 中央處理器 </span>
+                  <h2 class="h6 card-title">AMD Ryzen 5 5500 3.6GHz 6 Core AM4</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：AMD Ryzen 5 5500 3.6GHz 6 Core AM4。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $699 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cpu-amd-ryzen-5-5500-3-6ghz-6-core-am4">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="AMD Ryzen 5 5500X3D 4GHz 6 Core AM4 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 中央處理器 </span>
+                  <h2 class="h6 card-title">AMD Ryzen 5 5500X3D 4GHz 6 Core AM4</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：AMD Ryzen 5 5500X3D 4GHz 6 Core AM4。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,359 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cpu-amd-ryzen-5-5500x3d-4ghz-6-core-am4">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="AMD Ryzen 5 7500F 5GHz 6 Core AM5 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 中央處理器 </span>
+                  <h2 class="h6 card-title">AMD Ryzen 5 7500F 5GHz 6 Core AM5</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：AMD Ryzen 5 7500F 5GHz 6 Core AM5。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $949 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cpu-amd-ryzen-5-7500f-5ghz-6-core-am5">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="AMD Ryzen 5 8400F 4.7GHz 6 Core AM5 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 中央處理器 </span>
+                  <h2 class="h6 card-title">AMD Ryzen 5 8400F 4.7GHz 6 Core AM5</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：AMD Ryzen 5 8400F 4.7GHz 6 Core AM5。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $769 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cpu-amd-ryzen-5-8400f-4-7ghz-6-core-am5">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="AMD Ryzen 5 9600X 5.4GHz 6 Core AM5 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 中央處理器 </span>
+                  <h2 class="h6 card-title">AMD Ryzen 5 9600X 5.4GHz 6 Core AM5</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：AMD Ryzen 5 9600X 5.4GHz 6 Core AM5。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,349 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cpu-amd-ryzen-5-9600x-5-4ghz-6-core-am5">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="AMD Ryzen 7 9700X 5.5GHz 8 Core AM5 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 中央處理器 </span>
+                  <h2 class="h6 card-title">AMD Ryzen 7 9700X 5.5GHz 8 Core AM5</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：AMD Ryzen 7 9700X 5.5GHz 8 Core AM5。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,729 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cpu-amd-ryzen-7-9700x-5-5ghz-8-core-am5">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img alt="AMD Ryzen 7 9800X3D 產品圖" class="w-100 h-100 object-fit-contain p-3" loading="lazy" src="img/cpu.jpg" />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 中央處理器 </span>
+                  <h2 class="h6 card-title">AMD Ryzen 7 9800X3D</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：AMD Ryzen 7 9800X3D。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $2,899 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cpu-amd-ryzen-7-9800x3d"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="AMD Ryzen 9 9950X3D Dual Edition 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 中央處理器 </span>
+                  <h2 class="h6 card-title">AMD Ryzen 9 9950X3D Dual Edition</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：AMD Ryzen 9 9950X3D Dual Edition。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $6,399 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cpu-amd-ryzen-9-9950x3d-dual-edition"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img alt="AOC T20 CPU Cooler 產品圖" class="w-100 h-100 object-fit-contain p-3" loading="lazy" src="img/cooler.jpg" />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 散熱器 </span>
+                  <h2 class="h6 card-title">AOC T20 CPU Cooler</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：AOC T20 CPU Cooler。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $99 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cooler-aoc-t20-cpu-cooler"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img alt="ASUS B650M-AYW WIFI MATX 產品圖" class="w-100 h-100 object-fit-contain p-3" loading="lazy" src="img/mb.jpg" />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 主機板 </span>
+                  <h2 class="h6 card-title">ASUS B650M-AYW WIFI MATX</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ASUS B650M-AYW WIFI MATX。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $999 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-mb-asus-b650m-ayw-wifi-matx"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ASUS Dual GeForce RTX 3060 顯示卡"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">ASUS Dual GeForce RTX 3060 12GB</h2>
+                  <p class="card-text text-muted small flex-grow-1">12GB GDDR6 顯示卡，支援光線追蹤與 DLSS，適合 1080p 遊戲。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $2,599 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=asus-dual-rtx3060-12g"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ASUS PRIME H810M-A-CSM MATX 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/mb.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 主機板 </span>
+                  <h2 class="h6 card-title">ASUS PRIME H810M-A-CSM MATX</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ASUS PRIME H810M-A-CSM MATX。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,040 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-mb-asus-prime-h810m-a-csm-matx"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ASUS Prime 750W 80Plus Bronze 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/psu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 電源供應器 </span>
+                  <h2 class="h6 card-title">ASUS Prime 750W 80Plus Bronze</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ASUS Prime 750W 80Plus Bronze。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $609 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-psu-asus-prime-750w-80plus-bronze"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ASUS ProArt RTX 5070 Ti OC 16GB GDDR7 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">ASUS ProArt RTX 5070 Ti OC 16GB GDDR7</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ASUS ProArt RTX 5070 Ti OC 16GB GDDR7。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $13,699 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-gpu-asus-proart-rtx-5070-ti-oc-16gb-gddr7">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ASUS ROG Astral RTX 5080 16GB GDDR7 OC 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">ASUS ROG Astral RTX 5080 16GB GDDR7 OC</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ASUS ROG Astral RTX 5080 16GB GDDR7 OC。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $18,999 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-gpu-asus-rog-astral-rtx-5080-16gb-gddr7-oc">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ASUS ROG CROSSHAIR X870E DARK HERO ATX 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/mb.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 主機板 </span>
+                  <h2 class="h6 card-title">ASUS ROG CROSSHAIR X870E DARK HERO ATX</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ASUS ROG CROSSHAIR X870E DARK HERO ATX。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $6,780 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-mb-asus-rog-crosshair-x870e-dark-hero-atx">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ASUS ROG Ryuo IV SLC 360 ARGB - White 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cooler.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 散熱器 </span>
+                  <h2 class="h6 card-title">ASUS ROG Ryuo IV SLC 360 ARGB - White</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ASUS ROG Ryuo IV SLC 360 ARGB - White。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $2,550 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cooler-asus-rog-ryuo-iv-slc-360-argb-white">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ASUS ROG Thor 1000W Platinum III 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/psu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 電源供應器 </span>
+                  <h2 class="h6 card-title">ASUS ROG Thor 1000W Platinum III</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ASUS ROG Thor 1000W Platinum III。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $3,049 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-psu-asus-rog-thor-1000w-platinum-iii"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ASUS TUF GAMING B650EM-E WIFI MATX 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/mb.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 主機板 </span>
+                  <h2 class="h6 card-title">ASUS TUF GAMING B650EM-E WIFI MATX</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ASUS TUF GAMING B650EM-E WIFI MATX。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,099 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-mb-asus-tuf-gaming-b650em-e-wifi-matx">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ASUS TUF Gaming GT301 ARGB ATX Case 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/case.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">ASUS TUF Gaming GT301 ARGB ATX Case</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ASUS TUF Gaming GT301 ARGB ATX Case。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $799 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-case-asus-tuf-gaming-gt301-argb-atx-case">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ASUS TUF Gaming GT502 Horizon White ATX 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/case.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">ASUS TUF Gaming GT502 Horizon White ATX</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ASUS TUF Gaming GT502 Horizon White ATX。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,299 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-case-asus-tuf-gaming-gt502-horizon-white-atx">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ASUS TUF RTX 5070 12GB GDDR7 OC 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">ASUS TUF RTX 5070 12GB GDDR7 OC</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ASUS TUF RTX 5070 12GB GDDR7 OC。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $8,699 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-gpu-asus-tuf-rtx-5070-12gb-gddr7-oc"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Antec CONSTELLATION C2M ARGB - Black 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/case.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">Antec CONSTELLATION C2M ARGB - Black</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Antec CONSTELLATION C2M ARGB - Black。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $449 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-case-antec-constellation-c2m-argb-black">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Antec CONSTELLATION C2M ARGB - White 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/case.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">Antec CONSTELLATION C2M ARGB - White</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Antec CONSTELLATION C2M ARGB - White。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $449 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-case-antec-constellation-c2m-argb-white">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Antec CSK550 550W 80Plus Bronze 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/psu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 電源供應器 </span>
+                  <h2 class="h6 card-title">Antec CSK550 550W 80Plus Bronze</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Antec CSK550 550W 80Plus Bronze。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $349 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-psu-antec-csk550-550w-80plus-bronze"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Antec CSK650 650W 80Plus Bronze 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/psu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 電源供應器 </span>
+                  <h2 class="h6 card-title">Antec CSK650 650W 80Plus Bronze</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Antec CSK650 650W 80Plus Bronze。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $399 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-psu-antec-csk650-650w-80plus-bronze"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Antec ST20M Mid Tower Case 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/case.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">Antec ST20M Mid Tower Case</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Antec ST20M Mid Tower Case。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $199 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-case-antec-st20m-mid-tower-case"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Asus PRIME B860-PLUS WIFI-CSM ATX 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/mb.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 主機板 </span>
+                  <h2 class="h6 card-title">Asus PRIME B860-PLUS WIFI-CSM ATX</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Asus PRIME B860-PLUS WIFI-CSM ATX。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,620 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-mb-asus-prime-b860-plus-wifi-csm-atx"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Asus PRIME H610M-E D4-CSM M.ATX 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/mb.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 主機板 </span>
+                  <h2 class="h6 card-title">Asus PRIME H610M-E D4-CSM M.ATX</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Asus PRIME H610M-E D4-CSM M.ATX。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $499 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-mb-asus-prime-h610m-e-d4-csm-m-atx"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img alt="Asus Prime A520M-K M.ATX 產品圖" class="w-100 h-100 object-fit-contain p-3" loading="lazy" src="img/mb.jpg" />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 主機板 </span>
+                  <h2 class="h6 card-title">Asus Prime A520M-K M.ATX</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Asus Prime A520M-K M.ATX。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $639 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-mb-asus-prime-a520m-k-m-atx"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Biwin NV3500 512GB NVMe M.2 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/ssd.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> SSD固態硬碟 </span>
+                  <h2 class="h6 card-title">Biwin NV3500 512GB NVMe M.2</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Biwin NV3500 512GB NVMe M.2。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $699 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-ssd-biwin-nv3500-512gb-nvme-m-2"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Cooler Master ELITE 490 MATX Case 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/case.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">Cooler Master ELITE 490 MATX Case</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Cooler Master ELITE 490 MATX Case。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $399 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-case-cooler-master-elite-490-matx-case">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Cooler Master ELITE 502 ATX - Black 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/case.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">Cooler Master ELITE 502 ATX - Black</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Cooler Master ELITE 502 ATX - Black。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $449 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-case-cooler-master-elite-502-atx-black">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Cooler Master ELITE GOLD 1000 1000W ATX3.1 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/psu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 電源供應器 </span>
+                  <h2 class="h6 card-title">Cooler Master ELITE GOLD 1000 1000W ATX3.1</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Cooler Master ELITE GOLD 1000 1000W ATX3.1。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $849 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-psu-cooler-master-elite-gold-1000-1000w-atx3-1">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Cooler Master Hyper 212 3DHP ARGB 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cooler.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 散熱器 </span>
+                  <h2 class="h6 card-title">Cooler Master Hyper 212 3DHP ARGB</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Cooler Master Hyper 212 3DHP ARGB。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $149 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cooler-cooler-master-hyper-212-3dhp-argb">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Cooler Master Hyper 212 Spectrum V3 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cooler.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 散熱器 </span>
+                  <h2 class="h6 card-title">Cooler Master Hyper 212 Spectrum V3</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Cooler Master Hyper 212 Spectrum V3。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $139 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cooler-cooler-master-hyper-212-spectrum-v3">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Cooler Master MWE Gold 750 V3 750W 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/psu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 電源供應器 </span>
+                  <h2 class="h6 card-title">Cooler Master MWE Gold 750 V3 750W</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Cooler Master MWE Gold 750 V3 750W。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $499 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-psu-cooler-master-mwe-gold-750-v3-750w">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img alt="Cooler Master TD500 Mesh 機箱" class="w-100 h-100 object-fit-contain p-3" loading="lazy" src="img/case.jpg" />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">Cooler Master MasterBox TD500 Mesh</h2>
+                  <p class="card-text text-muted small flex-grow-1">中塔 ATX 機箱，網孔前面板與三把 ARGB 風扇。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $499 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=cooler-master-td500-mesh"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Cooler Master MasterLiquid ML360 Core Nex 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cooler.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 散熱器 </span>
+                  <h2 class="h6 card-title">Cooler Master MasterLiquid ML360 Core Nex</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Cooler Master MasterLiquid ML360 Core Nex。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $649 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cooler-cooler-master-masterliquid-ml360-core-nex">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Cooler Master V550 GOLD-V2 White 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/psu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 電源供應器 </span>
+                  <h2 class="h6 card-title">Cooler Master V550 GOLD-V2 White</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Cooler Master V550 GOLD-V2 White。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $299 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-psu-cooler-master-v550-gold-v2-white"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Crucial E100 1TB PCIe Gen4 NVMe 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/ssd.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> SSD固態硬碟 </span>
+                  <h2 class="h6 card-title">Crucial E100 1TB PCIe Gen4 NVMe</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Crucial E100 1TB PCIe Gen4 NVMe。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,199 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-ssd-crucial-e100-1tb-pcie-gen4-nvme"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Crucial P510 1TB PCIe Gen5 NVMe 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/ssd.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> SSD固態硬碟 </span>
+                  <h2 class="h6 card-title">Crucial P510 1TB PCIe Gen5 NVMe</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Crucial P510 1TB PCIe Gen5 NVMe。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,449 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-ssd-crucial-p510-1tb-pcie-gen5-nvme"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Crucial P510 2TB PCIe Gen5 NVMe 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/ssd.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> SSD固態硬碟 </span>
+                  <h2 class="h6 card-title">Crucial P510 2TB PCIe Gen5 NVMe</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Crucial P510 2TB PCIe Gen5 NVMe。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $2,499 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-ssd-crucial-p510-2tb-pcie-gen5-nvme"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="DeepCool LS520 SE 240mm Liquid - White 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cooler.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 散熱器 </span>
+                  <h2 class="h6 card-title">DeepCool LS520 SE 240mm Liquid - White</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：DeepCool LS520 SE 240mm Liquid - White。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $369 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cooler-deepcool-ls520-se-240mm-liquid-white">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img alt="Dell S2721H 27 吋顯示屏" class="w-100 h-100 object-fit-contain p-3" loading="lazy" src="img/monitor.jpg" />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示屏 </span>
+                  <h2 class="h6 card-title">Dell S2721H 27 吋 IPS 顯示屏</h2>
+                  <p class="card-text text-muted small flex-grow-1">27 吋 Full HD IPS 顯示屏，支援 AMD FreeSync。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,599 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=dell-s2721h-27"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="FSP VITA GM 1000W 80 PLUS Gold 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/psu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 電源供應器 </span>
+                  <h2 class="h6 card-title">FSP VITA GM 1000W 80 PLUS Gold</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：FSP VITA GM 1000W 80 PLUS Gold。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,200 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-psu-fsp-vita-gm-1000w-80-plus-gold"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img alt="G.SKILL Ripjaws V DDR4 記憶體" class="w-100 h-100 object-fit-contain p-3" loading="lazy" src="img/ram.jpg" />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 記憶體 </span>
+                  <h2 class="h6 card-title">G.SKILL Ripjaws V DDR4 16GB (2 x 8GB) 3200MHz</h2>
+                  <p class="card-text text-muted small flex-grow-1">16GB 雙通道 DDR4 3200MHz 記憶體套裝，適合遊戲與多工作業。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $399 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=gskill-ripjaws-v-16gb"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="G.SKILL Trident Z5 RGB DDR5 64GB 6000MHz 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/ram.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 記憶體 </span>
+                  <h2 class="h6 card-title">G.SKILL Trident Z5 RGB DDR5 64GB 6000MHz</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：G.SKILL Trident Z5 RGB DDR5 64GB 6000MHz。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $9,999 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-ram-g-skill-trident-z5-rgb-ddr5-64gb-6000mhz">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="GALAX RTX 5070 Ti EX Gamer 1-Click OC 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">GALAX RTX 5070 Ti EX Gamer 1-Click OC</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：GALAX RTX 5070 Ti EX Gamer 1-Click OC。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $12,599 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-gpu-galax-rtx-5070-ti-ex-gamer-1-click-oc">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="GALAX RTX 5080 1-Click OC 16GB GDDR7 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">GALAX RTX 5080 1-Click OC 16GB GDDR7</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：GALAX RTX 5080 1-Click OC 16GB GDDR7。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $15,999 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-gpu-galax-rtx-5080-1-click-oc-16gb-gddr7">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="INNO3D RTX 5060 Ti 16GB TWIN X2 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">INNO3D RTX 5060 Ti 16GB TWIN X2</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：INNO3D RTX 5060 Ti 16GB TWIN X2。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $7,299 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-gpu-inno3d-rtx-5060-ti-16gb-twin-x2"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="INNO3D RTX 5060 Ti 8GB TWIN X2 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">INNO3D RTX 5060 Ti 8GB TWIN X2</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：INNO3D RTX 5060 Ti 8GB TWIN X2。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $4,699 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-gpu-inno3d-rtx-5060-ti-8gb-twin-x2"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="INNO3D RTX 5070 TWIN X2 12GB GDDR7 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">INNO3D RTX 5070 TWIN X2 12GB GDDR7</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：INNO3D RTX 5070 TWIN X2 12GB GDDR7。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $7,699 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-gpu-inno3d-rtx-5070-twin-x2-12gb-gddr7">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Intel Core Ultra 5 225F 10 Cores 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 中央處理器 </span>
+                  <h2 class="h6 card-title">Intel Core Ultra 5 225F 10 Cores</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Intel Core Ultra 5 225F 10 Cores。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,049 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cpu-intel-core-ultra-5-225f-10-cores"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Intel Core Ultra 5 245KF 14 Cores 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 中央處理器 </span>
+                  <h2 class="h6 card-title">Intel Core Ultra 5 245KF 14 Cores</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Intel Core Ultra 5 245KF 14 Cores。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,399 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cpu-intel-core-ultra-5-245kf-14-cores">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Intel Core Ultra 7 265K 20 Cores 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 中央處理器 </span>
+                  <h2 class="h6 card-title">Intel Core Ultra 7 265K 20 Cores</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Intel Core Ultra 7 265K 20 Cores。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $2,149 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cpu-intel-core-ultra-7-265k-20-cores"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Intel Core i3-12100 4.3GHz 4 Core LGA1700 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 中央處理器 </span>
+                  <h2 class="h6 card-title">Intel Core i3-12100 4.3GHz 4 Core LGA1700</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Intel Core i3-12100 4.3GHz 4 Core LGA1700。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,049 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cpu-intel-core-i3-12100-4-3ghz-4-core-lga1700">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Intel Core i5-14400F 6+4 Cores LGA1700 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 中央處理器 </span>
+                  <h2 class="h6 card-title">Intel Core i5-14400F 6+4 Cores LGA1700</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Intel Core i5-14400F 6+4 Cores LGA1700。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,099 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cpu-intel-core-i5-14400f-6-4-cores-lga1700">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Intel Laminar RM1 LGA1700 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cooler.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 散熱器 </span>
+                  <h2 class="h6 card-title">Intel Laminar RM1 LGA1700</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Intel Laminar RM1 LGA1700。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $85 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cooler-intel-laminar-rm1-lga1700"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="KLEVV CRAS V RGB DDR5 32GB 6000MHz CL28 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/ram.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 記憶體 </span>
+                  <h2 class="h6 card-title">KLEVV CRAS V RGB DDR5 32GB 6000MHz CL28</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：KLEVV CRAS V RGB DDR5 32GB 6000MHz CL28。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $4,499 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-ram-klevv-cras-v-rgb-ddr5-32gb-6000mhz-cl28">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="KLEVV CRAS V RGB DDR5 64GB 6000MHz CL30 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/ram.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 記憶體 </span>
+                  <h2 class="h6 card-title">KLEVV CRAS V RGB DDR5 64GB 6000MHz CL30</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：KLEVV CRAS V RGB DDR5 64GB 6000MHz CL30。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $8,599 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-ram-klevv-cras-v-rgb-ddr5-64gb-6000mhz-cl30">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="KLEVV DDR4 16GB 3200MHz CL22 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/ram.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 記憶體 </span>
+                  <h2 class="h6 card-title">KLEVV DDR4 16GB 3200MHz CL22</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：KLEVV DDR4 16GB 3200MHz CL22。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,099 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-ram-klevv-ddr4-16gb-3200mhz-cl22"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img alt="MSI B650M BOMBER WIFI MATX 產品圖" class="w-100 h-100 object-fit-contain p-3" loading="lazy" src="img/mb.jpg" />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 主機板 </span>
+                  <h2 class="h6 card-title">MSI B650M BOMBER WIFI MATX</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：MSI B650M BOMBER WIFI MATX。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $849 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-mb-msi-b650m-bomber-wifi-matx"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="MSI RTX 5060 8G VENTUS 2X OC GDDR7 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">MSI RTX 5060 8G VENTUS 2X OC GDDR7</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：MSI RTX 5060 8G VENTUS 2X OC GDDR7。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $4,499 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-gpu-msi-rtx-5060-8g-ventus-2x-oc-gddr7">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="MSI SPATIUM M450 1TB PCIe 4.0 NVMe 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/ssd.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> SSD固態硬碟 </span>
+                  <h2 class="h6 card-title">MSI SPATIUM M450 1TB PCIe 4.0 NVMe</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：MSI SPATIUM M450 1TB PCIe 4.0 NVMe。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,299 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-ssd-msi-spatium-m450-1tb-pcie-4-0-nvme">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Manli Nebula RTX 5050 8GB GDDR6 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">Manli Nebula RTX 5050 8GB GDDR6</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Manli Nebula RTX 5050 8GB GDDR6。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $3,199 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-gpu-manli-nebula-rtx-5050-8gb-gddr6"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Noctua NH-D15S chromax.black 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cooler.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 散熱器 </span>
+                  <h2 class="h6 card-title">Noctua NH-D15S chromax.black</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Noctua NH-D15S chromax.black。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $780 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cooler-noctua-nh-d15s-chromax-black"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="OCPC VOLARE DDR5 16GB 6000MHz 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/ram.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 記憶體 </span>
+                  <h2 class="h6 card-title">OCPC VOLARE DDR5 16GB 6000MHz</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：OCPC VOLARE DDR5 16GB 6000MHz。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,699 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-ram-ocpc-volare-ddr5-16gb-6000mhz"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="OCPC XT II DDR4 16GB 3200MHz 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/ram.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 記憶體 </span>
+                  <h2 class="h6 card-title">OCPC XT II DDR4 16GB 3200MHz</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：OCPC XT II DDR4 16GB 3200MHz。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $1,099 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-ram-ocpc-xt-ii-ddr4-16gb-3200mhz"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Okinos AQUA UNO ARGB MATX - Black 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/case.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">Okinos AQUA UNO ARGB MATX - Black</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Okinos AQUA UNO ARGB MATX - Black。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $269 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-case-okinos-aqua-uno-argb-matx-black"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Okinos AQUA UNO ARGB MATX - Canary 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/case.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">Okinos AQUA UNO ARGB MATX - Canary</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Okinos AQUA UNO ARGB MATX - Canary。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $269 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-case-okinos-aqua-uno-argb-matx-canary">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Okinos AQUA UNO ARGB MATX - Polar 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/case.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">Okinos AQUA UNO ARGB MATX - Polar</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Okinos AQUA UNO ARGB MATX - Polar。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $269 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-case-okinos-aqua-uno-argb-matx-polar"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Okinos AQUA UNO ARGB MATX - Scarlet 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/case.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">Okinos AQUA UNO ARGB MATX - Scarlet</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Okinos AQUA UNO ARGB MATX - Scarlet。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $269 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-case-okinos-aqua-uno-argb-matx-scarlet">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Okinos AQUA UNO ARGB MATX - Zebra 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/case.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">Okinos AQUA UNO ARGB MATX - Zebra</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Okinos AQUA UNO ARGB MATX - Zebra。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $269 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-case-okinos-aqua-uno-argb-matx-zebra"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Okinos Cypress 3 Wood MATX 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/case.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">Okinos Cypress 3 Wood MATX</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Okinos Cypress 3 Wood MATX。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $349 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-case-okinos-cypress-3-wood-matx"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Okinos Minimal Art 4 MATX - Black 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/case.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">Okinos Minimal Art 4 MATX - Black</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Okinos Minimal Art 4 MATX - Black。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $329 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-case-okinos-minimal-art-4-matx-black"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Okinos Mirage 4 ARGB MATX - Black 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/case.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 機箱 </span>
+                  <h2 class="h6 card-title">Okinos Mirage 4 ARGB MATX - Black</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Okinos Mirage 4 ARGB MATX - Black。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $399 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-case-okinos-mirage-4-argb-matx-black"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="PCCOOLER DA240 240mm Liquid Cooler 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cooler.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 散熱器 </span>
+                  <h2 class="h6 card-title">PCCOOLER DA240 240mm Liquid Cooler</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：PCCOOLER DA240 240mm Liquid Cooler。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $399 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cooler-pccooler-da240-240mm-liquid-cooler">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="PCCOOLER DA360 360mm Liquid Cooler 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cooler.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 散熱器 </span>
+                  <h2 class="h6 card-title">PCCOOLER DA360 360mm Liquid Cooler</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：PCCOOLER DA360 360mm Liquid Cooler。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $499 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cooler-pccooler-da360-360mm-liquid-cooler">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img alt="PCCOOLER RT400 Black 產品圖" class="w-100 h-100 object-fit-contain p-3" loading="lazy" src="img/cooler.jpg" />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 散熱器 </span>
+                  <h2 class="h6 card-title">PCCOOLER RT400 Black</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：PCCOOLER RT400 Black。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $179 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cooler-pccooler-rt400-black"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img alt="PCCOOLER RT400 White 產品圖" class="w-100 h-100 object-fit-contain p-3" loading="lazy" src="img/cooler.jpg" />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 散熱器 </span>
+                  <h2 class="h6 card-title">PCCOOLER RT400 White</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：PCCOOLER RT400 White。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $179 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cooler-pccooler-rt400-white"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Palt RTX 5060 White OC 8GB GDDR7 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">Palt RTX 5060 White OC 8GB GDDR7</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Palt RTX 5060 White OC 8GB GDDR7。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $4,399 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-gpu-palt-rtx-5060-white-oc-8gb-gddr7"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="PowerColor Reaper RX 9060 XT 16GB 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">PowerColor Reaper RX 9060 XT 16GB</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：PowerColor Reaper RX 9060 XT 16GB。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $5,199 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-gpu-powercolor-reaper-rx-9060-xt-16gb">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="PowerColor Reaper RX 9060 XT 8GB 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">PowerColor Reaper RX 9060 XT 8GB</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：PowerColor Reaper RX 9060 XT 8GB。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $3,899 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-gpu-powercolor-reaper-rx-9060-xt-8gb"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="PowerColor Reaper RX 9070 XT 16GB 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">PowerColor Reaper RX 9070 XT 16GB</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：PowerColor Reaper RX 9070 XT 16GB。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $7,899 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-gpu-powercolor-reaper-rx-9070-xt-16gb">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img alt="Samsung 970 EVO Plus NVMe SSD" class="w-100 h-100 object-fit-contain p-3" loading="lazy" src="img/ssd.jpg" />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> SSD固態硬碟 </span>
+                  <h2 class="h6 card-title">Samsung 970 EVO Plus 1TB NVMe SSD</h2>
+                  <p class="card-text text-muted small flex-grow-1">1TB NVMe M.2 固態硬碟，讀取速度最高 3,500MB/s。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $699 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=samsung-970-evo-plus-1tb"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Sapphire PURE RX 9070 16GB OC 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/gpu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 顯示卡 </span>
+                  <h2 class="h6 card-title">Sapphire PURE RX 9070 16GB OC</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Sapphire PURE RX 9070 16GB OC。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $7,099 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-gpu-sapphire-pure-rx-9070-16gb-oc"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img alt="TP-Link Archer AX55 路由器" class="w-100 h-100 object-fit-contain p-3" loading="lazy" src="img/network.jpg" />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 網絡產品 </span>
+                  <h2 class="h6 card-title">TP-Link Archer AX55 Wi-Fi 6 路由器</h2>
+                  <p class="card-text text-muted small flex-grow-1">Wi-Fi 6 雙頻路由器，支援 128 部裝置及 EasyMesh。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $699 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=tp-link-archer-ax55"> 查看詳情 </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ThermalRight Assassin X 120 Refined SE ARGB 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cooler.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 散熱器 </span>
+                  <h2 class="h6 card-title">ThermalRight Assassin X 120 Refined SE ARGB</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ThermalRight Assassin X 120 Refined SE ARGB。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $179 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cooler-thermalright-assassin-x-120-refined-se-argb">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="ThermalRight Peerless Assassin 120 SE ARGB 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/cooler.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 散熱器 </span>
+                  <h2 class="h6 card-title">ThermalRight Peerless Assassin 120 SE ARGB</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：ThermalRight Peerless Assassin 120 SE ARGB。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $289 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-cooler-thermalright-peerless-assassin-120-se-argb">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col">
+              <article class="card h-100 shadow-sm">
+                <div class="ratio ratio-4x3 bg-light">
+                  <img
+                    alt="Thermaltake TOUGHPOWER X3 SE 750W Gold 產品圖"
+                    class="w-100 h-100 object-fit-contain p-3"
+                    loading="lazy"
+                    src="img/psu.jpg"
+                  />
+                </div>
+                <div class="card-body d-flex flex-column">
+                  <span class="badge bg-secondary align-self-start mb-2"> 電源供應器 </span>
+                  <h2 class="h6 card-title">Thermaltake TOUGHPOWER X3 SE 750W Gold</h2>
+                  <p class="card-text text-muted small flex-grow-1">砌機組合零件：Thermaltake TOUGHPOWER X3 SE 750W Gold。</p>
+                  <div class="d-flex align-items-center justify-content-between gap-2 mt-3">
+                    <span class="fs-5 fw-bold text-primary"> $599 </span>
+                    <a class="btn btn-primary btn-sm" href="product-detail.html?id=part-psu-thermaltake-toughpower-x3-se-750w-gold">
+                      查看詳情
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="alert alert-warning mt-4" data-no-result="" hidden="">沒有符合的商品，請清除篩選或改用其他關鍵字。</div>
+        </section>
+      </div>
+    </div>
+    <!-- === Service features === -->
+    <div class="bg-white border-top border-bottom py-4 mt-5">
+      <div class="container">
+        <div class="row text-center service-features">
+          <!-- Item 1: free delivery -->
+          <div class="col d-flex flex-column align-items-center">
+            <img alt="免費送貨" class="mb-2" src="img/help_delivery.png" style="height: 40px; object-fit: contain" />
+            <span class="text-dark fw-bold">免費送貨</span>
+          </div>
+          <!-- Item 2: five-year online support -->
+          <div class="col d-flex flex-column align-items-center">
+            <img alt="5年線上支援" class="mb-2" src="img/help_process.png" style="height: 40px; object-fit: contain" />
+            <span class="text-dark fw-bold">5年線上支援</span>
+          </div>
+          <!-- Item 3: seven-day no-reason return -->
+          <div class="col d-flex flex-column align-items-center">
+            <img alt="7日無理由退貨" class="mb-2" src="img/help_payment.png" style="height: 40px; object-fit: contain" />
+            <span class="text-dark fw-bold">7日無理由退貨</span>
+          </div>
+          <!-- Item 4: 14-day free exchange -->
+          <div class="col d-flex flex-column align-items-center">
+            <img alt="14日免費換貨" class="mb-2" src="img/package.png" style="height: 40px; object-fit: contain" />
+            <span class="text-dark fw-bold">14日免費換貨</span>
+          </div>
+          <!-- Item 5: 100% genuine stock -->
+          <div class="col d-flex flex-column align-items-center">
+            <img alt="100%正品行貨" class="mb-2" src="img/search.png" style="height: 40px; object-fit: contain" />
+            <span class="text-dark fw-bold">100%正品行貨</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end of the service strip (delivery, payment, support) -->
+    <!-- === Footer link columns === -->
+    <!-- === Footer link columns === -->
+    <footer class="bg-white pt-5 pb-5 site-footer">
+      <div class="container">
+        <div class="row text-center footer-links mb-4">
+          <!-- Column 1 -->
+          <!-- d-flex flex-column align-items-center centres the whole block -->
+          <div class="col d-flex flex-column align-items-center">
+            <!-- Remove d-inline-block and keep text-start so the list aligns left -->
+            <ul class="list-unstyled text-muted small text-start d-flex flex-column gap-2">
+              <li><a class="text-muted text-decoration-none" href="#">常見問題</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">購物流程</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">行貨保證</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">砌機服務</a></li>
+            </ul>
+          </div>
+          <!-- Column 2 -->
+          <div class="col d-flex flex-column align-items-center">
+            <ul class="list-unstyled text-muted small text-start d-flex flex-column gap-2">
+              <li><a class="text-muted text-decoration-none" href="#">送貨方式</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">5日內免費送貨</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">3日內一般送貨</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">1日內特快運送</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">送貨時間</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">送貨範圍</a></li>
+            </ul>
+          </div>
+          <!-- Column 3 -->
+          <div class="col d-flex flex-column align-items-center">
+            <ul class="list-unstyled text-muted small text-start d-flex flex-column gap-2">
+              <li><a class="text-muted text-decoration-none" href="#">付款方式</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">銀行過數/入數</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">貨到付款</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">信用卡/Paypal付款</a></li>
+            </ul>
+          </div>
+          <!-- Column 4 -->
+          <div class="col d-flex flex-column align-items-center">
+            <ul class="list-unstyled text-muted small text-start d-flex flex-column gap-2">
+              <li><a class="text-muted text-decoration-none" href="#">支援保養</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">收機保養</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">線上客服</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">自攜保養</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">代理保養</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">產品退換</a></li>
+            </ul>
+          </div>
+          <!-- Column 5 -->
+          <div class="col d-flex flex-column align-items-center">
+            <ul class="list-unstyled text-muted small text-start d-flex flex-column gap-2">
+              <li><a class="text-muted text-decoration-none" href="#">關於我們</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">聯絡方式</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">客戶服務</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">商業資訊</a></li>
+              <li><a class="text-muted text-decoration-none" href="#">問題回饋</a></li>
+            </ul>
+          </div>
+        </div>
+        <!-- === Bottom copyright and security badges === -->
+        <div class="border-top pt-3 mt-4 d-flex flex-column flex-md-row justify-content-between align-items-center text-muted small">
+          <!-- Left: copyright text -->
+          <div class="mb-2 mb-md-0">Copyright © 2015 | 香港終端 TerminalHK | 保留所有版權</div>
+          <!-- Right: links and GoDaddy verification badge -->
+          <div class="d-flex align-items-center gap-3 flex-wrap">
+            <a class="text-muted text-decoration-none" href="#">關於</a>
+            <a class="text-muted text-decoration-none" href="#">聯絡</a>
+            <a class="text-muted text-decoration-none" href="#">支援</a>
+            <a class="text-muted text-decoration-none" href="#">送貨</a>
+            <a class="text-muted text-decoration-none" href="#">付款</a>
+            <a class="text-muted text-decoration-none" href="#">退換</a>
+            <a class="text-muted text-decoration-none" href="#">條款</a>
+            <!-- Facebook share button -->
+            <a
+              class="text-decoration-none d-flex align-items-center rounded-2 px-3"
+              href="https://www.facebook.com"
+              style="background-color: #4267b2; height: 38px; gap: 8px"
+              target="_blank"
+              title="分享到 Facebook"
+            >
+              <!-- White circular background with a blue f icon -->
+              <div class="bg-white rounded-circle d-flex justify-content-center align-items-center" style="width: 22px; height: 22px">
+                <svg fill="#4267B2" height="14" viewBox="0 0 16 16" width="14" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"
+                  ></path>
+                </svg>
+              </div>
+              <span class="text-white fw-bold" style="font-size: 14px; font-family: Arial, sans-serif">Share 3.5K</span>
+            </a>
+            <!-- GoDaddy security badge -->
+            <a class="ms-2" href="https://www.google.com/" target="_blank" title="GoDaddy 安全認證">
+              <img alt="GoDaddy Secure Seal" src="img/siteseal_gd_3_h_l_m.gif" style="height: 38px; width: auto" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- end of site footer (link columns, copyright, social and security badges) -->
+    <!-- === Floating customer-service button (bottom right) === -->
+    <a class="floating-chat" href="#">
+      <img alt="Messenger" class="chat-icon" src="img/facebook-messenger-icon.png" />
+      <span class="chat-text">線上客服</span> </a
+    ><!-- end of the floating customer-service button -->
+    <!-- Load Bootstrap 5 JS Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
