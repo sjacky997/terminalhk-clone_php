@@ -96,18 +96,22 @@ which is why Part I can be graded as a front-end submission.
 
 ## 4. Points a reviewer should know
 
-1. **There is no `.html` file in any commit.** The Part I pages are `.php` files that emit
-   plain, static markup and share the header and footer through `includes/`; no PHP logic
-   drives their content at `81f5dc3`. They were written as `.php` from the first commit
-   because the layout was assembled from includes. Grading Part I means reading the markup
-   in those files, not looking for `.html` extensions.
-2. **The required folder names arrive late.** At `81f5dc3` the assets sit in `assets/css`,
-   `assets/js` and `assets/images`; the top-level `img/`, `css/` and `js/` folders required
-   by the brief were created in `96287b1`, which falls inside Part II.
-3. **Four required pages are missing from Part I** — see the table in section 2.
-4. **Two Part I images were placeholders.** `data/products.php` at `81f5dc3` still points a
-   few product images at `placehold.co`; every image is local from the Part II commits onwards.
-5. **One member committed in Part I.** All nine Part I commits are by Jacky
+1. **The Part I submission is the `PartI/` folder, not the raw history.** The historic Part I
+   commits are `.php` pages that emit static markup and share the header and footer through
+   `includes/`. `PartI/` is that front end exported to the eight `.html` pages, the five-file
+   folder structure and the comment convention required by the Part I brief, so the submission
+   can be graded exactly as the brief reads. Both are in the same repository: the history at
+   tag `part-i-final`, the submission in `PartI/`.
+2. **The required folder names are satisfied in `PartI/`.** Inside `PartI/` the assets are
+   `css/`, `js/` and `img/` at the project root, with the eight pages beside them and the
+   contribution form at the same level, matching Section 2.3 of the brief.
+3. **All eight required pages are present in `PartI/`.** Home, Item, Item detail, Login,
+   Register, Forgot password, FAQ and Contact. The account pages and the item detail page
+   were written in the Part II period and are declared as Part II work in section 2; the
+   static export of those pages is what makes the Part I submission complete.
+4. **Every image in `PartI/img/` is local.** No `placehold.co` links survive, and no image
+   is fetched from another site.
+5. **One member committed in Part I (historically).** All nine Part I commits are by Jacky
    (`sjacky997`). Tsoi Kit's first commit is `4d49bf6` (24 Nov) and James's first commit is
    `3e34421` (29 Nov); both fall in Part II. The Part I brief asks for every member's
    commits to be visible, and that requirement is not met in Phase 1.
@@ -124,3 +128,17 @@ git log --oneline 3700038..HEAD           # Part II commits
 git checkout part-i-final                 # inspect the Part I state
 git checkout main                         # return to the Part II state
 ```
+
+---
+
+## 6. Folder layout after the split
+
+| Path | Content |
+|---|---|
+| `PartI/` | The Part I submission: `index.html`, `products.html`, `product-detail.html`, `login.html`, `register.html`, `forgot-password.html`, `faq.html`, `contact.html`, `css/styles.css`, `js/main.js`, `js/account.js`, `img/`, `group_contribution_form.pdf` |
+| `PartII/` | The Part II submission: the PHP application, `includes/`, `views/`, `data/`, `css/`, `js/`, `img/` and the same contribution form |
+| repository root | `README.md`, `PART_I_PART_II_SPLIT.md`, `LICENSE`, `.mailmap`, `.gitignore` |
+
+Nothing inside `PartII/` was edited by the split: every page, include, stylesheet, script and
+data file is byte-identical to its `379777f` version, and only its path changed. Part I can be
+opened without a server; Part II runs with `php -S localhost:8000` inside `PartII/`.

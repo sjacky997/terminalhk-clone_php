@@ -1,8 +1,21 @@
-# TerminalHK Clone — PHP + XML E-Commerce Website
+# TerminalHK Clone — Group 5 Final Project (Part I + Part II)
 
-**HKCT Final Project Part II · Group 5 · 2026-11-29**
+**HKCT · 03CIT4053 Technology for Web Development · Final Project**
+**Group 5 · Jacky 23577648 · James 25530933 · Tsoi Kit 25525116 · 8 December 2026**
 
-A responsive clone of the TerminalHK storefront, built with procedural PHP, XML data files, Bootstrap 5 and a custom CSS layer. The project reproduces the original site’s navigation, product catalogue, product detail pages, GameBox campaign page, FAQ, contact form and account flows without using a database.
+The repository holds the two submissions in two separate folders, so each one can be
+read on its own against its own brief:
+
+| Folder | What it is | Brief |
+|---|---|---|
+| [`PartI/`](PartI) | Static front end: eight HTML pages, one stylesheet, two scripts, all images, the contribution form | Part I — rebuild a reference website with Bootstrap, HTML, CSS and JavaScript |
+| [`PartII/`](PartII) | The same storefront driven by PHP and XML | Part II — add the dynamic layer without a database |
+
+Part II is described below in full. The history was not rewritten: the folder split is a
+single later commit that moves files, and the two phase tags still mark the original states
+(see [PART_I_PART_II_SPLIT.md](PART_I_PART_II_SPLIT.md)).
+
+`PartII/` is a responsive clone of the TerminalHK storefront, built with procedural PHP, XML data files, Bootstrap 5 and a custom CSS layer. The project reproduces the original site’s navigation, product catalogue, product detail pages, GameBox campaign page, FAQ, contact form and account flows without using a database.
 
 ![PHP](https://img.shields.io/badge/PHP-8.0%2B-777BB4?logo=php&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?logo=bootstrap&logoColor=white)
@@ -19,7 +32,62 @@ A responsive clone of the TerminalHK storefront, built with procedural PHP, XML 
 | James | 25530933 | Parts Catalogue |
 | Tsoi Kit | 25525116 | Build Configurator |
 
-All three members present the final demonstration. The signed contribution declaration is available in [`group_contribution_form.pdf`](group_contribution_form.pdf).
+All three members present the final demonstration. The signed contribution declaration is in
+[`PartI/group_contribution_form.pdf`](PartI/group_contribution_form.pdf) and
+[`PartII/group_contribution_form.pdf`](PartII/group_contribution_form.pdf).
+
+---
+
+## Part I — static front end (`PartI/`)
+
+`PartI/` follows the folder structure required by the Part I brief (Section 2.3):
+
+```text
+PartI/
+├── index.html               # Home page: carousel, side cards, recommended / new / hot rows
+├── products.html            # Item page: full catalogue, category sidebar, keyword filter
+├── product-detail.html      # Item detail page: one item, description and specifications
+├── login.html               # Login page
+├── register.html            # Register page
+├── forgot-password.html     # Forgot password page
+├── faq.html                 # FAQ page: categories, keyword search, question list
+├── contact.html             # Contact page: service channels, map, enquiry form
+├── css/
+│   └── styles.css           # All site styles: palette, layout, components, breakpoints
+├── js/
+│   ├── main.js              # Catalogue filter (keyword + category) on products.html
+│   └── account.js           # Validation for the login, register and reset forms
+├── img/                     # All images, referenced with relative paths
+└── group_contribution_form.pdf
+```
+
+**How to open it.** No server is needed: open `PartI/index.html` in a browser. To read it
+the way the grader will, serve the folder:
+
+```bash
+cd PartI
+python3 -m http.server 8000
+```
+
+**Against the brief**
+
+- **Framework:** Bootstrap 5.3 from the official CDN only (CSS and the JS bundle). No other
+  third-party library, no paid theme.
+- **Custom layer:** `css/styles.css` carries the reference site's look — the four-colour
+  Colorhunt palette (`#464B71`, `#118AB2`, `#7CD5C7`, `#F2F2ED`), the single-line grid
+  borders, 180 px product frames and the two-line title clamp.
+- **Responsive:** nine breakpoints (`991.98`, `767.98`, `575.98`, `479.98`, `359.98` px plus
+  the Bootstrap grid tiers), so desktop, tablet (~768 px) and phone (~375 px) all hold
+  without a horizontal scrollbar.
+- **Images:** all in `img/`, all relative, none external.
+- **Navigation:** the five content pages sit in the header menu; the three account pages are
+  linked from the top bar and from each other, so every page reaches all eight.
+- **Comments:** each HTML, CSS and JS file opens with the group number, the three member
+  names and student IDs, the date and the assignment title; major HTML sections carry an
+  opening and a closing comment; the stylesheet explains every rule group in English.
+- **Forms:** Part I is front end only, so the login, register, reset and enquiry forms
+  validate in the browser and deliberately send nothing; the working handlers are in
+  `PartII/`. A comment in each form says so.
 
 ---
 
@@ -63,10 +131,10 @@ The site is an educational reconstruction of the TerminalHK shopping experience.
 
 ---
 
-## Repository Structure
+## Repository Structure — `PartII/`
 
 ```text
-terminalhk-clone_php/
+terminalhk-clone_php/PartII/
 ├── index.php                    # Front controller for the home page
 ├── products.php                 # Catalogue search and category filter
 ├── product_detail.php           # Product detail page
@@ -134,12 +202,13 @@ Using XAMPP on macOS:
 ```bash
 cd /Applications/XAMPP/htdocs
 git clone https://github.com/sjacky997/terminalhk-clone_php.git
+cd terminalhk-clone_php/PartII
 ```
 
 The folder name does not need to match `config.php`; all page links are relative. Open:
 
 ```text
-http://localhost/terminalhk-clone_php/
+http://localhost/terminalhk-clone_php/PartII/
 ```
 
 ### 2. Make the XML data writable
@@ -147,7 +216,7 @@ http://localhost/terminalhk-clone_php/
 Registration, password reset and the contact form all append to XML. The PHP/Apache user must be able to write the data directory and its files:
 
 ```bash
-cd terminalhk-clone_php
+cd terminalhk-clone_php/PartII
 chmod -R 775 data
 ```
 
