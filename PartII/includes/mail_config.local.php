@@ -1,0 +1,28 @@
+<?php
+/**
+ * Group: 5
+ * Members: Jacky (23577648), James (25530933), Tsoi Kit (25525116)
+ * Date: 2026-11-22
+ * Assignment: Final Project Part II - TerminalHK
+ *
+ * Example mail configuration. Copy this file to mail_config.local.php and
+ * fill in the group Gmail account and app password. The local file is
+ * excluded by .gitignore and must not be committed.
+ *
+ * Gmail setup:
+ * 1. Enable two-step verification on the group Gmail account.
+ * 2. Create an App Password for "Mail".
+ * 3. Use smtp.gmail.com, port 587, encryption "tls".
+ */
+
+return [
+    'driver' => 'smtp',
+    'host' => 'smtp.gmail.com',
+    'port' => 587,
+    'encryption' => 'tls',
+    'username' => 'sjacky997@gmail.com',
+    'password' => 'lwinqojtbcrweznr',
+    'from' => 'sjacky997@gmail.com',
+    'from_name' => 'TerminalHK',
+    'verify_peer' => true,
+];
